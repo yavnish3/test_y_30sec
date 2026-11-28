@@ -1,35 +1,42 @@
-run at 2026-11-28 16:35 UTC
+run at 2026-11-28 20:35 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-Next: SQL013
+Next: SQL014
 {
  "snippet": {
-  "title": "SQL Comparison Operators ka secret: 6 symbols jo data judge karte hain ⚖️ #shorts",
+  "title": "AND, OR, NOT in SQL: Interview Trap? 💔 SQL in Hindi #shorts",
   "tags": [
-   "sql comparison operators",
-   "comparison operators sql",
-   "sql tutorial hindi",
+   "and  or  not in sql",
+   "sql boolean logic",
    "sql interview questions",
-   "sql where clause",
-   "sql filter data",
-   "sql salary query",
-   "sql date comparison",
-   "sql string comparison",
-   "sql basics in hindi",
-   "learn sql in hindi",
-   "sql short tutorial",
+   "sql tutorial in hindi",
+   "where clause tips",
    "sql for beginners",
-   "sql tips and tricks",
-   "sql interview preparation",
-   "sql coding interview",
-   "sql hindi short",
-   "sql query examples",
-   "sql where clause examples",
-   "sql operators tutorial",
-   "sql comparison symbols",
-   "sql",
-   "learnsql"
+   "data analyst jobs",
+   "backend interview",
+   "sql filter logic",
+   "coding in hindi",
+   "sql short",
+   "tech tips",
+   "freshers guide",
+   "sql practice",
+   "database basics",
+   "sql mistakes",
+   "interview prep",
+   "hindu coding",
+   "sql queries",
+   "learning sql",
+   "developer life",
+   "it students",
+   "sql logic",
+   "boolean operators",
+   "sql where",
+   "quick sql",
+   "sql help",
+   "coding shorts",
+   "sql hacks",
+   "sql"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -43,6 +50,6 @@ Next: SQL013
 }
 Downloaded 17.2 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL013: https://youtube.com/shorts/HAK-h43dx8k  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL013']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL013']
+Uploaded SQL014: https://youtube.com/shorts/ySdt70-XAr8  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL014']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL014']
