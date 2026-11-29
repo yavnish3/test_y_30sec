@@ -1,37 +1,36 @@
-run at 2026-11-29 08:35 UTC
+run at 2026-11-29 12:36 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-Next: SQL017
+Next: SQL018
 {
  "snippet": {
-  "title": "SQL LIKE aur Wildcards: Interview ke liye kaise use kare? 🕵️ #shorts",
+  "title": "SQL mein IS NULL kyun use karte hain? 🛑 Don't make this interview mistake! #shorts",
   "tags": [
-   "sql like wildcard",
-   "sql like operator",
-   "sql pattern matching",
+   "is null in sql",
+   "is null vs equals sql",
+   "sql null values",
    "sql interview questions",
-   "sql tutorial hindi",
-   "sql basics hindi",
-   "like aur wildcards",
-   "sql in hindi",
+   "sql tutorial in hindi",
    "sql for beginners",
-   "sql select like",
-   "sql wildcard %",
-   "sql wildcard _",
-   "sql where like",
-   "sql query examples",
+   "sql filtering data",
+   "sql where clause",
+   "sql manager id is null",
+   "sql query practice",
+   "data analyst interview",
+   "backend interview sql",
+   "sql null zero difference",
+   "sql is not null",
+   "sql hindi tutorials",
    "sql interview prep",
-   "sql tips india",
-   "sql short video",
-   "sql short tutorial",
-   "sql coding interview",
-   "sql data analyst",
-   "sql backend job",
-   "sql learning short",
-   "sql cheat sheet",
-   "sql quick guide",
-   "sql like clause"
+   "database management sql",
+   "sql course in hindi",
+   "sql basics",
+   "the 30 sec dev",
+   "sql shortcuts",
+   "sql common mistakes",
+   "sql error fix",
+   "sql"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -44,8 +43,8 @@ Next: SQL017
  }
 }
 Cover intro added (1s)
-Downloaded 9.4 MB, uploading to YouTube…
+Downloaded 9.3 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL017: https://youtube.com/shorts/HjFTvFRT0qI  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL017']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL017']
+Uploaded SQL018: https://youtube.com/shorts/UK7JNPxLb_Q  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL018']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL018']
