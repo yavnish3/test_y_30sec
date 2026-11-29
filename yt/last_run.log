@@ -1,36 +1,36 @@
-run at 2026-11-29 12:36 UTC
+run at 2026-11-29 16:36 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-Next: SQL018
+Next: SQL019
 {
  "snippet": {
-  "title": "SQL mein IS NULL kyun use karte hain? 🛑 Don't make this interview mistake! #shorts",
+  "title": "SQL ORDER BY ka secret: Salary ke hisaab se kaise line lagaye? 📈💰 #shorts",
   "tags": [
-   "is null in sql",
-   "is null vs equals sql",
-   "sql null values",
+   "sql order by",
+   "order by sql hindi",
+   "sql sorting tutorial",
    "sql interview questions",
-   "sql tutorial in hindi",
+   "sql basics hindi",
    "sql for beginners",
-   "sql filtering data",
-   "sql where clause",
-   "sql manager id is null",
-   "sql query practice",
-   "data analyst interview",
-   "backend interview sql",
-   "sql null zero difference",
-   "sql is not null",
-   "sql hindi tutorials",
-   "sql interview prep",
-   "database management sql",
-   "sql course in hindi",
-   "sql basics",
-   "the 30 sec dev",
-   "sql shortcuts",
-   "sql common mistakes",
-   "sql error fix",
-   "sql"
+   "order by clause example",
+   "sort by salary sql",
+   "sql where order by",
+   "sql asc desc",
+   "sql multi column sort",
+   "sql limit and order by",
+   "sql interview tip",
+   "sql data analyst",
+   "sql backend job",
+   "sql short tutorial",
+   "sql in hindi",
+   "sql tutorial india",
+   "sql sorting hindi",
+   "order by salary desc",
+   "sql query examples",
+   "sql cheat sheet",
+   "sql learning hindi",
+   "sql exam prep"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -43,8 +43,8 @@ Next: SQL018
  }
 }
 Cover intro added (1s)
-Downloaded 9.3 MB, uploading to YouTube…
+Downloaded 10.4 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL018: https://youtube.com/shorts/UK7JNPxLb_Q  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL018']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL018']
+Uploaded SQL019: https://youtube.com/shorts/SgNcyjNNX6w  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL019']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL019']
