@@ -4,6 +4,8 @@ import csv
 import io
 import json
 import os
+import subprocess
+import shutil
 import sys
 import tempfile
 import time
@@ -189,6 +191,27 @@ def delete_from_cloudinary(media):
             print(f"Warning: could not delete from Cloudinary ({folder}): {e}")
 
 
+def add_cover(path, media, pid, secs=1.0):
+    """YouTube copy only: hold the cover for the first second, so the Shorts tab is more likely to show it."""
+    try:
+        img = requests.get(f"{media}/image/upload/insta/thumbnails/{pid}.jpg", timeout=60)
+        if not img.ok or not shutil.which("ffmpeg"):
+            return print("Cover intro skipped (no cover or no ffmpeg)")
+        cover, out = path + ".cover.jpg", path + ".yt.mp4"
+        open(cover, "wb").write(img.content)
+        fit = "scale=1080:1920:force_original_aspect_ratio=decrease,pad=1080:1920:(ow-iw)/2:(oh-ih)/2,setsar=1,fps=30,format=yuv420p"
+        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-loop", "1", "-t", str(secs), "-i", cover, "-i", path,
+                        "-f", "lavfi", "-t", str(secs), "-i", "anullsrc=r=44100:cl=stereo", "-filter_complex",
+                        f"[0:v]{fit}[c];[1:v]{fit}[v];[1:a]aresample=44100,aformat=channel_layouts=stereo[a];"
+                        "[c][2:a][v][a]concat=n=2:v=1:a=1[vo][ao]", "-map", "[vo]", "-map", "[ao]",
+                        "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-c:a", "aac", "-b:a", "160k",
+                        "-movflags", "+faststart", out], check=True, timeout=600)
+        os.replace(out, path)
+        print(f"Cover intro added ({secs:.0f}s)")
+    except Exception as e:  # never block the upload
+        print(f"Cover intro failed, uploading the plain video: {e}")
+
+
 def main():
     dry = "--dry-run" in sys.argv
     media = os.environ["MEDIA_BASE_URL"].rstrip("/")
@@ -212,6 +235,7 @@ def main():
     with tempfile.TemporaryDirectory() as tmp:
         path = os.path.join(tmp, f"{pid}.mp4")
         download(video_url(media, pid), path)
+        add_cover(path, media, pid)
         print(f"Downloaded {os.path.getsize(path) / 1e6:.1f} MB, uploading to YouTube…", flush=True)
         video = upload(token, path, meta)
     vid = video["id"]
