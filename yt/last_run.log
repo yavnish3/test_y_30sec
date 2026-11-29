@@ -1,42 +1,39 @@
-run at 2026-11-28 20:35 UTC
+run at 2026-11-29 00:35 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-Next: SQL014
+Next: SQL015
 {
  "snippet": {
-  "title": "AND, OR, NOT in SQL: Interview Trap? 💔 SQL in Hindi #shorts",
+  "title": "IN Operator in SQL se OR ki thakaan? 🚀 Interview tip #shorts",
   "tags": [
-   "and  or  not in sql",
-   "sql boolean logic",
+   "sql in hindi",
+   "sql tutorial hindi",
+   "in operator sql",
+   "sql in operator example",
+   "sql not in null",
    "sql interview questions",
-   "sql tutorial in hindi",
-   "where clause tips",
-   "sql for beginners",
-   "data analyst jobs",
-   "backend interview",
-   "sql filter logic",
-   "coding in hindi",
-   "sql short",
-   "tech tips",
-   "freshers guide",
-   "sql practice",
-   "database basics",
-   "sql mistakes",
-   "interview prep",
-   "hindu coding",
-   "sql queries",
-   "learning sql",
-   "developer life",
-   "it students",
-   "sql logic",
-   "boolean operators",
-   "sql where",
-   "quick sql",
-   "sql help",
-   "coding shorts",
-   "sql hacks",
-   "sql"
+   "sql filtering",
+   "sql where clause",
+   "sql tips",
+   "sql shortcuts",
+   "sql beginners",
+   "sql for beginners hindi",
+   "sql interview prep",
+   "sql data analyst",
+   "sql backend job",
+   "sql query example",
+   "sql city filter",
+   "sql or vs in",
+   "sql not in issue",
+   "sql null handling",
+   "sql short tutorial",
+   "sql short video",
+   "sql hindi tutorial",
+   "sql interview tip",
+   "sql short tricks",
+   "sql",
+   "learnsql"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -48,8 +45,8 @@ Next: SQL014
   "embeddable": true
  }
 }
-Downloaded 17.2 MB, uploading to YouTube…
+Downloaded 15.9 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL014: https://youtube.com/shorts/ySdt70-XAr8  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL014']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL014']
+Uploaded SQL015: https://youtube.com/shorts/gnp9OX5_D5o  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL015']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL015']
