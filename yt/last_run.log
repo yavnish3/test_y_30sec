@@ -1,37 +1,37 @@
-run at 2026-11-29 04:35 UTC
+run at 2026-11-29 08:35 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-Next: SQL016
+Next: SQL017
 {
  "snippet": {
-  "title": "SQL BETWEEN Trick: 40k-60k Filter in 30s? 🤔📏 #shorts",
+  "title": "SQL LIKE aur Wildcards: Interview ke liye kaise use kare? 🕵️ #shorts",
   "tags": [
-   "sql between in hindi",
-   "between keyword sql",
-   "sql range query",
+   "sql like wildcard",
+   "sql like operator",
+   "sql pattern matching",
    "sql interview questions",
-   "sql filter data",
-   "how to use between in sql",
-   "sql for beginners",
    "sql tutorial hindi",
-   "between and in sql",
-   "sql date between",
-   "sql salary filter",
-   "common sql mistakes",
-   "sql short video",
-   "learn sql fast",
-   "sql qbit",
-   "sql dosto",
-   "coding in hindi",
-   "tech shorts india",
+   "sql basics hindi",
+   "like aur wildcards",
+   "sql in hindi",
+   "sql for beginners",
+   "sql select like",
+   "sql wildcard %",
+   "sql wildcard _",
+   "sql where like",
    "sql query examples",
-   "between inclusive sql",
-   "not between sql",
-   "sql range filter",
-   "data analysis sql",
-   "freshers sql",
-   "sql basics hindi"
+   "sql interview prep",
+   "sql tips india",
+   "sql short video",
+   "sql short tutorial",
+   "sql coding interview",
+   "sql data analyst",
+   "sql backend job",
+   "sql learning short",
+   "sql cheat sheet",
+   "sql quick guide",
+   "sql like clause"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -43,9 +43,9 @@ Next: SQL016
   "embeddable": true
  }
 }
-Cover intro skipped (no cover or no ffmpeg)
-Downloaded 17.5 MB, uploading to YouTube…
+Cover intro added (1s)
+Downloaded 9.4 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL016: https://youtube.com/shorts/-KrGYElZoC4  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL016']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL016']
+Uploaded SQL017: https://youtube.com/shorts/HjFTvFRT0qI  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL017']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL017']
