@@ -1,41 +1,38 @@
-run at 2026-11-29 20:36 UTC
+run at 2026-11-30 00:36 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-Next: SQL020
+Next: SQL021
 {
  "snippet": {
-  "title": "LIMIT / TOP in SQL: Top 3 Salary Tricky Interview Q? 🏆💼 #shorts",
+  "title": "SQL COUNT() Interview Question: Galat query mat likhna! 🤯 #shorts",
   "tags": [
+   "count in sql",
+   "sql count function",
+   "sql aggregate functions",
+   "count vs count distinct",
    "sql tutorial in hindi",
    "sql interview questions",
-   "limit in sql",
-   "top in sql",
-   "sql limit top",
    "sql for beginners",
-   "data analyst skills",
-   "sql query examples",
-   "top 3 salary sql",
-   "sql pagination",
-   "offset fetch sql",
-   "sql server top",
-   "mysql limit",
-   "postgres limit",
-   "sql coding questions",
-   "tech interview prep",
-   "sql in hinglish",
-   "database basics",
-   "sql sorting",
-   "order by sql",
-   "interview tips",
-   "freshers jobs",
-   "backend dev",
-   "sql tricks",
-   "common sql mistakes",
-   "how to limit rows",
-   "sql q&a",
-   "sql",
-   "top"
+   "sql queries",
+   "data analyst interview",
+   "sql count star",
+   "sql interview prep",
+   "sql course in hindi",
+   "sql functions",
+   "database tutorial",
+   "sql basics",
+   "sql column count",
+   "sql null values",
+   "sql distinct",
+   "backend development",
+   "sql practice",
+   "learn sql fast",
+   "sql hints",
+   "coding in hindi",
+   "tech shorts",
+   "sql interview tips",
+   "sql syntax"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -48,8 +45,8 @@ Next: SQL020
  }
 }
 Cover intro added (1s)
-Downloaded 10.7 MB, uploading to YouTube…
+Downloaded 10.6 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL020: https://youtube.com/shorts/lphiLiKbPr8  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL020']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL020']
+Uploaded SQL021: https://youtube.com/shorts/e_hNFCFHxy4  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL021']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL021']
