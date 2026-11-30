@@ -1,36 +1,36 @@
-run at 2026-11-30 16:37 UTC
+run at 2026-11-30 20:38 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-Next: SQL025
+Next: SQL026
 {
  "snippet": {
-  "title": "WHERE vs HAVING in SQL: Interview me ye galti mat karo! 🤯 Part 25 #shorts",
+  "title": "WHERE vs HAVING in SQL: Interview ka favourite jaal? 🪤💡 #shorts",
   "tags": [
-   "having in sql",
-   "having vs where in sql",
+   "where vs having sql",
+   "sql where clause",
    "sql having clause",
-   "sql tutorial in hindi",
+   "sql aggregate functions",
    "sql interview questions",
-   "aggregate functions in sql",
+   "sql tutorial hindi",
+   "sql in hindi",
+   "sql for beginners",
+   "sql group by",
    "sql group by having",
-   "sql for data analysis",
-   "sql queries for interview",
-   "sql course in hindi",
-   "backend development",
-   "data analyst interview",
-   "sql basics",
-   "sql commands",
-   "sql interview prep",
+   "sql difference where having",
+   "sql interview tip",
+   "sql query example",
+   "sql salary avg",
+   "sql dept average",
+   "sql where having example",
+   "sql interview trap",
+   "sql interview preparation",
+   "sql short tutorial",
+   "sql hindi short",
    "sql learning",
-   "sql syntax",
-   "sql practice",
-   "database management",
-   "sql queries examples",
-   "sql developer",
-   "sql full course",
-   "sql training",
-   "learn sql online"
+   "sql basics",
+   "sql concepts",
+   "sql cheat sheet"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -43,8 +43,8 @@ Next: SQL025
  }
 }
 Cover intro added (1s)
-Downloaded 9.4 MB, uploading to YouTube…
+Downloaded 9.7 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL025: https://youtube.com/shorts/aIeq2txY-Qk  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL025']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL025']
+Uploaded SQL026: https://youtube.com/shorts/Hd7nEYo0Jgs  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL026']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL026']
