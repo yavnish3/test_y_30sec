@@ -1,39 +1,36 @@
-run at 2026-11-30 12:37 UTC
+run at 2026-11-30 16:37 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-Next: SQL024
+Next: SQL025
 {
  "snippet": {
-  "title": "GROUP BY in SQL ka secret: Department wise gossip? 🗂️🤔 #shorts",
+  "title": "WHERE vs HAVING in SQL: Interview me ye galti mat karo! 🤯 Part 25 #shorts",
   "tags": [
-   "group by sql",
-   "sql group by hindi",
+   "having in sql",
+   "having vs where in sql",
+   "sql having clause",
+   "sql tutorial in hindi",
    "sql interview questions",
-   "sql aggregate functions",
-   "group by example",
-   "sql tutorial hindi",
-   "sql short",
+   "aggregate functions in sql",
+   "sql group by having",
+   "sql for data analysis",
+   "sql queries for interview",
+   "sql course in hindi",
+   "backend development",
+   "data analyst interview",
    "sql basics",
-   "sql for beginners",
+   "sql commands",
    "sql interview prep",
-   "sql queries",
-   "sql aggregation",
-   "department wise sql",
-   "count avg salary sql",
-   "sql mistakes",
-   "group by mistake",
-   "sql select clause",
-   "sql hindi tutorial",
-   "sql in hindi",
-   "sql coding",
-   "data analyst sql",
-   "backend job sql",
-   "sql cheat sheet",
-   "sql tips",
-   "sql short video",
-   "learn sql fast",
-   "sql concepts"
+   "sql learning",
+   "sql syntax",
+   "sql practice",
+   "database management",
+   "sql queries examples",
+   "sql developer",
+   "sql full course",
+   "sql training",
+   "learn sql online"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -46,8 +43,8 @@ Next: SQL024
  }
 }
 Cover intro added (1s)
-Downloaded 10.0 MB, uploading to YouTube…
+Downloaded 9.4 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL024: https://youtube.com/shorts/xFspskZ4Ww0  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL024']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL024']
+Uploaded SQL025: https://youtube.com/shorts/aIeq2txY-Qk  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL025']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL025']
