@@ -1,35 +1,39 @@
-run at 2026-11-30 08:37 UTC
+run at 2026-11-30 12:37 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-Next: SQL023
+Next: SQL024
 {
  "snippet": {
-  "title": "MIN() aur MAX() in SQL: Interview Trap? 😱 Sabse Rich vs Poor #shorts",
+  "title": "GROUP BY in SQL ka secret: Department wise gossip? 🗂️🤔 #shorts",
   "tags": [
-   "min max in sql",
-   "sql aggregate functions",
-   "sql tutorial in hindi",
+   "group by sql",
+   "sql group by hindi",
    "sql interview questions",
-   "min() aur max() in sql",
+   "sql aggregate functions",
+   "group by example",
+   "sql tutorial hindi",
+   "sql short",
+   "sql basics",
    "sql for beginners",
-   "data analysis in sql",
-   "sql tricks in hindi",
-   "freshers sql interview",
-   "how to use min max",
-   "sql group by mistake",
-   "sql salary query",
-   "tech shorts india",
-   "backend interview prep",
-   "sql basics hindi",
-   "max min function sql",
-   "sql coding problems",
+   "sql interview prep",
+   "sql queries",
+   "sql aggregation",
+   "department wise sql",
+   "count avg salary sql",
+   "sql mistakes",
+   "group by mistake",
+   "sql select clause",
+   "sql hindi tutorial",
+   "sql in hindi",
+   "sql coding",
    "data analyst sql",
-   "simple sql queries",
-   "sql for job seekers",
-   "hindu sql tutorial",
-   "sql min max example",
-   "sql"
+   "backend job sql",
+   "sql cheat sheet",
+   "sql tips",
+   "sql short video",
+   "learn sql fast",
+   "sql concepts"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -42,8 +46,8 @@ Next: SQL023
  }
 }
 Cover intro added (1s)
-Downloaded 11.0 MB, uploading to YouTube…
+Downloaded 10.0 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL023: https://youtube.com/shorts/6629ekSMNNE  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL023']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL023']
+Uploaded SQL024: https://youtube.com/shorts/xFspskZ4Ww0  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL024']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL024']
