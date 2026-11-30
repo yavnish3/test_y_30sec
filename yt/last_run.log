@@ -1,38 +1,35 @@
-run at 2026-11-30 04:37 UTC
+run at 2026-11-30 08:37 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-Next: SQL022
+Next: SQL023
 {
  "snippet": {
-  "title": "SQL interview mein SUM() aur AVG() ka secret? Salary total & average nikaalo 🧮 #shorts",
+  "title": "MIN() aur MAX() in SQL: Interview Trap? 😱 Sabse Rich vs Poor #shorts",
   "tags": [
-   "sql tutorial hindi",
+   "min max in sql",
+   "sql aggregate functions",
+   "sql tutorial in hindi",
    "sql interview questions",
-   "sum function sql",
-   "avg function sql",
-   "aggregate functions sql",
-   "sql salary total",
-   "sql salary average",
-   "null handling sql",
-   "coalesce sql",
-   "sql basics",
+   "min() aur max() in sql",
    "sql for beginners",
-   "sql in hindi",
-   "sql short tutorial",
-   "sql tips",
-   "sql tricks",
-   "data analyst interview",
-   "backend job sql",
-   "sql query example",
-   "select sum avg",
-   "sql aggregate",
-   "sql null ignore",
+   "data analysis in sql",
+   "sql tricks in hindi",
+   "freshers sql interview",
+   "how to use min max",
+   "sql group by mistake",
    "sql salary query",
-   "sql interview prep",
-   "sql cheat sheet",
-   "sql quick guide",
-   "sql in 30 seconds"
+   "tech shorts india",
+   "backend interview prep",
+   "sql basics hindi",
+   "max min function sql",
+   "sql coding problems",
+   "data analyst sql",
+   "simple sql queries",
+   "sql for job seekers",
+   "hindu sql tutorial",
+   "sql min max example",
+   "sql"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -47,6 +44,6 @@ Next: SQL022
 Cover intro added (1s)
 Downloaded 11.0 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL022: https://youtube.com/shorts/gTym8TEu5oc  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL022']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL022']
+Uploaded SQL023: https://youtube.com/shorts/6629ekSMNNE  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL023']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL023']
