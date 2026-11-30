@@ -1,38 +1,38 @@
-run at 2026-11-30 00:36 UTC
+run at 2026-11-30 04:37 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-Next: SQL021
+Next: SQL022
 {
  "snippet": {
-  "title": "SQL COUNT() Interview Question: Galat query mat likhna! 🤯 #shorts",
+  "title": "SQL interview mein SUM() aur AVG() ka secret? Salary total & average nikaalo 🧮 #shorts",
   "tags": [
-   "count in sql",
-   "sql count function",
-   "sql aggregate functions",
-   "count vs count distinct",
-   "sql tutorial in hindi",
+   "sql tutorial hindi",
    "sql interview questions",
-   "sql for beginners",
-   "sql queries",
-   "data analyst interview",
-   "sql count star",
-   "sql interview prep",
-   "sql course in hindi",
-   "sql functions",
-   "database tutorial",
+   "sum function sql",
+   "avg function sql",
+   "aggregate functions sql",
+   "sql salary total",
+   "sql salary average",
+   "null handling sql",
+   "coalesce sql",
    "sql basics",
-   "sql column count",
-   "sql null values",
-   "sql distinct",
-   "backend development",
-   "sql practice",
-   "learn sql fast",
-   "sql hints",
-   "coding in hindi",
-   "tech shorts",
-   "sql interview tips",
-   "sql syntax"
+   "sql for beginners",
+   "sql in hindi",
+   "sql short tutorial",
+   "sql tips",
+   "sql tricks",
+   "data analyst interview",
+   "backend job sql",
+   "sql query example",
+   "select sum avg",
+   "sql aggregate",
+   "sql null ignore",
+   "sql salary query",
+   "sql interview prep",
+   "sql cheat sheet",
+   "sql quick guide",
+   "sql in 30 seconds"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -45,8 +45,8 @@ Next: SQL021
  }
 }
 Cover intro added (1s)
-Downloaded 10.6 MB, uploading to YouTube…
+Downloaded 11.0 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL021: https://youtube.com/shorts/e_hNFCFHxy4  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL021']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL021']
+Uploaded SQL022: https://youtube.com/shorts/gTym8TEu5oc  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL022']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL022']
