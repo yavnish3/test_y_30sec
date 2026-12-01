@@ -1,35 +1,35 @@
-run at 2026-12-01 04:38 UTC
+run at 2026-12-01 08:38 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-Next: SQL028
+Next: SQL029
 {
  "snippet": {
-  "title": "DELETE in SQL: Naukri Bhi Delete Ho Jaye? 🤯💼 #shorts",
+  "title": "DELETE vs TRUNCATE vs DROP in SQL: Kaun Sa Hai Fastest? 🔥💥 #shorts",
   "tags": [
-   "sql delete",
-   "delete statement",
-   "sql delete without where",
-   "sql interview delete",
-   "sql tutorial hindi",
-   "sql delete example",
-   "sql delete syntax",
-   "sql delete where clause",
-   "sql delete rows",
-   "sql delete table",
-   "sql delete query",
-   "sql delete mistake",
-   "sql delete all rows",
-   "sql delete command",
-   "sql delete tutorial",
-   "sql for beginners",
-   "sql basics hindi",
+   "delete vs truncate vs drop sql",
+   "sql delete statement",
+   "sql truncate command",
+   "sql drop table",
    "sql interview questions",
+   "sql tutorial hindi",
+   "sql basics",
    "sql data modification",
-   "sql modify data",
-   "sql delete vs truncate",
-   "sql delete multiple rows",
-   "sql delete safe"
+   "delete truncate drop difference",
+   "truncate vs delete performance",
+   "drop table usage",
+   "sql dml vs ddl",
+   "hindi sql tutorial",
+   "sql for beginners",
+   "sql short tutorial",
+   "sql interview tips",
+   "sql commands hindi",
+   "sql delete where clause",
+   "truncate table syntax",
+   "drop table syntax",
+   "sql data cleaning",
+   "sql",
+   "learnsql"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -42,8 +42,8 @@ Next: SQL028
  }
 }
 Cover intro added (1s)
-Downloaded 10.9 MB, uploading to YouTube…
+Downloaded 10.3 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL028: https://youtube.com/shorts/p5skggLO8OE  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL028']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL028']
+Uploaded SQL029: https://youtube.com/shorts/5t_JFSpCWsc  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL029']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL029']
