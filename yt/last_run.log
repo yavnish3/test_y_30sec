@@ -1,39 +1,35 @@
-run at 2026-12-01 00:38 UTC
+run at 2026-12-01 04:38 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-Next: SQL027
+Next: SQL028
 {
  "snippet": {
-  "title": "Ek WHERE Bhoola Aur Khela Khatam! 😱 SQL UPDATE Tutorial (Part 27) #shorts",
+  "title": "DELETE in SQL: Naukri Bhi Delete Ho Jaye? 🤯💼 #shorts",
   "tags": [
-   "sql update",
-   "update in sql",
-   "sql update query",
-   "sql tutorial in hindi",
-   "sql interview questions",
-   "modify data in sql",
-   "sql where clause",
-   "sql queries for interview",
-   "sql table update",
+   "sql delete",
+   "delete statement",
+   "sql delete without where",
+   "sql interview delete",
+   "sql tutorial hindi",
+   "sql delete example",
+   "sql delete syntax",
+   "sql delete where clause",
+   "sql delete rows",
+   "sql delete table",
+   "sql delete query",
+   "sql delete mistake",
+   "sql delete all rows",
+   "sql delete command",
+   "sql delete tutorial",
    "sql for beginners",
-   "database management",
-   "sql course",
-   "sql full course",
-   "learn sql online",
-   "sql commands",
-   "data analyst skills",
-   "backend development",
-   "sql interview prep",
-   "sql mistakes",
-   "sql update set",
-   "sql hindi",
-   "sql training",
-   "sql basics",
-   "sql practical",
-   "data science sql",
-   "sql coding",
-   "sql tips"
+   "sql basics hindi",
+   "sql interview questions",
+   "sql data modification",
+   "sql modify data",
+   "sql delete vs truncate",
+   "sql delete multiple rows",
+   "sql delete safe"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -46,8 +42,8 @@ Next: SQL027
  }
 }
 Cover intro added (1s)
-Downloaded 12.0 MB, uploading to YouTube…
+Downloaded 10.9 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL027: https://youtube.com/shorts/SZNpwz1dFUE  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL027']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL027']
+Uploaded SQL028: https://youtube.com/shorts/p5skggLO8OE  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL028']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL028']
