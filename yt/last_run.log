@@ -1,36 +1,34 @@
-run at 2026-12-01 12:39 UTC
+run at 2026-12-01 16:39 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-Next: SQL030
+Next: SQL031
 {
  "snippet": {
-  "title": "ALTER TABLE in SQL: Column Add Karo? 🛠️ Interview Trap! #shorts",
+  "title": "NOT NULL, UNIQUE, DEFAULT in SQL: Data ke bouncers kisko chahiye? 🛡️ #shorts",
   "tags": [
+   "not null unique default sql",
+   "sql constraints in hindi",
    "sql tutorial in hindi",
-   "alter table in sql",
    "sql interview questions",
-   "add column in sql",
-   "alter table add",
    "sql for beginners",
-   "alter table drop column",
-   "sql in hindi",
-   "modify database table",
-   "sql tricks and tips",
-   "learn sql in 30 seconds",
-   "alter table not null",
-   "sql database tutorial",
-   "backend interview prep",
-   "data analyst skills",
-   "sql common mistakes",
-   "alter table rename",
-   "sql scripting hindi",
-   "database management",
-   "quick sql tips",
-   "sql exam prep",
-   "alter table default",
-   "sql",
-   "coding"
+   "primary key vs unique",
+   "sql default constraint",
+   "not null in sql",
+   "unique constraint sql",
+   "sql course in hindi",
+   "data analyst interview",
+   "sql queries for practice",
+   "backend development hindi",
+   "sql full course",
+   "database management system",
+   "sql commands",
+   "sql table creation",
+   "sql interview prep",
+   "sql basics",
+   "sql tutorial",
+   "learn sql fast",
+   "sql query in hindi"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -43,8 +41,8 @@ Next: SQL030
  }
 }
 Cover intro added (1s)
-Downloaded 10.2 MB, uploading to YouTube…
+Downloaded 11.4 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL030: https://youtube.com/shorts/s7R19K1ptLg  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL030']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL030']
+Uploaded SQL031: https://youtube.com/shorts/-Nd9omN98k4  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL031']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL031']
