@@ -1,35 +1,34 @@
-run at 2026-12-02 12:40 UTC
+run at 2026-12-02 16:41 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-Next: SQL036
+Next: SQL037
 {
  "snippet": {
-  "title": "RIGHT JOIN in SQL: LEFT ka ulta kaise kaam karta? 🤔💡 #shorts",
+  "title": "FULL OUTER JOIN in SQL: Interview mein sabko bulao! 🎉🤔 #shorts",
   "tags": [
-   "right join sql",
-   "right join sql hindi",
+   "full outer join sql",
+   "sql full outer join hindi",
    "sql join tutorial",
    "sql interview questions",
+   "mysql full outer join fix",
+   "full join example",
+   "sql in hindi",
+   "sql tutorial for beginners",
+   "data analyst sql",
+   "backend job sql",
    "sql join types",
-   "left join vs right join",
-   "sql join example",
-   "sql right join example",
-   "sql join hindi",
-   "sql tutorial hindi",
-   "sql basics hindi",
-   "sql for beginners",
-   "sql data analyst prep",
-   "sql interview prep",
-   "sql query right join",
-   "right join vs left join",
+   "left join vs full join",
+   "full outer join vs inner join",
    "sql null handling",
-   "sql sqlite right join",
-   "sql join syntax",
-   "sql select statement",
+   "sql interview preparation",
    "sql tips hindi",
-   "learn sql fast",
+   "sql short video",
    "sql short tutorial",
+   "full outer join query",
+   "sql query example",
+   "sql cheat sheet",
+   "sql for freshers",
    "sql"
   ],
   "categoryId": "27",
@@ -43,8 +42,8 @@ Next: SQL036
  }
 }
 Cover intro added (1s)
-Downloaded 12.5 MB, uploading to YouTube…
+Downloaded 10.3 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL036: https://youtube.com/shorts/jdoV4O4-Chg  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL036']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL036']
+Uploaded SQL037: https://youtube.com/shorts/PdygDiF2HQo  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL037']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL037']
