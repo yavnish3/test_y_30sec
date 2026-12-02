@@ -1,37 +1,34 @@
-run at 2026-12-02 04:40 UTC
+run at 2026-12-02 08:40 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-Next: SQL034
+Next: SQL035
 {
  "snippet": {
-  "title": "INNER JOIN in SQL: Kyu Sirf Matching Records Aate Hai? 🤔💡 #shorts",
+  "title": "SQL mein LEFT JOIN kaise kaam karta hai? 🫂 Part 35 #shorts",
   "tags": [
-   "inner join sql",
-   "sql inner join tutorial",
-   "inner join hindi",
-   "sql join examples",
+   "left join in sql",
+   "sql left join tutorial",
+   "left join in hindi",
+   "sql joins explained",
    "sql interview questions",
-   "sql tutorial hindi",
-   "sql for beginners",
-   "sql join types",
-   "inner join vs left join",
-   "sql query example",
-   "sql select join",
-   "sql data analysis",
-   "sql interview prep",
-   "sql tips",
-   "sql hindi tutorial",
-   "sql join in hindi",
-   "inner join explained",
-   "sql join tutorial",
-   "sql basics",
-   "sql practice",
-   "sql coding interview",
-   "sql short tutorial",
-   "sql join cheat sheet",
+   "sql for data analyst",
+   "sql tutorial for beginners",
    "sql query practice",
-   "sql"
+   "sql left join vs inner join",
+   "sql where vs on clause",
+   "sql null values",
+   "sql basics in hindi",
+   "backend developer sql",
+   "sql placement questions",
+   "data analyst interview prep",
+   "sql joining tables",
+   "sql practical questions",
+   "sql freshers interview",
+   "sql queries examples",
+   "learn sql in 1 minute",
+   "sql",
+   "joins"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -44,8 +41,8 @@ Next: SQL034
  }
 }
 Cover intro added (1s)
-Downloaded 11.3 MB, uploading to YouTube…
+Downloaded 10.6 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL034: https://youtube.com/shorts/H5AKW5yqsPg  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL034']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL034']
+Uploaded SQL035: https://youtube.com/shorts/GMiWx2T25S4  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL035']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL035']
