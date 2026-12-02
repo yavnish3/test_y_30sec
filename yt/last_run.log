@@ -1,40 +1,37 @@
-run at 2026-12-02 00:40 UTC
+run at 2026-12-02 04:40 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-Next: SQL033
+Next: SQL034
 {
  "snippet": {
-  "title": "Joins kyun chahiye? SQL ka sabse bada mystery solved! 🤯🇮🇳 #shorts",
+  "title": "INNER JOIN in SQL: Kyu Sirf Matching Records Aate Hai? 🤔💡 #shorts",
   "tags": [
-   "sql joins in hindi",
-   "why we need joins sql",
+   "inner join sql",
+   "sql inner join tutorial",
+   "inner join hindi",
+   "sql join examples",
    "sql interview questions",
-   "inner join example",
-   "left right join hindi",
-   "sql for beginners",
    "sql tutorial hindi",
-   "join on clause",
-   "common sql mistakes",
-   "data analyst interview",
-   "sql query examples",
-   "the30secdev",
-   "hindi coding",
-   "sql basics",
-   "database joins",
-   "sql for freshers",
-   "interview prep sql",
-   "full outer join hindi",
+   "sql for beginners",
    "sql join types",
-   "coding in hindi",
-   "tech shorts",
-   "sql life",
-   "database basics",
-   "sql tricks",
-   "hinditech",
-   "job ready sql",
-   "sql",
-   "joins"
+   "inner join vs left join",
+   "sql query example",
+   "sql select join",
+   "sql data analysis",
+   "sql interview prep",
+   "sql tips",
+   "sql hindi tutorial",
+   "sql join in hindi",
+   "inner join explained",
+   "sql join tutorial",
+   "sql basics",
+   "sql practice",
+   "sql coding interview",
+   "sql short tutorial",
+   "sql join cheat sheet",
+   "sql query practice",
+   "sql"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -47,8 +44,8 @@ Next: SQL033
  }
 }
 Cover intro added (1s)
-Downloaded 11.1 MB, uploading to YouTube…
+Downloaded 11.3 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL033: https://youtube.com/shorts/Jx3rLNvGPPo  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL033']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL033']
+Uploaded SQL034: https://youtube.com/shorts/H5AKW5yqsPg  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL034']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL034']
