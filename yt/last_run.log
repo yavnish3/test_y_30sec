@@ -1,35 +1,31 @@
-run at 2026-12-02 16:41 UTC
+run at 2026-12-02 20:41 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-Next: SQL037
+Next: SQL038
 {
  "snippet": {
-  "title": "FULL OUTER JOIN in SQL: Interview mein sabko bulao! 🎉🤔 #shorts",
+  "title": "SELF JOIN in SQL: Boss ka naam kaise layein? (30 Sec) 💼 #shorts",
   "tags": [
-   "full outer join sql",
-   "sql full outer join hindi",
-   "sql join tutorial",
-   "sql interview questions",
-   "mysql full outer join fix",
-   "full join example",
-   "sql in hindi",
+   "sql self join in hindi",
+   "self join sql interview question",
+   "sql joins explained in hindi",
    "sql tutorial for beginners",
-   "data analyst sql",
-   "backend job sql",
-   "sql join types",
-   "left join vs full join",
-   "full outer join vs inner join",
-   "sql null handling",
-   "sql interview preparation",
-   "sql tips hindi",
-   "sql short video",
-   "sql short tutorial",
-   "full outer join query",
-   "sql query example",
-   "sql cheat sheet",
-   "sql for freshers",
-   "sql"
+   "how to use self join in sql",
+   "sql hierarchy query",
+   "employee manager sql query",
+   "sql aliases example",
+   "common sql interview questions",
+   "sql for data analysts",
+   "backend dev sql tips",
+   "sql left join vs self join",
+   "table join with itself",
+   "sql query for hierarchy",
+   "learn sql in 30 seconds",
+   "sql interview prep",
+   "desi sql hacks",
+   "sql join conditions",
+   "sql for freshers"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -42,8 +38,8 @@ Next: SQL037
  }
 }
 Cover intro added (1s)
-Downloaded 10.3 MB, uploading to YouTube…
+Downloaded 9.6 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL037: https://youtube.com/shorts/PdygDiF2HQo  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL037']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL037']
+Uploaded SQL038: https://youtube.com/shorts/2-XKFsP3TUA  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL038']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL038']
