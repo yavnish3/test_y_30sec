@@ -1,37 +1,40 @@
-run at 2026-12-01 20:39 UTC
+run at 2026-12-02 00:40 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-Next: SQL032
+Next: SQL033
 {
  "snippet": {
-  "title": "Foreign Key SQL ka secret: Parent‑Child dosti ka raaz? 🔗🤔 #shorts",
+  "title": "Joins kyun chahiye? SQL ka sabse bada mystery solved! 🤯🇮🇳 #shorts",
   "tags": [
-   "foreign key sql",
-   "sql foreign key hindi",
-   "foreign key constraint",
-   "sql interview question",
-   "sql tutorial hindi",
-   "sql basics",
+   "sql joins in hindi",
+   "why we need joins sql",
+   "sql interview questions",
+   "inner join example",
+   "left right join hindi",
    "sql for beginners",
-   "sql interview tips",
-   "sql delete cascade",
-   "sql parent child",
-   "sql create table example",
-   "sql constraints tutorial",
-   "sql hindi short",
-   "sql short video",
-   "sql interview prep",
-   "sql interview preparation",
-   "sql cheat sheet",
-   "sql learning hindi",
-   "sql coding interview",
-   "sql data analyst",
-   "sql backend job",
-   "sql practice",
-   "sql tutorial 2024",
+   "sql tutorial hindi",
+   "join on clause",
+   "common sql mistakes",
+   "data analyst interview",
+   "sql query examples",
+   "the30secdev",
+   "hindi coding",
+   "sql basics",
+   "database joins",
+   "sql for freshers",
+   "interview prep sql",
+   "full outer join hindi",
+   "sql join types",
+   "coding in hindi",
+   "tech shorts",
+   "sql life",
+   "database basics",
+   "sql tricks",
+   "hinditech",
+   "job ready sql",
    "sql",
-   "mysql"
+   "joins"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -44,8 +47,8 @@ Next: SQL032
  }
 }
 Cover intro added (1s)
-Downloaded 10.4 MB, uploading to YouTube…
+Downloaded 11.1 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL032: https://youtube.com/shorts/TD_6BXBQbJ8  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL032']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL032']
+Uploaded SQL033: https://youtube.com/shorts/Jx3rLNvGPPo  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL033']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL033']
