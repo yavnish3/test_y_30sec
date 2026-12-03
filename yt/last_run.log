@@ -1,31 +1,35 @@
-run at 2026-12-02 20:41 UTC
+run at 2026-12-03 00:41 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-Next: SQL038
+Next: SQL039
 {
  "snippet": {
-  "title": "SELF JOIN in SQL: Boss ka naam kaise layein? (30 Sec) 💼 #shorts",
+  "title": "UNION vs UNION ALL in SQL: Duplicate se nafrat? 🤔 #shorts",
   "tags": [
-   "sql self join in hindi",
-   "self join sql interview question",
-   "sql joins explained in hindi",
-   "sql tutorial for beginners",
-   "how to use self join in sql",
-   "sql hierarchy query",
-   "employee manager sql query",
-   "sql aliases example",
-   "common sql interview questions",
-   "sql for data analysts",
-   "backend dev sql tips",
-   "sql left join vs self join",
-   "table join with itself",
-   "sql query for hierarchy",
-   "learn sql in 30 seconds",
+   "union vs union all sql",
+   "sql union tutorial hindi",
+   "sql interview union all",
+   "sql duplicate rows",
+   "sql joins hindi",
+   "sql short tutorial",
+   "sql for beginners",
+   "sql interview questions",
+   "sql hindi tutorial",
+   "union all fast sql",
+   "union vs union all difference",
+   "sql set operators",
+   "sql distinct vs union all",
+   "sql query optimization",
+   "sql cheat sheet",
+   "sql basics hindi",
+   "sql practice problems",
+   "sql data analyst prep",
+   "sql backend job",
    "sql interview prep",
-   "desi sql hacks",
-   "sql join conditions",
-   "sql for freshers"
+   "sql hindi short",
+   "sql",
+   "learnsql"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -38,8 +42,8 @@ Next: SQL038
  }
 }
 Cover intro added (1s)
-Downloaded 9.6 MB, uploading to YouTube…
+Downloaded 9.9 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL038: https://youtube.com/shorts/2-XKFsP3TUA  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL038']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL038']
+Uploaded SQL039: https://youtube.com/shorts/8Ng9ZtSmON4  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL039']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL039']
