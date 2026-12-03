@@ -1,35 +1,35 @@
-run at 2026-12-03 04:41 UTC
+run at 2026-12-03 08:42 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-Next: SQL040
+Next: SQL041
 {
  "snippet": {
-  "title": "SQL Subquery Trick: Query ke andar Query! 🌀 Interview King #shorts",
+  "title": "SQL mein CASE WHEN: Interview ke liye must-know trick 🤝 #shorts",
   "tags": [
-   "subquery in sql",
+   "case when sql",
+   "sql case when tutorial",
    "sql interview questions",
-   "sql in hindi",
-   "how to use subquery in sql",
-   "sql tutorial for beginners",
-   "advanced sql for interviews",
-   "subquery vs join",
-   "sql for data analyst",
-   "coding in hindi",
-   "tech interview tips",
-   "sql basic to advanced",
-   "freshers sql tips",
-   "backend interview sql",
-   "sql tricks and tips",
-   "learn sql fast",
-   "subquery example sql",
-   "sql query optimization",
-   "interview preparation",
-   "coding shorts",
-   "sql certification",
-   "data skills",
-   "computer science",
-   "it jobs"
+   "sql basics hindi",
+   "advanced sql basics",
+   "sql case statement",
+   "sql salary band example",
+   "sql conditional logic",
+   "sql hindi tutorial",
+   "sql for freshers",
+   "sql tips",
+   "sql tricks",
+   "sql case when interview",
+   "sql case when mistake",
+   "sql null handling",
+   "sql case when multiple",
+   "sql case when syntax",
+   "sql case when example",
+   "case when salary sql",
+   "sql case when vs if else",
+   "sql query examples",
+   "sql short tutorial",
+   "sql hindi"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -42,8 +42,8 @@ Next: SQL040
  }
 }
 Cover intro added (1s)
-Downloaded 10.3 MB, uploading to YouTube…
+Downloaded 9.6 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL040: https://youtube.com/shorts/n5a8pKzOpsE  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL040']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL040']
+Uploaded SQL041: https://youtube.com/shorts/A07cJnQdPQk  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL041']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL041']
