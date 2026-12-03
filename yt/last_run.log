@@ -1,35 +1,35 @@
-run at 2026-12-03 00:41 UTC
+run at 2026-12-03 04:41 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-Next: SQL039
+Next: SQL040
 {
  "snippet": {
-  "title": "UNION vs UNION ALL in SQL: Duplicate se nafrat? 🤔 #shorts",
+  "title": "SQL Subquery Trick: Query ke andar Query! 🌀 Interview King #shorts",
   "tags": [
-   "union vs union all sql",
-   "sql union tutorial hindi",
-   "sql interview union all",
-   "sql duplicate rows",
-   "sql joins hindi",
-   "sql short tutorial",
-   "sql for beginners",
+   "subquery in sql",
    "sql interview questions",
-   "sql hindi tutorial",
-   "union all fast sql",
-   "union vs union all difference",
-   "sql set operators",
-   "sql distinct vs union all",
+   "sql in hindi",
+   "how to use subquery in sql",
+   "sql tutorial for beginners",
+   "advanced sql for interviews",
+   "subquery vs join",
+   "sql for data analyst",
+   "coding in hindi",
+   "tech interview tips",
+   "sql basic to advanced",
+   "freshers sql tips",
+   "backend interview sql",
+   "sql tricks and tips",
+   "learn sql fast",
+   "subquery example sql",
    "sql query optimization",
-   "sql cheat sheet",
-   "sql basics hindi",
-   "sql practice problems",
-   "sql data analyst prep",
-   "sql backend job",
-   "sql interview prep",
-   "sql hindi short",
-   "sql",
-   "learnsql"
+   "interview preparation",
+   "coding shorts",
+   "sql certification",
+   "data skills",
+   "computer science",
+   "it jobs"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -42,8 +42,8 @@ Next: SQL039
  }
 }
 Cover intro added (1s)
-Downloaded 9.9 MB, uploading to YouTube…
+Downloaded 10.3 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL039: https://youtube.com/shorts/8Ng9ZtSmON4  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL039']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL039']
+Uploaded SQL040: https://youtube.com/shorts/n5a8pKzOpsE  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL040']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL040']
