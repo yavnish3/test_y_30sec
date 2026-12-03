@@ -1,34 +1,37 @@
-run at 2026-12-03 12:42 UTC
+run at 2026-12-03 16:42 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
-exit code: 0
+exit code: 1
 
-Next: SQL042
+Next: SQL043
 {
  "snippet": {
-  "title": "SQL String Functions: Data Clean karna seekho! Part 42 🚀 #shorts",
+  "title": "SQL Date Functions: Aaj ki date se bachpan tak ka hisaab? 📅 #shorts",
   "tags": [
-   "string functions in sql",
-   "sql string functions",
-   "sql tutorial in hindi",
+   "sql date functions",
+   "sql date functions in hindi",
+   "date functions sql",
+   "sql date query",
    "sql interview questions",
-   "upper lower sql",
-   "sql concat function",
-   "sql length function",
-   "sql trim function",
+   "sql tutorial in hindi",
    "sql for beginners",
+   "current_date sql",
+   "getdate sql",
+   "datediff sql",
+   "extract year sql",
+   "sql date format",
+   "sql queries for interview",
    "data analyst skills",
-   "sql queries practice",
+   "backend interview prep",
+   "sql course in hindi",
+   "the 30 sec dev",
+   "sql basics",
    "sql advanced basics",
-   "sql hindi tutorials",
-   "database management",
-   "backend development",
-   "sql string manipulation",
-   "learn sql fast",
+   "learn sql online",
+   "sql syntax",
+   "database tutorial",
    "sql interview prep",
-   "sql functions explained",
-   "sql server vs mysql",
-   "sql practical questions",
-   "the 30 sec dev"
+   "sql data types",
+   "sql"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -40,9 +43,8 @@ Next: SQL042
   "embeddable": true
  }
 }
-Cover intro added (1s)
-Downloaded 9.6 MB, uploading to YouTube…
-Thumbnail: set
-Uploaded SQL042: https://youtube.com/shorts/sOjE59Wk98s  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL042']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL042']
+Could not refresh the YouTube token (400): {
+  "error": "invalid_grant",
+  "error_description": "Token has been expired or revoked."
+}
+If it says invalid_grant: run get_token.py again and update YT_REFRESH_TOKEN.
