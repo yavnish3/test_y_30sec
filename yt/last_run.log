@@ -1,33 +1,35 @@
-run at 2026-12-04 09:08 UTC
+run at 2026-12-04 13:09 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-Next: SQL044
+Next: SQL045
 {
  "snippet": {
-  "title": "SQL Query Execution Order ka secret: Interview me kaise impress kare? 🤯 #shorts",
+  "title": "SQL VIEW: Lambi Query se Bhasmo! 🤯 5 Sec Trick #shorts",
   "tags": [
-   "query execution order sql",
-   "sql interview tips hindi",
-   "sql basics hindi",
-   "sql tutorial in hindi",
-   "sql execution steps",
-   "sql from where group by",
-   "sql having clause example",
-   "sql order by limit",
-   "sql alias where mistake",
+   "view in sql",
+   "sql view in hindi",
+   "create view syntax",
    "sql interview questions",
-   "sql for data analyst",
-   "sql for backend jobs",
-   "sql short tutorial",
-   "sql short video",
-   "sql in roman hinglish",
+   "sql tutorial for beginners",
+   "virtual table sql",
+   "sql tricks and tips",
+   "data analyst sql",
+   "sql in 30 seconds",
+   "advanced sql basics",
+   "interview prep sql",
+   "hinglish sql tutorial",
+   "sql for freshers",
+   "backend dev sql",
+   "database concepts",
    "sql query optimization",
-   "sql select order",
-   "sql aggregate functions",
-   "sql group by example",
-   "sql having vs where",
-   "sql limit clause"
+   "virtual table explained",
+   "sql common mistakes",
+   "learn sql fast",
+   "tech shorts india",
+   "coding in hindi",
+   "sql database tutorial",
+   "job interview prep"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -40,8 +42,8 @@ Next: SQL044
  }
 }
 Cover intro added (1s)
-Downloaded 9.7 MB, uploading to YouTube…
+Downloaded 11.5 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL044: https://youtube.com/shorts/nVimeHmE2ao  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL044']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL044']
+Uploaded SQL045: https://youtube.com/shorts/cwihPzm-VBs  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL045']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL045']
