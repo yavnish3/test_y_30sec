@@ -1,6 +1,6 @@
-run at 2026-12-04 04:07 UTC
+run at 2026-12-04 05:08 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
-exit code: 1
+exit code: 0
 
 Next: SQL043
 {
@@ -43,8 +43,9 @@ Next: SQL043
   "embeddable": true
  }
 }
-Could not refresh the YouTube token (400): {
-  "error": "invalid_grant",
-  "error_description": "Token has been expired or revoked."
-}
-If it says invalid_grant: run get_token.py again and update YT_REFRESH_TOKEN.
+Cover intro added (1s)
+Downloaded 9.8 MB, uploading to YouTube…
+Thumbnail: set
+Uploaded SQL043: https://youtube.com/shorts/TNPNnrXuSyM  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL043']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL043']
