@@ -1,37 +1,33 @@
-run at 2026-12-04 05:08 UTC
+run at 2026-12-04 09:08 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-Next: SQL043
+Next: SQL044
 {
  "snippet": {
-  "title": "SQL Date Functions: Aaj ki date se bachpan tak ka hisaab? 📅 #shorts",
+  "title": "SQL Query Execution Order ka secret: Interview me kaise impress kare? 🤯 #shorts",
   "tags": [
-   "sql date functions",
-   "sql date functions in hindi",
-   "date functions sql",
-   "sql date query",
-   "sql interview questions",
+   "query execution order sql",
+   "sql interview tips hindi",
+   "sql basics hindi",
    "sql tutorial in hindi",
-   "sql for beginners",
-   "current_date sql",
-   "getdate sql",
-   "datediff sql",
-   "extract year sql",
-   "sql date format",
-   "sql queries for interview",
-   "data analyst skills",
-   "backend interview prep",
-   "sql course in hindi",
-   "the 30 sec dev",
-   "sql basics",
-   "sql advanced basics",
-   "learn sql online",
-   "sql syntax",
-   "database tutorial",
-   "sql interview prep",
-   "sql data types",
-   "sql"
+   "sql execution steps",
+   "sql from where group by",
+   "sql having clause example",
+   "sql order by limit",
+   "sql alias where mistake",
+   "sql interview questions",
+   "sql for data analyst",
+   "sql for backend jobs",
+   "sql short tutorial",
+   "sql short video",
+   "sql in roman hinglish",
+   "sql query optimization",
+   "sql select order",
+   "sql aggregate functions",
+   "sql group by example",
+   "sql having vs where",
+   "sql limit clause"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -44,8 +40,8 @@ Next: SQL043
  }
 }
 Cover intro added (1s)
-Downloaded 9.8 MB, uploading to YouTube…
+Downloaded 9.7 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL043: https://youtube.com/shorts/TNPNnrXuSyM  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL043']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL043']
+Uploaded SQL044: https://youtube.com/shorts/nVimeHmE2ao  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL044']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL044']
