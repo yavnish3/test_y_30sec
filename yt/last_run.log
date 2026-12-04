@@ -1,37 +1,36 @@
-run at 2026-12-04 17:09 UTC
+run at 2026-12-04 21:09 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-Next: SQL046
+Next: SQL047
 {
  "snippet": {
-  "title": "Query 100x fast karni hai? SQL me INDEX kaise use karein? 🔥 #shorts",
+  "title": "Second Highest Salary in SQL: 90% Galti Karta Hai! 🎯 30s Trick #shorts",
   "tags": [
-   "index in sql",
-   "sql index in hindi",
-   "sql interview questions",
-   "create index sql",
-   "sql tutorial for beginners",
-   "sql queries optimization",
-   "how to use index in sql",
-   "sql performance tuning",
+   "second highest salary sql",
    "sql in hindi",
-   "sql course",
-   "database indexing",
-   "sql interview prep",
-   "sql commands",
-   "backend development",
-   "data analyst skills",
-   "sql tips and tricks",
-   "sql indexing guide",
-   "sql where clause",
-   "sql join optimization",
-   "fast sql queries",
-   "sql mistakes to avoid",
-   "sql full course",
-   "learn sql fast",
-   "index",
-   "sql"
+   "sql interview questions",
+   "sql for beginners",
+   "data analyst interview",
+   "sql tricks in hindi",
+   "nth highest salary sql",
+   "distinct limit offset",
+   "sql query optimization",
+   "interview prep 2024",
+   "sql subquery example",
+   "max salary sql",
+   "backend interview sql",
+   "freshers job prep",
+   "sql basics hindi",
+   "common sql mistakes",
+   "sql short tutorial",
+   "tech interview tips",
+   "sql course hindi",
+   "data science sql",
+   "sql practice questions",
+   "quick sql tips",
+   "sql",
+   "mysql"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -44,8 +43,8 @@ Next: SQL046
  }
 }
 Cover intro added (1s)
-Downloaded 10.6 MB, uploading to YouTube…
+Downloaded 11.1 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL046: https://youtube.com/shorts/4ZBV9j3eEsU  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL046']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL046']
+Uploaded SQL047: https://youtube.com/shorts/IGTf2gCRjN8  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL047']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL047']
