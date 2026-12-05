@@ -1,33 +1,34 @@
-run at 2026-12-05 09:10 UTC
+run at 2026-12-05 13:10 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-Next: SQL050
+Next: SQL051
 {
  "snippet": {
-  "title": "Conditional Aggregation in SQL: Ek Query, Das Counts? 🤹 #shorts",
+  "title": "SQL ROLLUP (Subtotal + Grand Total) in 30 Sec? 🤯 Interview Hack! #shorts",
   "tags": [
-   "conditional aggregation sql",
-   "sql conditional aggregation",
-   "sql case when count",
-   "sql sum case example",
-   "sql interview question",
-   "sql tutorial hindi",
    "sql tutorial in hindi",
-   "sql for beginners",
-   "sql interview tips",
-   "data analyst sql",
-   "sql group by case",
+   "sql rollup function",
+   "sql interview questions",
+   "rollup grand total sql",
+   "mysql with rollup",
+   "postgresql rollup",
    "sql aggregate functions",
-   "sql case when syntax",
-   "sql conditional count",
-   "sql case when else 0",
-   "sql case when missing else",
-   "sql aggregate advanced",
-   "sql short tutorial",
-   "sql hindi short",
-   "sql learning hindi",
-   "sql query examples",
+   "sql for beginners",
+   "data analyst sql",
+   "sql tricks and tips",
+   "sql in hindi",
+   "rollup vs cube sql",
+   "sql grand total calculation",
+   "group by rollup sql",
+   "sql null grand total",
+   "coding in hindi",
+   "backend developer sql",
+   "freshers sql interview",
+   "sql database tutorial",
+   "learn sql in hindi",
+   "rollup subtotal example",
+   "the30secdev",
    "sql"
   ],
   "categoryId": "27",
@@ -41,8 +42,8 @@ Next: SQL050
  }
 }
 Cover intro added (1s)
-Downloaded 10.0 MB, uploading to YouTube…
+Downloaded 10.7 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL050: https://youtube.com/shorts/mqq8f27UkfY  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL050']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL050']
+Uploaded SQL051: https://youtube.com/shorts/g6hcLixNLz8  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL051']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL051']
