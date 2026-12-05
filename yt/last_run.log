@@ -1,36 +1,34 @@
-run at 2026-12-04 21:09 UTC
+run at 2026-12-05 01:10 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-Next: SQL047
+Next: SQL048
 {
  "snippet": {
-  "title": "Second Highest Salary in SQL: 90% Galti Karta Hai! 🎯 30s Trick #shorts",
+  "title": "SQL Basics Recap: Poori SQL 45 second mein yaad hai kya? 🤯 #shorts",
   "tags": [
-   "second highest salary sql",
-   "sql in hindi",
+   "sql basics recap",
+   "sql basics recap in hindi",
    "sql interview questions",
-   "sql for beginners",
-   "data analyst interview",
-   "sql tricks in hindi",
-   "nth highest salary sql",
-   "distinct limit offset",
-   "sql query optimization",
-   "interview prep 2024",
-   "sql subquery example",
-   "max salary sql",
-   "backend interview sql",
-   "freshers job prep",
-   "sql basics hindi",
-   "common sql mistakes",
-   "sql short tutorial",
-   "tech interview tips",
-   "sql course hindi",
-   "data science sql",
+   "sql tutorial for beginners",
+   "sql queries practice",
+   "sql join in hindi",
+   "group by having sql",
+   "sql in 1 minute",
+   "sql crash course",
+   "data analyst sql",
+   "sql for freshers",
+   "sql select statement",
+   "sql update delete insert",
+   "sql order by limit",
+   "sql aggregations",
+   "sql interview preparation",
    "sql practice questions",
-   "quick sql tips",
-   "sql",
-   "mysql"
+   "learn sql fast",
+   "sql hindi tutorials",
+   "backend interview sql",
+   "sql basics for beginners",
+   "sql revision"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -43,8 +41,8 @@ Next: SQL047
  }
 }
 Cover intro added (1s)
-Downloaded 11.1 MB, uploading to YouTube…
+Downloaded 11.0 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL047: https://youtube.com/shorts/IGTf2gCRjN8  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL047']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL047']
+Uploaded SQL048: https://youtube.com/shorts/Pg2sg-_u6k8  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL048']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL048']
