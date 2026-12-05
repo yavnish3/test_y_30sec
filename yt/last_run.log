@@ -1,39 +1,30 @@
-run at 2026-12-05 17:11 UTC
+run at 2026-12-05 21:11 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-Next: SQL052
+Next: SQL053
 {
  "snippet": {
-  "title": "SQL Pivot with CASE: Excel jaisa magic ek query mein! 🔄 #shorts",
+  "title": "Window Functions kya hain? SQL ka secret tool – interview me kaise use kare? 🪟 #shorts",
   "tags": [
-   "pivot with case",
-   "sql pivot",
-   "sql case when",
-   "sql interview questions",
-   "sql tutorial in hindi",
-   "sql pivot table",
-   "rows to columns sql",
+   "window functions sql",
+   "sql window functions tutorial",
+   "sql interview question window",
+   "sql average over clause",
+   "sql over keyword hindi",
+   "sql over function example",
+   "sql window function hindi",
+   "sql group by vs window",
+   "sql window function mistake",
+   "sql where over not allowed",
+   "sql over partition by",
+   "sql window function for salary",
+   "sql avg over example",
+   "sql window function interview",
+   "sql short tutorial hindi",
+   "sql basics hindi",
    "sql for data analyst",
-   "advanced sql queries",
-   "sql interview prep",
-   "sql case statement",
-   "sql group by",
-   "sql sum case",
-   "sql tricks",
-   "sql course in hindi",
-   "database queries",
-   "sql queries for interview",
-   "learn sql",
-   "backend interview",
-   "data analyst interview",
-   "sql basics",
-   "sql in hindi",
-   "sql query optimization",
-   "sql aggregations",
-   "sql practice",
-   "sql",
-   "pivot"
+   "sql interview preparation"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -46,8 +37,8 @@ Next: SQL052
  }
 }
 Cover intro added (1s)
-Downloaded 10.3 MB, uploading to YouTube…
+Downloaded 10.4 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL052: https://youtube.com/shorts/M1ayAzZ2pJY  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL052']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL052']
+Uploaded SQL053: https://youtube.com/shorts/Rsuugg_9gbI  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL053']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL053']
