@@ -1,35 +1,39 @@
-run at 2026-12-05 13:10 UTC
+run at 2026-12-05 17:11 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-Next: SQL051
+Next: SQL052
 {
  "snippet": {
-  "title": "SQL ROLLUP (Subtotal + Grand Total) in 30 Sec? 🤯 Interview Hack! #shorts",
+  "title": "SQL Pivot with CASE: Excel jaisa magic ek query mein! 🔄 #shorts",
   "tags": [
-   "sql tutorial in hindi",
-   "sql rollup function",
+   "pivot with case",
+   "sql pivot",
+   "sql case when",
    "sql interview questions",
-   "rollup grand total sql",
-   "mysql with rollup",
-   "postgresql rollup",
-   "sql aggregate functions",
-   "sql for beginners",
-   "data analyst sql",
-   "sql tricks and tips",
+   "sql tutorial in hindi",
+   "sql pivot table",
+   "rows to columns sql",
+   "sql for data analyst",
+   "advanced sql queries",
+   "sql interview prep",
+   "sql case statement",
+   "sql group by",
+   "sql sum case",
+   "sql tricks",
+   "sql course in hindi",
+   "database queries",
+   "sql queries for interview",
+   "learn sql",
+   "backend interview",
+   "data analyst interview",
+   "sql basics",
    "sql in hindi",
-   "rollup vs cube sql",
-   "sql grand total calculation",
-   "group by rollup sql",
-   "sql null grand total",
-   "coding in hindi",
-   "backend developer sql",
-   "freshers sql interview",
-   "sql database tutorial",
-   "learn sql in hindi",
-   "rollup subtotal example",
-   "the30secdev",
-   "sql"
+   "sql query optimization",
+   "sql aggregations",
+   "sql practice",
+   "sql",
+   "pivot"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -42,8 +46,8 @@ Next: SQL051
  }
 }
 Cover intro added (1s)
-Downloaded 10.7 MB, uploading to YouTube…
+Downloaded 10.3 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL051: https://youtube.com/shorts/g6hcLixNLz8  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL051']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL051']
+Uploaded SQL052: https://youtube.com/shorts/M1ayAzZ2pJY  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL052']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL052']
