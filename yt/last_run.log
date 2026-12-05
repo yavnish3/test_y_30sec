@@ -1,34 +1,35 @@
-run at 2026-12-05 01:10 UTC
+run at 2026-12-05 05:10 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-Next: SQL048
+Next: SQL049
 {
  "snippet": {
-  "title": "SQL Basics Recap: Poori SQL 45 second mein yaad hai kya? 🤯 #shorts",
+  "title": "GROUP BY Multiple Columns in SQL | Ek Gali Se Mann Nahi Bhra? 🤯 #shorts",
   "tags": [
-   "sql basics recap",
-   "sql basics recap in hindi",
+   "sql group by multiple columns",
+   "group by in sql hindi",
    "sql interview questions",
-   "sql tutorial for beginners",
-   "sql queries practice",
-   "sql join in hindi",
-   "group by having sql",
-   "sql in 1 minute",
-   "sql crash course",
+   "group by two columns sql",
+   "sql tutorial in hindi",
+   "aggregate functions sql",
+   "group by syntax",
+   "sql for beginners",
    "data analyst sql",
-   "sql for freshers",
-   "sql select statement",
-   "sql update delete insert",
-   "sql order by limit",
-   "sql aggregations",
-   "sql interview preparation",
+   "sql query examples",
+   "group by common mistake",
+   "select group by sql",
+   "sql tricks and tips",
+   "backend developer sql",
    "sql practice questions",
-   "learn sql fast",
-   "sql hindi tutorials",
-   "backend interview sql",
-   "sql basics for beginners",
-   "sql revision"
+   "group by with count",
+   "sql in hinglish",
+   "tech interview prep",
+   "sql advanced topics",
+   "group by distinct",
+   "sql exam prep",
+   "sql",
+   "learnsql"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -41,8 +42,8 @@ Next: SQL048
  }
 }
 Cover intro added (1s)
-Downloaded 11.0 MB, uploading to YouTube…
+Downloaded 10.9 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL048: https://youtube.com/shorts/Pg2sg-_u6k8  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL048']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL048']
+Uploaded SQL049: https://youtube.com/shorts/ANI4dptWAN0  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL049']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL049']
