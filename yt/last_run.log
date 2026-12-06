@@ -1,32 +1,33 @@
-run at 2026-12-06 17:12 UTC
+run at 2026-12-06 21:13 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-Next: SQL058
+Next: SQL059
 {
  "snippet": {
-  "title": "Top N per Group in SQL 🔥 Har Dept ka Boss Nikalo Easy Tarike se! #shorts",
+  "title": "Running Total in SQL kaise nikale? Paisa jodte jao 💰 #shorts",
   "tags": [
-   "top n per group in sql",
-   "top n per group sql interview",
-   "window functions in sql",
-   "row_number partition by",
-   "sql queries interview questions",
+   "running total in sql",
+   "sql running total",
+   "cumulative sum in sql",
+   "sql window functions",
+   "sql sum over order by",
    "sql tutorial in hindi",
-   "data analyst sql interview",
-   "sql interview preparation",
-   "sqlcte tutorial",
-   "sql subquery example",
-   "sql in hindi",
-   "the 30 sec dev",
-   "sql trick",
-   "sql interview queries",
-   "highest salary per department",
-   "sql rank vs row_number",
-   "sql advanced queries",
-   "database interview questions",
+   "sql interview questions",
+   "sql queries for interview",
+   "sql partition by",
+   "sql for data analysis",
+   "data analyst interview sql",
    "backend developer sql",
-   "sql crash course"
+   "sql course in hindi",
+   "sql sum over partition by",
+   "learn sql in 1 minute",
+   "sql tips and tricks",
+   "sql interview prep",
+   "sql advanced queries",
+   "sql order by trick",
+   "sql basics to advanced",
+   "running total"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -39,8 +40,8 @@ Next: SQL058
  }
 }
 Cover intro added (1s)
-Downloaded 10.5 MB, uploading to YouTube…
+Downloaded 10.2 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL058: https://youtube.com/shorts/abR8MtO5Ufc  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL058']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL058']
+Uploaded SQL059: https://youtube.com/shorts/S7x_tuMQ4bU  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL059']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL059']
