@@ -1,30 +1,34 @@
-run at 2026-12-05 21:11 UTC
+run at 2026-12-06 01:11 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-Next: SQL053
+Next: SQL054
 {
  "snippet": {
-  "title": "Window Functions kya hain? SQL ka secret tool – interview me kaise use kare? 🪟 #shorts",
+  "title": "Aggregate vs Window (PARTITION BY) in SQL: Confusion khatam! 🤯 Pt. 54 #shorts",
   "tags": [
-   "window functions sql",
-   "sql window functions tutorial",
-   "sql interview question window",
-   "sql average over clause",
-   "sql over keyword hindi",
-   "sql over function example",
-   "sql window function hindi",
-   "sql group by vs window",
-   "sql window function mistake",
-   "sql where over not allowed",
-   "sql over partition by",
-   "sql window function for salary",
-   "sql avg over example",
-   "sql window function interview",
-   "sql short tutorial hindi",
-   "sql basics hindi",
+   "aggregate vs window partition by",
+   "partition by vs group by sql",
+   "sql window functions in hindi",
+   "sql interview questions",
+   "sql tutorial in hindi",
    "sql for data analyst",
-   "sql interview preparation"
+   "sql queries for interview",
+   "sql partition by example",
+   "avg over partition by sql",
+   "sql in hindi",
+   "the 30 sec dev",
+   "sql basics",
+   "sql course",
+   "database queries",
+   "sql joins vs window",
+   "sql interview prep",
+   "sql learning",
+   "backend developer sql",
+   "sql fresher interview",
+   "data analyst skills",
+   "sql functions",
+   "sql coding"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -37,8 +41,8 @@ Next: SQL053
  }
 }
 Cover intro added (1s)
-Downloaded 10.4 MB, uploading to YouTube…
+Downloaded 10.9 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL053: https://youtube.com/shorts/Rsuugg_9gbI  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL053']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL053']
+Uploaded SQL054: https://youtube.com/shorts/F_DIYkS-zZU  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL054']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL054']
