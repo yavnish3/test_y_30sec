@@ -1,35 +1,36 @@
-run at 2026-12-06 09:12 UTC
+run at 2026-12-06 13:12 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-Next: SQL056
+Next: SQL057
 {
  "snippet": {
-  "title": "RANK vs DENSE_RANK SQL Interview Ka Twist! 🤯 Kahan use karein? #shorts",
+  "title": "PARTITION BY se milao har dept ka topper! SQL interview secret 🏅 #shorts",
   "tags": [
-   "rank vs dense rank",
+   "partition by sql",
    "sql window functions",
-   "sql in hindi",
    "sql interview questions",
-   "row number vs rank",
-   "nth highest in sql",
-   "sql for beginners",
-   "data analyst sql",
    "sql tutorial hindi",
-   "dense rank example",
-   "rank function sql",
-   "window function sql",
-   "sql tricks",
-   "coding in hindi",
-   "backend developer skills",
-   "sql questions freshers",
-   "rank gap in sql",
-   "dense rank vs rank",
-   "sql query examples",
-   "technical interview prep",
-   "sql basics hindi",
-   "window functions hindi",
-   "sql ranking functions"
+   "sql ranking",
+   "row_number partition by",
+   "sql partition by example",
+   "sql partition by tutorial",
+   "sql in hindi",
+   "sql for beginners",
+   "data analyst interview",
+   "backend sql interview",
+   "sql cheat sheet",
+   "sql ranking per department",
+   "sql order by",
+   "sql over clause",
+   "sql partition by mistake",
+   "sql over order by partition",
+   "sql tips",
+   "sql basics",
+   "learn sql fast",
+   "sql hindi tutorial",
+   "sql short video",
+   "sql"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -42,8 +43,8 @@ Next: SQL056
  }
 }
 Cover intro added (1s)
-Downloaded 10.4 MB, uploading to YouTube…
+Downloaded 10.9 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL056: https://youtube.com/shorts/YHI-Vdz8ats  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL056']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL056']
+Uploaded SQL057: https://youtube.com/shorts/v6znbWldafc  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL057']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL057']
