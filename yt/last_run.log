@@ -1,37 +1,35 @@
-run at 2026-12-06 05:12 UTC
+run at 2026-12-06 09:12 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-Next: SQL055
+Next: SQL056
 {
  "snippet": {
-  "title": "ROW_NUMBER() se har row ko roll number do! SQL interview hack 🎒📊 #shorts",
+  "title": "RANK vs DENSE_RANK SQL Interview Ka Twist! 🤯 Kahan use karein? #shorts",
   "tags": [
-   "sql tutorial hindi",
-   "row_number sql",
+   "rank vs dense rank",
    "sql window functions",
-   "sql interview questions",
-   "sql rank functions",
-   "how to use row_number",
-   "sql duplicate rows",
-   "sql ranking",
-   "sql order by",
-   "sql select statement",
-   "sql for beginners",
    "sql in hindi",
-   "sql short tutorial",
-   "sql interview prep",
-   "row_number over",
-   "row_number example",
-   "sql rank duplicate",
-   "sql rank tie breaker",
+   "sql interview questions",
+   "row number vs rank",
+   "nth highest in sql",
+   "sql for beginners",
+   "data analyst sql",
+   "sql tutorial hindi",
+   "dense rank example",
+   "rank function sql",
+   "window function sql",
+   "sql tricks",
+   "coding in hindi",
+   "backend developer skills",
+   "sql questions freshers",
+   "rank gap in sql",
+   "dense rank vs rank",
    "sql query examples",
-   "sql tips india",
-   "sql coding interview",
+   "technical interview prep",
    "sql basics hindi",
-   "sql concepts hindi",
-   "learn sql fast",
-   "sql"
+   "window functions hindi",
+   "sql ranking functions"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -44,8 +42,8 @@ Next: SQL055
  }
 }
 Cover intro added (1s)
-Downloaded 11.5 MB, uploading to YouTube…
+Downloaded 10.4 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL055: https://youtube.com/shorts/nIx6KBzL-Kw  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL055']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL055']
+Uploaded SQL056: https://youtube.com/shorts/YHI-Vdz8ats  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL056']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL056']
