@@ -1,36 +1,32 @@
-run at 2026-12-06 13:12 UTC
+run at 2026-12-06 17:12 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-Next: SQL057
+Next: SQL058
 {
  "snippet": {
-  "title": "PARTITION BY se milao har dept ka topper! SQL interview secret 🏅 #shorts",
+  "title": "Top N per Group in SQL 🔥 Har Dept ka Boss Nikalo Easy Tarike se! #shorts",
   "tags": [
-   "partition by sql",
-   "sql window functions",
-   "sql interview questions",
-   "sql tutorial hindi",
-   "sql ranking",
+   "top n per group in sql",
+   "top n per group sql interview",
+   "window functions in sql",
    "row_number partition by",
-   "sql partition by example",
-   "sql partition by tutorial",
+   "sql queries interview questions",
+   "sql tutorial in hindi",
+   "data analyst sql interview",
+   "sql interview preparation",
+   "sqlcte tutorial",
+   "sql subquery example",
    "sql in hindi",
-   "sql for beginners",
-   "data analyst interview",
-   "backend sql interview",
-   "sql cheat sheet",
-   "sql ranking per department",
-   "sql order by",
-   "sql over clause",
-   "sql partition by mistake",
-   "sql over order by partition",
-   "sql tips",
-   "sql basics",
-   "learn sql fast",
-   "sql hindi tutorial",
-   "sql short video",
-   "sql"
+   "the 30 sec dev",
+   "sql trick",
+   "sql interview queries",
+   "highest salary per department",
+   "sql rank vs row_number",
+   "sql advanced queries",
+   "database interview questions",
+   "backend developer sql",
+   "sql crash course"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -43,8 +39,8 @@ Next: SQL057
  }
 }
 Cover intro added (1s)
-Downloaded 10.9 MB, uploading to YouTube…
+Downloaded 10.5 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL057: https://youtube.com/shorts/v6znbWldafc  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL057']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL057']
+Uploaded SQL058: https://youtube.com/shorts/abR8MtO5Ufc  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL058']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL058']
