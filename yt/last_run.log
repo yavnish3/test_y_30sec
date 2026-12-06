@@ -1,34 +1,37 @@
-run at 2026-12-06 01:11 UTC
+run at 2026-12-06 05:12 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-Next: SQL054
+Next: SQL055
 {
  "snippet": {
-  "title": "Aggregate vs Window (PARTITION BY) in SQL: Confusion khatam! 🤯 Pt. 54 #shorts",
+  "title": "ROW_NUMBER() se har row ko roll number do! SQL interview hack 🎒📊 #shorts",
   "tags": [
-   "aggregate vs window partition by",
-   "partition by vs group by sql",
-   "sql window functions in hindi",
+   "sql tutorial hindi",
+   "row_number sql",
+   "sql window functions",
    "sql interview questions",
-   "sql tutorial in hindi",
-   "sql for data analyst",
-   "sql queries for interview",
-   "sql partition by example",
-   "avg over partition by sql",
+   "sql rank functions",
+   "how to use row_number",
+   "sql duplicate rows",
+   "sql ranking",
+   "sql order by",
+   "sql select statement",
+   "sql for beginners",
    "sql in hindi",
-   "the 30 sec dev",
-   "sql basics",
-   "sql course",
-   "database queries",
-   "sql joins vs window",
+   "sql short tutorial",
    "sql interview prep",
-   "sql learning",
-   "backend developer sql",
-   "sql fresher interview",
-   "data analyst skills",
-   "sql functions",
-   "sql coding"
+   "row_number over",
+   "row_number example",
+   "sql rank duplicate",
+   "sql rank tie breaker",
+   "sql query examples",
+   "sql tips india",
+   "sql coding interview",
+   "sql basics hindi",
+   "sql concepts hindi",
+   "learn sql fast",
+   "sql"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -41,8 +44,8 @@ Next: SQL054
  }
 }
 Cover intro added (1s)
-Downloaded 10.9 MB, uploading to YouTube…
+Downloaded 11.5 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL054: https://youtube.com/shorts/F_DIYkS-zZU  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL054']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL054']
+Uploaded SQL055: https://youtube.com/shorts/nIx6KBzL-Kw  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL055']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL055']
