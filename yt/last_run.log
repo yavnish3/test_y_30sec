@@ -1,37 +1,36 @@
-run at 2026-12-07 09:13 UTC
+run at 2026-12-07 13:13 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-Next: SQL062
+Next: SQL063
 {
  "snippet": {
-  "title": "SQL mein LEAD() function kaise use karein? 🔮 Future rows dekho! #shorts",
+  "title": "SQL NTILE() Interview Trick: Data 50-50 Kaise Baanto? 🪣💡 #shorts",
   "tags": [
-   "lead function in sql",
-   "sql lead function",
+   "ntile in sql",
+   "ntile sql interview",
    "sql window functions",
-   "sql interview questions",
-   "sql tutorial in hindi",
-   "lead vs lag sql",
-   "sql queries for interview",
-   "data analyst interview sql",
    "sql in hindi",
-   "advanced sql tutorial",
-   "sql training",
-   "the 30 sec dev",
-   "sql lag and lead",
-   "sql analytics",
-   "learn sql fast",
-   "sql functions",
-   "postgresql tutorial",
-   "mysql tutorial",
-   "sql interview prep",
-   "database tutorial",
-   "sql course",
-   "sql coding",
-   "sql basics",
-   "sql practice",
-   "sql fresher interview"
+   "sql tutorial in hindi",
+   "sql interview questions",
+   "ntile explanation",
+   "top percent in sql",
+   "sql for beginners",
+   "sql shorts",
+   "data analysis sql",
+   "sql ranking functions",
+   "learn sql in hindi",
+   "sql tricks and tips",
+   "interview prep sql",
+   "fresher sql interview",
+   "sql bucketing",
+   "quartile in sql",
+   "sql query examples",
+   "the30sec_dev",
+   "coding in hindi",
+   "sql window functions hindi",
+   "favouritism in ntile",
+   "top 25 percent sql"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -44,8 +43,8 @@ Next: SQL062
  }
 }
 Cover intro added (1s)
-Downloaded 10.1 MB, uploading to YouTube…
+Downloaded 11.3 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL062: https://youtube.com/shorts/M8Y1_Q_T6QM  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL062']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL062']
+Uploaded SQL063: https://youtube.com/shorts/AdqbQ4h3lSk  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL063']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL063']
