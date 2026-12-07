@@ -1,38 +1,37 @@
-run at 2026-12-07 17:14 UTC
+run at 2026-12-07 21:14 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-Next: SQL064
+Next: SQL065
 {
  "snippet": {
-  "title": "SQL FIRST_VALUE & LAST_VALUE Interview Trap! 🪤 Pt. 64 #shorts",
+  "title": "Percent of Total in SQL ka secret formula? 🚀🍕 #shorts",
   "tags": [
-   "first_value last_value sql",
+   "sql percent of total",
+   "percent of total sql",
    "sql window functions",
+   "sql tutorial hindi",
    "sql interview questions",
-   "sql in hindi",
-   "first value sql",
-   "last value sql",
-   "sql tutorial in hindi",
-   "data analyst interview",
-   "sql queries practice",
-   "advanced sql tutorial",
-   "sql interview prep",
+   "sql percentage calculation",
+   "sql sum over",
+   "sql round function",
    "sql partition by",
-   "sql order by",
-   "sql framing clause",
-   "sql traps",
-   "sql mistakes",
-   "sql for beginners",
-   "sql course",
-   "backend interview",
-   "sql tech shorts",
-   "sql functions",
-   "database tutorial",
+   "sql beginners guide",
+   "sql interview prep",
+   "sql tips and tricks",
    "sql data analysis",
-   "sql coding",
-   "sql practice",
-   "sql"
+   "sql for data analyst",
+   "sql salary percentage",
+   "sql query examples",
+   "sql learning hindi",
+   "sql short tutorial",
+   "sql short video",
+   "sql in hindi",
+   "sql basics",
+   "sql advanced",
+   "sql interview guide",
+   "sql",
+   "coding"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -45,8 +44,14 @@ Next: SQL064
  }
 }
 Cover intro added (1s)
-Downloaded 13.4 MB, uploading to YouTube…
-Thumbnail: set
-Uploaded SQL064: https://youtube.com/shorts/Mk3ZG9isVdI  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL064']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL064']
+Downloaded 10.8 MB, uploading to YouTube…
+Thumbnail: failed (403) {
+  "error": {
+    "code": 403,
+    "message": "The thumbnail can't be set for the specified video. The request might not be properly authorized.",
+    "errors": [
+      {
+        "message": "The thum
+Uploaded SQL065: https://youtube.com/shorts/iRqm1iWQbfU  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL065']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL065']
