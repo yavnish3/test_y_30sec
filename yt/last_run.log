@@ -1,35 +1,36 @@
-run at 2026-12-07 01:13 UTC
+run at 2026-12-07 05:13 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-Next: SQL060
+Next: SQL061
 {
  "snippet": {
-  "title": "SQL Moving Average (ROWS BETWEEN) Trick 📊 30 Sec Mein #shorts",
+  "title": "LAG() SQL se pichle mahine ka growth kaise nikaloge? 📈👀 #shorts",
   "tags": [
-   "sql tutorial in hindi",
-   "moving average in sql",
+   "lag function sql",
+   "lag() sql hindi",
    "sql window functions",
-   "rows between in sql",
+   "sql lag interview",
+   "sql growth calculation",
+   "sql lag example",
+   "sql tutorial hindi",
    "sql interview questions",
+   "sql basics",
    "sql for beginners",
-   "sliding window sql",
-   "sql tricks",
-   "data analyst sql",
-   "backend developer sql",
-   "sql query examples",
-   "moving average query",
-   "sql doubt solving",
-   "coding tips",
-   "tech shorts",
-   "learn sql fast",
-   "sql in 30 seconds",
-   "window functions explained",
-   "sql performance tips",
-   "freshers sql interview",
-   "data analytics sql",
-   "sql coding challenge",
-   "hindi sql tutorial"
+   "sql interview prep",
+   "window function sql",
+   "lag in sql tutorial",
+   "how to use lag sql",
+   "sql lag syntax",
+   "sql lag over clause",
+   "sql null handling",
+   "sql growth query",
+   "sql select lag",
+   "sql lag two rows",
+   "sql lag previous row",
+   "sql data analysis",
+   "sql data engineer",
+   "sql for data analyst"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -42,8 +43,8 @@ Next: SQL060
  }
 }
 Cover intro added (1s)
-Downloaded 11.9 MB, uploading to YouTube…
+Downloaded 11.6 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL060: https://youtube.com/shorts/B1LM9_HS5Q0  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL060']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL060']
+Uploaded SQL061: https://youtube.com/shorts/18G93vxjQ6I  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL061']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL061']
