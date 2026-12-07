@@ -1,36 +1,38 @@
-run at 2026-12-07 13:13 UTC
+run at 2026-12-07 17:14 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-Next: SQL063
+Next: SQL064
 {
  "snippet": {
-  "title": "SQL NTILE() Interview Trick: Data 50-50 Kaise Baanto? 🪣💡 #shorts",
+  "title": "SQL FIRST_VALUE & LAST_VALUE Interview Trap! 🪤 Pt. 64 #shorts",
   "tags": [
-   "ntile in sql",
-   "ntile sql interview",
+   "first_value last_value sql",
    "sql window functions",
-   "sql in hindi",
-   "sql tutorial in hindi",
    "sql interview questions",
-   "ntile explanation",
-   "top percent in sql",
+   "sql in hindi",
+   "first value sql",
+   "last value sql",
+   "sql tutorial in hindi",
+   "data analyst interview",
+   "sql queries practice",
+   "advanced sql tutorial",
+   "sql interview prep",
+   "sql partition by",
+   "sql order by",
+   "sql framing clause",
+   "sql traps",
+   "sql mistakes",
    "sql for beginners",
-   "sql shorts",
-   "data analysis sql",
-   "sql ranking functions",
-   "learn sql in hindi",
-   "sql tricks and tips",
-   "interview prep sql",
-   "fresher sql interview",
-   "sql bucketing",
-   "quartile in sql",
-   "sql query examples",
-   "the30sec_dev",
-   "coding in hindi",
-   "sql window functions hindi",
-   "favouritism in ntile",
-   "top 25 percent sql"
+   "sql course",
+   "backend interview",
+   "sql tech shorts",
+   "sql functions",
+   "database tutorial",
+   "sql data analysis",
+   "sql coding",
+   "sql practice",
+   "sql"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -43,8 +45,8 @@ Next: SQL063
  }
 }
 Cover intro added (1s)
-Downloaded 11.3 MB, uploading to YouTube…
+Downloaded 13.4 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL063: https://youtube.com/shorts/AdqbQ4h3lSk  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL063']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL063']
+Uploaded SQL064: https://youtube.com/shorts/Mk3ZG9isVdI  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL064']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL064']
