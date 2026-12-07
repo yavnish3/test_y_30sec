@@ -1,36 +1,37 @@
-run at 2026-12-07 05:13 UTC
+run at 2026-12-07 09:13 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-Next: SQL061
+Next: SQL062
 {
  "snippet": {
-  "title": "LAG() SQL se pichle mahine ka growth kaise nikaloge? 📈👀 #shorts",
+  "title": "SQL mein LEAD() function kaise use karein? 🔮 Future rows dekho! #shorts",
   "tags": [
-   "lag function sql",
-   "lag() sql hindi",
+   "lead function in sql",
+   "sql lead function",
    "sql window functions",
-   "sql lag interview",
-   "sql growth calculation",
-   "sql lag example",
-   "sql tutorial hindi",
    "sql interview questions",
-   "sql basics",
-   "sql for beginners",
+   "sql tutorial in hindi",
+   "lead vs lag sql",
+   "sql queries for interview",
+   "data analyst interview sql",
+   "sql in hindi",
+   "advanced sql tutorial",
+   "sql training",
+   "the 30 sec dev",
+   "sql lag and lead",
+   "sql analytics",
+   "learn sql fast",
+   "sql functions",
+   "postgresql tutorial",
+   "mysql tutorial",
    "sql interview prep",
-   "window function sql",
-   "lag in sql tutorial",
-   "how to use lag sql",
-   "sql lag syntax",
-   "sql lag over clause",
-   "sql null handling",
-   "sql growth query",
-   "sql select lag",
-   "sql lag two rows",
-   "sql lag previous row",
-   "sql data analysis",
-   "sql data engineer",
-   "sql for data analyst"
+   "database tutorial",
+   "sql course",
+   "sql coding",
+   "sql basics",
+   "sql practice",
+   "sql fresher interview"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -43,8 +44,8 @@ Next: SQL061
  }
 }
 Cover intro added (1s)
-Downloaded 11.6 MB, uploading to YouTube…
+Downloaded 10.1 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL061: https://youtube.com/shorts/18G93vxjQ6I  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL061']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL061']
+Uploaded SQL062: https://youtube.com/shorts/M8Y1_Q_T6QM  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL062']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL062']
