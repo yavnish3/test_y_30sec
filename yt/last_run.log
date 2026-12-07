@@ -1,33 +1,35 @@
-run at 2026-12-06 21:13 UTC
+run at 2026-12-07 01:13 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-Next: SQL059
+Next: SQL060
 {
  "snippet": {
-  "title": "Running Total in SQL kaise nikale? Paisa jodte jao 💰 #shorts",
+  "title": "SQL Moving Average (ROWS BETWEEN) Trick 📊 30 Sec Mein #shorts",
   "tags": [
-   "running total in sql",
-   "sql running total",
-   "cumulative sum in sql",
-   "sql window functions",
-   "sql sum over order by",
    "sql tutorial in hindi",
+   "moving average in sql",
+   "sql window functions",
+   "rows between in sql",
    "sql interview questions",
-   "sql queries for interview",
-   "sql partition by",
-   "sql for data analysis",
-   "data analyst interview sql",
+   "sql for beginners",
+   "sliding window sql",
+   "sql tricks",
+   "data analyst sql",
    "backend developer sql",
-   "sql course in hindi",
-   "sql sum over partition by",
-   "learn sql in 1 minute",
-   "sql tips and tricks",
-   "sql interview prep",
-   "sql advanced queries",
-   "sql order by trick",
-   "sql basics to advanced",
-   "running total"
+   "sql query examples",
+   "moving average query",
+   "sql doubt solving",
+   "coding tips",
+   "tech shorts",
+   "learn sql fast",
+   "sql in 30 seconds",
+   "window functions explained",
+   "sql performance tips",
+   "freshers sql interview",
+   "data analytics sql",
+   "sql coding challenge",
+   "hindi sql tutorial"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -40,8 +42,8 @@ Next: SQL059
  }
 }
 Cover intro added (1s)
-Downloaded 10.2 MB, uploading to YouTube…
+Downloaded 11.9 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL059: https://youtube.com/shorts/S7x_tuMQ4bU  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL059']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL059']
+Uploaded SQL060: https://youtube.com/shorts/B1LM9_HS5Q0  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL060']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL060']
