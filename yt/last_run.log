@@ -1,34 +1,40 @@
-run at 2026-12-08 13:15 UTC
+run at 2026-12-08 17:16 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-Next: SQL069
+Next: SQL070
 {
  "snippet": {
-  "title": "Correlated Subquery SQL: Apne department se zyada kaun kamata? 🤔💰 #shorts",
+  "title": "EXISTS vs IN SQL: NOT IN ka NULL Trap 🚫💥 30 Sec #shorts",
   "tags": [
-   "correlated subquery sql",
-   "sql interview hindi",
-   "sql tutorial hindi",
-   "correlated subquery example",
-   "sql salary comparison",
-   "sql subquery vs join",
-   "sql cte and subqueries",
+   "sql tutorial in hindi",
+   "exists vs in sql",
    "sql interview questions",
-   "how to use correlated subquery",
-   "sql avg salary per dept",
-   "sql alias e dept",
-   "sql performance tips",
-   "window function sql",
+   "not in null problem",
+   "sql subqueries",
+   "data analyst jobs",
    "sql for beginners",
-   "sql hindi tutorial",
-   "sql data analyst job",
-   "sql backend interview",
-   "sql query optimization",
-   "sql best practices",
-   "learn sql in 30 sec",
+   "hindi sql class",
+   "backend interview",
+   "sql performance",
+   "exists vs in performance",
+   "sql bugs",
+   "database design",
+   "sql practice",
+   "freshers coding",
+   "tech shorts",
+   "sql interview tips",
+   "subquery tutorial",
+   "sql in hinglish",
+   "data science sql",
+   "mysql tutorial",
+   "postgresql tips",
+   "sql logic",
+   "coding shorts",
+   "interview prep",
+   "sql errors",
    "sql",
-   "learnsql"
+   "coding"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -43,6 +49,6 @@ Next: SQL069
 Cover intro added (1s)
 Downloaded 11.7 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL069: https://youtube.com/shorts/v7LjJenqUjg  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL069']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL069']
+Uploaded SQL070: https://youtube.com/shorts/xEuw7DEKJEM  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL070']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL070']
