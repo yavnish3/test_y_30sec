@@ -1,37 +1,35 @@
-run at 2026-12-07 21:14 UTC
+run at 2026-12-08 01:14 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-Next: SQL065
+Next: SQL066
 {
  "snippet": {
-  "title": "Percent of Total in SQL ka secret formula? 🚀🍕 #shorts",
+  "title": "Nth Highest Salary (DENSE_RANK): 1 Line SQL Trick 🥉 #shorts",
   "tags": [
-   "sql percent of total",
-   "percent of total sql",
-   "sql window functions",
-   "sql tutorial hindi",
+   "nth highest salary sql",
+   "dense_rank sql hindi",
    "sql interview questions",
-   "sql percentage calculation",
-   "sql sum over",
-   "sql round function",
-   "sql partition by",
-   "sql beginners guide",
-   "sql interview prep",
-   "sql tips and tricks",
-   "sql data analysis",
-   "sql for data analyst",
-   "sql salary percentage",
-   "sql query examples",
-   "sql learning hindi",
-   "sql short tutorial",
-   "sql short video",
-   "sql in hindi",
-   "sql basics",
-   "sql advanced",
-   "sql interview guide",
-   "sql",
-   "coding"
+   "sql tutorial in hindi",
+   "nth highest salary query",
+   "window functions sql",
+   "dense rank vs row number",
+   "sql for beginners hindi",
+   "data analyst sql",
+   "backend developer sql",
+   "sql window functions",
+   "find nth highest salary",
+   "sql hierarchy",
+   "cte in sql hindi",
+   "partition by in sql",
+   "sql tricks hindi",
+   "coding in hindi",
+   "tech interview prep",
+   "freshers sql jobs",
+   "sql practice",
+   "advanced sql hindi",
+   "payroll sql",
+   "sql hq"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -44,14 +42,8 @@ Next: SQL065
  }
 }
 Cover intro added (1s)
-Downloaded 10.8 MB, uploading to YouTube…
-Thumbnail: failed (403) {
-  "error": {
-    "code": 403,
-    "message": "The thumbnail can't be set for the specified video. The request might not be properly authorized.",
-    "errors": [
-      {
-        "message": "The thum
-Uploaded SQL065: https://youtube.com/shorts/iRqm1iWQbfU  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL065']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL065']
+Downloaded 11.0 MB, uploading to YouTube…
+Thumbnail: set
+Uploaded SQL066: https://youtube.com/shorts/YC9c9-s3LkQ  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL066']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL066']
