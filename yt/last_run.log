@@ -1,39 +1,34 @@
-run at 2026-12-08 09:15 UTC
+run at 2026-12-08 13:15 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-Next: SQL068
+Next: SQL069
 {
  "snippet": {
-  "title": "SQL mein loop? Recursive CTE kaise kaam karta hai? 🤯 Part 68 #shorts",
+  "title": "Correlated Subquery SQL: Apne department se zyada kaun kamata? 🤔💰 #shorts",
   "tags": [
-   "recursive cte in sql",
-   "recursive cte",
-   "sql recursive cte",
+   "correlated subquery sql",
+   "sql interview hindi",
+   "sql tutorial hindi",
+   "correlated subquery example",
+   "sql salary comparison",
+   "sql subquery vs join",
+   "sql cte and subqueries",
    "sql interview questions",
-   "sql in hindi",
-   "sql tutorial in hindi",
-   "sql queries for interview",
-   "cte in sql",
-   "sql loop",
-   "advanced sql queries",
-   "data analyst interview",
-   "sql join tutorial",
-   "sql subqueries",
-   "sql training",
-   "sql course",
-   "sql basics",
-   "backend developer",
-   "sql interview prep",
-   "sql coding",
-   "database tutorial",
-   "sql functions",
-   "sql tips and tricks",
-   "learn sql fast",
-   "sql union all",
-   "sql table",
-   "sql syntax",
-   "sql programming"
+   "how to use correlated subquery",
+   "sql avg salary per dept",
+   "sql alias e dept",
+   "sql performance tips",
+   "window function sql",
+   "sql for beginners",
+   "sql hindi tutorial",
+   "sql data analyst job",
+   "sql backend interview",
+   "sql query optimization",
+   "sql best practices",
+   "learn sql in 30 sec",
+   "sql",
+   "learnsql"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -46,8 +41,8 @@ Next: SQL068
  }
 }
 Cover intro added (1s)
-Downloaded 10.3 MB, uploading to YouTube…
+Downloaded 11.7 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL068: https://youtube.com/shorts/uniGWENcfDM  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL068']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL068']
+Uploaded SQL069: https://youtube.com/shorts/v7LjJenqUjg  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL069']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL069']
