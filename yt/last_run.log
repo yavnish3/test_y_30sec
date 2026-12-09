@@ -1,35 +1,38 @@
-run at 2026-12-09 09:17 UTC
+run at 2026-12-09 13:17 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-Next: SQL074
+Next: SQL075
 {
  "snippet": {
-  "title": "Duplicates dhundo aur hatao in SQL? Interview secret! 👀 #shorts",
+  "title": "SQL Transactions (COMMIT / ROLLBACK) 🏦 Paise kat gaye par pahunche nahi? #shorts",
   "tags": [
-   "sql duplicate delete",
-   "find duplicates sql",
-   "sql group by having",
-   "row_number partition",
-   "sql interview question",
-   "sql tutorial hindi",
+   "sql transactions",
+   "sql commit rollback",
    "sql in hindi",
-   "data quality sql",
-   "duplicate email sql",
-   "sql delete duplicates",
-   "sql backup before delete",
-   "sql query examples",
-   "sql for beginners",
-   "sql interview tips",
-   "sql interview preparation",
-   "learn sql short",
-   "sql short tutorial",
-   "sql hindi tutorial",
-   "sql basics hindi",
-   "sql data cleaning",
-   "sql data quality",
-   "sql best practices",
-   "sql cheat sheet"
+   "sql interview questions",
+   "sql transactions in hindi",
+   "commit vs rollback sql",
+   "sql tutorial for beginners",
+   "sql begin transaction",
+   "database transactions",
+   "sql hindi",
+   "data analyst interview sql",
+   "sql queries in hindi",
+   "backend development",
+   "sql course",
+   "learn sql fast",
+   "sql basics",
+   "sql interview prep",
+   "acid properties sql",
+   "sql commands",
+   "sql programming",
+   "sql tips",
+   "sql tricks",
+   "sql practice",
+   "sql developer",
+   "sql syntax",
+   "sql"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -42,8 +45,8 @@ Next: SQL074
  }
 }
 Cover intro added (1s)
-Downloaded 11.0 MB, uploading to YouTube…
+Downloaded 10.2 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL074: https://youtube.com/shorts/9QknPniGvX8  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL074']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL074']
+Uploaded SQL075: https://youtube.com/shorts/VFJNtq26O3o  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL075']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL075']
