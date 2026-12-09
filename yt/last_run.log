@@ -1,38 +1,36 @@
-run at 2026-12-09 13:17 UTC
+run at 2026-12-09 17:17 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-Next: SQL075
+Next: SQL076
 {
  "snippet": {
-  "title": "SQL Transactions (COMMIT / ROLLBACK) 🏦 Paise kat gaye par pahunche nahi? #shorts",
+  "title": "ACID Properties in SQL: Interview ka Secret Hack 🔐💸 #shorts",
   "tags": [
-   "sql transactions",
-   "sql commit rollback",
-   "sql in hindi",
+   "acid properties in sql",
    "sql interview questions",
-   "sql transactions in hindi",
-   "commit vs rollback sql",
+   "acid properties in hindi",
+   "database transactions sql",
    "sql tutorial for beginners",
-   "sql begin transaction",
-   "database transactions",
-   "sql hindi",
-   "data analyst interview sql",
-   "sql queries in hindi",
-   "backend development",
-   "sql course",
    "learn sql fast",
-   "sql basics",
-   "sql interview prep",
-   "acid properties sql",
-   "sql commands",
-   "sql programming",
-   "sql tips",
-   "sql tricks",
-   "sql practice",
-   "sql developer",
-   "sql syntax",
-   "sql"
+   "sql for data analyst",
+   "database consistency",
+   "sql isolation level",
+   "sql durability",
+   "atomicity in sql",
+   "sql in hinglish",
+   "tech interview tips",
+   "database management",
+   "sql cheatsheet",
+   "banking database sql",
+   "sql crash course",
+   "backend interview",
+   "sql basics in hindi",
+   "database acronyms",
+   "sql study notes",
+   "freshers sql guide",
+   "sql",
+   "coding"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -45,8 +43,8 @@ Next: SQL075
  }
 }
 Cover intro added (1s)
-Downloaded 10.2 MB, uploading to YouTube…
+Downloaded 10.4 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL075: https://youtube.com/shorts/VFJNtq26O3o  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL075']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL075']
+Uploaded SQL076: https://youtube.com/shorts/wgq5PwyaECw  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL076']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL076']
