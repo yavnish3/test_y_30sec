@@ -1,36 +1,35 @@
-run at 2026-12-09 05:17 UTC
+run at 2026-12-09 09:17 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-Next: SQL073
+Next: SQL074
 {
  "snippet": {
-  "title": "SQL me CROSS JOIN kya hota hai? 👕 Cartesian product ka magic! #shorts",
+  "title": "Duplicates dhundo aur hatao in SQL? Interview secret! 👀 #shorts",
   "tags": [
-   "cross join in sql",
-   "sql cross join",
-   "sql tutorial in hindi",
-   "sql interview questions",
-   "cartesian product in sql",
-   "sql joins explained",
-   "advanced sql joins",
-   "sql join types",
-   "sql for beginners",
+   "sql duplicate delete",
+   "find duplicates sql",
+   "sql group by having",
+   "row_number partition",
+   "sql interview question",
+   "sql tutorial hindi",
    "sql in hindi",
-   "the 30 sec dev",
-   "sql queries practice",
-   "sql interview prep",
-   "backend developer india",
-   "data analyst skills",
-   "sql without on condition",
-   "sql table multiply",
-   "sql interview series",
-   "database management",
-   "sql course free",
-   "sql practical questions",
-   "sql query optimization",
-   "sql",
-   "joins"
+   "data quality sql",
+   "duplicate email sql",
+   "sql delete duplicates",
+   "sql backup before delete",
+   "sql query examples",
+   "sql for beginners",
+   "sql interview tips",
+   "sql interview preparation",
+   "learn sql short",
+   "sql short tutorial",
+   "sql hindi tutorial",
+   "sql basics hindi",
+   "sql data cleaning",
+   "sql data quality",
+   "sql best practices",
+   "sql cheat sheet"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -43,8 +42,8 @@ Next: SQL073
  }
 }
 Cover intro added (1s)
-Downloaded 9.7 MB, uploading to YouTube…
+Downloaded 11.0 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL073: https://youtube.com/shorts/J6zRO4MiE68  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL073']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL073']
+Uploaded SQL074: https://youtube.com/shorts/9QknPniGvX8  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL074']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL074']
