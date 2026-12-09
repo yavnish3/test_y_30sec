@@ -1,36 +1,35 @@
-run at 2026-12-08 21:16 UTC
+run at 2026-12-09 01:16 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-Next: SQL071
+Next: SQL072
 {
  "snippet": {
-  "title": "SQL me NULL ka ilaaj: COALESCE & NULLIF seekho! 🔥 Part 71 #shorts",
+  "title": "CAST (Type Conversion) in SQL: '10' chhota hai '9' se? 🤨 #shorts",
   "tags": [
-   "coalesce and nullif in sql",
-   "sql coalesce function",
-   "sql nullif function",
-   "sql null values",
-   "sql interview questions",
+   "cast type conversion sql",
+   "sql cast tutorial",
+   "sql cast hindi",
+   "sql type conversion",
+   "mysql cast signed",
+   "mysql cast char",
+   "sql interview question",
+   "sql interview tip",
    "sql tutorial in hindi",
-   "sql for beginners",
-   "data analyst interview",
-   "backend developer sql",
-   "sql functions in hindi",
-   "coalesce vs isnull",
-   "nullif divide by zero",
-   "sql query optimization",
-   "database tutorial",
-   "the 30 sec dev",
-   "sql hinglish tutorial",
+   "sql basics for beginners",
+   "sql functions short",
+   "sql data type conversion",
+   "how to cast in sql",
+   "convert string to int sql",
+   "order by text issue",
+   "roll no ordering sql",
+   "sql sorting problem",
    "sql interview prep",
-   "sql joins and null",
-   "mysql coalesce",
-   "sql server nullif",
-   "ifnull vs coalesce",
-   "sql basics",
-   "sql",
-   "dbms"
+   "sql tips for freshers",
+   "sql short video",
+   "30 sec dev sql",
+   "sql hindi tutorial",
+   "sql"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -43,8 +42,8 @@ Next: SQL071
  }
 }
 Cover intro added (1s)
-Downloaded 10.1 MB, uploading to YouTube…
+Downloaded 9.8 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL071: https://youtube.com/shorts/_qP4pXY-1-M  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL071']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL071']
+Uploaded SQL072: https://youtube.com/shorts/Jl0bg75-Hqc  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL072']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL072']
