@@ -1,36 +1,35 @@
-run at 2026-12-09 17:17 UTC
+run at 2026-12-09 21:18 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-Next: SQL076
+Next: SQL077
 {
  "snippet": {
-  "title": "ACID Properties in SQL: Interview ka Secret Hack 🔐💸 #shorts",
+  "title": "Normalization (1NF, 2NF, 3NF) in SQL: Ghar ka data kaise organize kare? 🧹 #shorts",
   "tags": [
-   "acid properties in sql",
+   "normalization sql",
+   "sql 1nf 2nf 3nf",
+   "sql interview hindi",
+   "database design hindi",
+   "sql tutorial hindi",
+   "sql normalization example",
+   "sql best practices",
+   "sql join optimization",
+   "sql basics for beginners",
+   "data modeling hindi",
    "sql interview questions",
-   "acid properties in hindi",
-   "database transactions sql",
-   "sql tutorial for beginners",
-   "learn sql fast",
-   "sql for data analyst",
-   "database consistency",
-   "sql isolation level",
-   "sql durability",
-   "atomicity in sql",
-   "sql in hinglish",
-   "tech interview tips",
-   "database management",
-   "sql cheatsheet",
-   "banking database sql",
-   "sql crash course",
-   "backend interview",
-   "sql basics in hindi",
-   "database acronyms",
-   "sql study notes",
-   "freshers sql guide",
+   "sql hindi short",
+   "sql tips and tricks",
+   "normal form tutorial",
+   "sql schema design",
+   "relational database hindi",
+   "sql cheat sheet hindi",
+   "sql query optimization",
+   "sql data cleaning",
+   "sql training india",
+   "sql certification hindi",
    "sql",
-   "coding"
+   "dbms"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -45,6 +44,6 @@ Next: SQL076
 Cover intro added (1s)
 Downloaded 10.4 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL076: https://youtube.com/shorts/wgq5PwyaECw  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL076']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL076']
+Uploaded SQL077: https://youtube.com/shorts/vuyAVddZga4  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL077']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL077']
