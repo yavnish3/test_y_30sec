@@ -1,34 +1,36 @@
-run at 2026-12-10 09:18 UTC
+run at 2026-12-10 13:19 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-Next: SQL080
+Next: SQL081
 {
  "snippet": {
-  "title": "Month-wise Report in SQL: Boss ka Sawal 10 Sec Me? 📅 #shorts",
+  "title": "Advanced SQL Recap: Interview clear hoga ya nahi? 🚀 #shorts",
   "tags": [
-   "month-wise report in sql",
-   "sql date functions",
-   "group by month sql",
+   "advanced sql recap",
    "sql interview questions",
    "sql tutorial in hindi",
-   "sql for beginners",
-   "date format in sql",
-   "monthly report sql",
-   "sql for data analysts",
-   "learn sql in 30 seconds",
-   "sql date conversion",
-   "sum amount in sql",
-   "order by date",
-   "sql group by examples",
-   "interview prep sql",
-   "sql tricks and tips",
-   "mysql date format",
-   "postgresql date",
-   "sql query optimization",
+   "window functions sql",
+   "cte in sql",
+   "dense rank vs rank",
+   "sql running total",
+   "sql transactions acid",
    "data analyst interview",
-   "backend developer sql",
-   "sql tutorial hindi"
+   "sql queries practice",
+   "sql for beginners",
+   "backend interview prep",
+   "sql join hindi",
+   "recursive cte sql",
+   "sql lag and lead",
+   "sql interview in hindi",
+   "sql syntax",
+   "database management",
+   "sql course india",
+   "sql shortcut",
+   "sql tips and tricks",
+   "advanced sql tutorial",
+   "sql interview round",
+   "sql"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -41,8 +43,8 @@ Next: SQL080
  }
 }
 Cover intro added (1s)
-Downloaded 11.5 MB, uploading to YouTube…
+Downloaded 11.3 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL080: https://youtube.com/shorts/mnp_AK2EGjg  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL080']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL080']
+Uploaded SQL081: https://youtube.com/shorts/r2Tzt3E1Bu8  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL081']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL081']
