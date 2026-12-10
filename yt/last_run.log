@@ -1,35 +1,34 @@
-run at 2026-12-10 05:18 UTC
+run at 2026-12-10 09:18 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-Next: SQL079
+Next: SQL080
 {
  "snippet": {
-  "title": "Manager se zyada salary? SQL se kaise nikaale? 🤔💰 #shorts",
+  "title": "Month-wise Report in SQL: Boss ka Sawal 10 Sec Me? 📅 #shorts",
   "tags": [
-   "sql tutorial hindi",
-   "sql interview question",
-   "manager salary sql",
-   "self join sql example",
-   "sql self join hindi",
-   "sql interview prep",
+   "month-wise report in sql",
+   "sql date functions",
+   "group by month sql",
+   "sql interview questions",
+   "sql tutorial in hindi",
    "sql for beginners",
-   "sql interview tips",
-   "sql salary query",
-   "sql inner join vs left join",
-   "sql interview india",
-   "sql coding challenge",
-   "sql data analyst",
-   "sql job interview",
-   "sql query example",
-   "sql select statement",
-   "sql where clause",
-   "sql join types",
-   "sql salary analysis",
-   "sql employee manager",
-   "sql cheat sheet",
-   "sql short tutorial",
-   "sql hindi short"
+   "date format in sql",
+   "monthly report sql",
+   "sql for data analysts",
+   "learn sql in 30 seconds",
+   "sql date conversion",
+   "sum amount in sql",
+   "order by date",
+   "sql group by examples",
+   "interview prep sql",
+   "sql tricks and tips",
+   "mysql date format",
+   "postgresql date",
+   "sql query optimization",
+   "data analyst interview",
+   "backend developer sql",
+   "sql tutorial hindi"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -42,8 +41,8 @@ Next: SQL079
  }
 }
 Cover intro added (1s)
-Downloaded 10.8 MB, uploading to YouTube…
+Downloaded 11.5 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL079: https://youtube.com/shorts/7ECGkgunxfs  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL079']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL079']
+Uploaded SQL080: https://youtube.com/shorts/mnp_AK2EGjg  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL080']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL080']
