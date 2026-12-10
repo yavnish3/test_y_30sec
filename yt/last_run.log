@@ -1,36 +1,38 @@
-run at 2026-12-10 17:19 UTC
+run at 2026-12-10 21:19 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-Next: SQL082
+SQL083: AI text
+SQL083: added to yt_videos.csv
+Next: SQL083
 {
  "snippet": {
-  "title": "EXPLAIN ANALYZE se SQL query ki speed ka raaz? 🔍 #shorts",
+  "title": "Partitioning Part 2 in SQL: Badi tables ko 10x fast kaise banaye? 🚀 #shorts",
   "tags": [
-   "explain analyze sql",
-   "sql execution plan",
-   "sql query optimization",
-   "sql interview questions",
+   "sql partitioning",
+   "partitioning part 2",
+   "sql interview question",
    "sql tutorial hindi",
-   "sql in hindi",
-   "sql basics",
-   "advanced sql tips",
-   "how to use explain analyze",
-   "sql performance tuning",
-   "index optimization sql",
-   "sql for freshers",
-   "data analyst sql",
-   "backend job sql",
-   "sql query slow",
-   "explain analyze example",
-   "sql plan explain",
-   "sql best practice",
-   "sql tips hindi",
-   "sql hindi tutorial",
+   "range partition sql",
+   "list partition sql",
+   "hash partition sql",
+   "partition pruning",
+   "sql performance tip",
+   "badi table fast sql",
+   "sql sharding difference",
+   "sql partition example",
+   "sql create partition",
+   "mysql partitioning",
+   "postgres partitioning",
+   "oracle partitioning",
+   "sql best practices",
+   "sql for beginners",
+   "sql data engineering",
+   "sql backend job",
    "sql interview prep",
-   "sql training india",
-   "sql coding interview",
-   "sql"
+   "sql hindi tutorial",
+   "sql",
+   "mysql"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -43,8 +45,8 @@ Next: SQL082
  }
 }
 Cover intro added (1s)
-Downloaded 11.1 MB, uploading to YouTube…
+Downloaded 14.8 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL082: https://youtube.com/shorts/I9ptIpcNPXs  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL082']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL082']
+Uploaded SQL083: https://youtube.com/shorts/VN-oDp71U-s  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL083']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL083']

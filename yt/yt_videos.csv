@@ -3054,3 +3054,41 @@ SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization ta
 🔎 EXPLAIN ANALYZE in SQL in Hindi, SQL interview tips, kaise query slow fix kare, SQL execution plan tutorial, query optimization Hindi
 
 #shorts #sql #sqlinhindi #explainanalyze #sqltips #sqlinterview #queryoptimization #database #coding #tech #indiacoders #sqltutorial #sqlhindi #sqlperformance #learnsql","explain analyze sql, sql execution plan, sql query optimization, sql interview questions, sql tutorial hindi, sql in hindi, sql basics, advanced sql tips, how to use explain analyze, sql performance tuning, index optimization sql, sql for freshers, data analyst sql, backend job sql, sql query slow, explain analyze example, sql plan explain, sql best practice, sql tips hindi, sql hindi tutorial, sql interview prep, sql training india, sql coding interview, sql"
+SQL083,Partitioning Part 2 in SQL: Badi tables ko 10x fast kaise banaye? 🚀 #shorts,"Partitioning Part 2 in SQL se badi tables ko chote tukde karo!
+SQL interview ke liye ye technique must‑know hai.
+Range, List, Hash partitions ka magic dekh lo.
+
+📌 SQL Series Part 83: Partitioning Part 2  (Database Design)
+
+Is Short mein seekho:
+✅ Partitioning = badi table ka chota chunk
+✅ Range, List, Hash partitions ka use kaise kare
+✅ Partition pruning se queries 5‑10x fast
+✅ Purane data ko alag partition mein drop karna simple
+✅ Partition aur sharding me farak samjho
+
+💻 Example query:
+CREATE TABLE orders (
+  id INT, 
+  order_date DATE,
+  amount INT
+) PARTITION BY RANGE (YEAR(order_date));
+
+❌ Common mistake: Partitioning aur Sharding dono same hote hain bhai
+✔️ Sahi tareeka: Partitioning = ek DB mein tukde. Sharding = alag servers par data
+💡 Kyun: Table bohot badi ho toh partition, server hi full ho toh shard karte hain 🌐
+
+➡️ Next video: Sharding
+
+━━━━━━━━━━━━━━━━━━
+🚀 The 30 Sec Dev: roz SQL seekho, sirf 30 second mein, simple Hinglish mein.
+Data analyst, backend developer, data engineer aur SQL interview ki taiyari ke liye
+SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization tak, step by step.
+
+🔔 Subscribe karo aur bell dabao: @the30sec_dev
+📸 Instagram par carousel notes: @the30secdev
+💾 Video save kar lo, interview se pehle revise karna.
+
+🔎 Partitioning Part 2 in SQL tutorial Hindi, SQL interview tips, range partition example, data pruning kaise kare, partition vs sharding difference
+
+#shorts #sql #sqlinhindi #partitioningpart2 #sqltutorial #sqlinterview #partitioning #sqlpartitioning #databases #coding #tech #programming #datascience #indiancode #sqlhindi","sql partitioning, partitioning part 2, sql interview question, sql tutorial hindi, range partition sql, list partition sql, hash partition sql, partition pruning, sql performance tip, badi table fast sql, sql sharding difference, sql partition example, sql create partition, mysql partitioning, postgres partitioning, oracle partitioning, sql best practices, sql for beginners, sql data engineering, sql backend job, sql interview prep, sql hindi tutorial, sql, mysql"
