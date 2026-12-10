@@ -1,35 +1,34 @@
-run at 2026-12-09 21:18 UTC
+run at 2026-12-10 01:18 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-Next: SQL077
+Next: SQL078
 {
  "snippet": {
-  "title": "Normalization (1NF, 2NF, 3NF) in SQL: Ghar ka data kaise organize kare? 🧹 #shorts",
+  "title": "SQL Stored Procedure kya hai? Query ko save karne ka magic! 🚀 #shorts",
   "tags": [
-   "normalization sql",
-   "sql 1nf 2nf 3nf",
-   "sql interview hindi",
-   "database design hindi",
-   "sql tutorial hindi",
-   "sql normalization example",
-   "sql best practices",
-   "sql join optimization",
-   "sql basics for beginners",
-   "data modeling hindi",
+   "stored procedure in sql",
+   "sql stored procedure hindi",
+   "mysql stored procedure",
    "sql interview questions",
-   "sql hindi short",
-   "sql tips and tricks",
-   "normal form tutorial",
-   "sql schema design",
-   "relational database hindi",
-   "sql cheat sheet hindi",
+   "sql in hindi",
+   "sql tutorial for beginners",
+   "create procedure sql",
+   "database programming sql",
+   "sql queries in hindi",
+   "sql for placements",
+   "backend developer course",
+   "data analyst sql",
+   "sql procedures",
+   "delimiter in mysql",
+   "sql parameters in hindi",
+   "learn sql fast",
+   "sql coding in hindi",
+   "sql interview prep",
    "sql query optimization",
-   "sql data cleaning",
-   "sql training india",
-   "sql certification hindi",
-   "sql",
-   "dbms"
+   "mysql tutorial hindi",
+   "sql basics",
+   "the30secdev"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -42,8 +41,8 @@ Next: SQL077
  }
 }
 Cover intro added (1s)
-Downloaded 10.4 MB, uploading to YouTube…
+Downloaded 10.5 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL077: https://youtube.com/shorts/vuyAVddZga4  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL077']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL077']
+Uploaded SQL078: https://youtube.com/shorts/0e6fb1OC-rg  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL078']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL078']
