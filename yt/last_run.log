@@ -1,35 +1,35 @@
-run at 2026-12-10 13:19 UTC
+run at 2026-12-10 17:19 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-Next: SQL081
+Next: SQL082
 {
  "snippet": {
-  "title": "Advanced SQL Recap: Interview clear hoga ya nahi? 🚀 #shorts",
+  "title": "EXPLAIN ANALYZE se SQL query ki speed ka raaz? 🔍 #shorts",
   "tags": [
-   "advanced sql recap",
+   "explain analyze sql",
+   "sql execution plan",
+   "sql query optimization",
    "sql interview questions",
-   "sql tutorial in hindi",
-   "window functions sql",
-   "cte in sql",
-   "dense rank vs rank",
-   "sql running total",
-   "sql transactions acid",
-   "data analyst interview",
-   "sql queries practice",
-   "sql for beginners",
-   "backend interview prep",
-   "sql join hindi",
-   "recursive cte sql",
-   "sql lag and lead",
-   "sql interview in hindi",
-   "sql syntax",
-   "database management",
-   "sql course india",
-   "sql shortcut",
-   "sql tips and tricks",
-   "advanced sql tutorial",
-   "sql interview round",
+   "sql tutorial hindi",
+   "sql in hindi",
+   "sql basics",
+   "advanced sql tips",
+   "how to use explain analyze",
+   "sql performance tuning",
+   "index optimization sql",
+   "sql for freshers",
+   "data analyst sql",
+   "backend job sql",
+   "sql query slow",
+   "explain analyze example",
+   "sql plan explain",
+   "sql best practice",
+   "sql tips hindi",
+   "sql hindi tutorial",
+   "sql interview prep",
+   "sql training india",
+   "sql coding interview",
    "sql"
   ],
   "categoryId": "27",
@@ -43,8 +43,8 @@ Next: SQL081
  }
 }
 Cover intro added (1s)
-Downloaded 11.3 MB, uploading to YouTube…
+Downloaded 11.1 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL081: https://youtube.com/shorts/r2Tzt3E1Bu8  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL081']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL081']
+Uploaded SQL082: https://youtube.com/shorts/I9ptIpcNPXs  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL082']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL082']
