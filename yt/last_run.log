@@ -1,34 +1,35 @@
-run at 2026-12-10 01:18 UTC
+run at 2026-12-10 05:18 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-Next: SQL078
+Next: SQL079
 {
  "snippet": {
-  "title": "SQL Stored Procedure kya hai? Query ko save karne ka magic! 🚀 #shorts",
+  "title": "Manager se zyada salary? SQL se kaise nikaale? 🤔💰 #shorts",
   "tags": [
-   "stored procedure in sql",
-   "sql stored procedure hindi",
-   "mysql stored procedure",
-   "sql interview questions",
-   "sql in hindi",
-   "sql tutorial for beginners",
-   "create procedure sql",
-   "database programming sql",
-   "sql queries in hindi",
-   "sql for placements",
-   "backend developer course",
-   "data analyst sql",
-   "sql procedures",
-   "delimiter in mysql",
-   "sql parameters in hindi",
-   "learn sql fast",
-   "sql coding in hindi",
+   "sql tutorial hindi",
+   "sql interview question",
+   "manager salary sql",
+   "self join sql example",
+   "sql self join hindi",
    "sql interview prep",
-   "sql query optimization",
-   "mysql tutorial hindi",
-   "sql basics",
-   "the30secdev"
+   "sql for beginners",
+   "sql interview tips",
+   "sql salary query",
+   "sql inner join vs left join",
+   "sql interview india",
+   "sql coding challenge",
+   "sql data analyst",
+   "sql job interview",
+   "sql query example",
+   "sql select statement",
+   "sql where clause",
+   "sql join types",
+   "sql salary analysis",
+   "sql employee manager",
+   "sql cheat sheet",
+   "sql short tutorial",
+   "sql hindi short"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -41,8 +42,8 @@ Next: SQL078
  }
 }
 Cover intro added (1s)
-Downloaded 10.5 MB, uploading to YouTube…
+Downloaded 10.8 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL078: https://youtube.com/shorts/0e6fb1OC-rg  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL078']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL078']
+Uploaded SQL079: https://youtube.com/shorts/7ECGkgunxfs  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL079']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL079']
