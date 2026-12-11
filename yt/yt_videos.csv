@@ -3247,3 +3247,45 @@ SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization ta
 🔎 SQL Injection in SQL Hindi tutorial, SQL interview question, kaise prevent kare SQL Injection, beginners ke liye SQL security guide
 
 #shorts #sql #sqlinhindi #sqlinjection #sqlsecurity #sqlinterview #coding #databases #programming #tech #datascience #interviewprep #learnsql #indiancode #sqltutorial","sql injection tutorial, sql injection hindi, sql injection example, sql injection interview, sql injection prevention, sql prepared statements, sql security basics, sql injection kaise rokhe, sql injection kya hai, sql injection attack, sql injection demo, sql injection python, sql injection php, sql injection java, sql query safe banaye, sql injection training, sql interview questions, sql for beginners, sql in hindi, sql tutorial short, sql injection explained"
+SQL088,Consecutive Logins SQL ka secret? Rahul & Amit ka interview twist! 🔥 #shorts,"Consecutive Logins in SQL ka tricky part samjho!
+SQL interview prep ke liye yeh must-know hai.
+Hindi me simple steps, seedha code!
+
+📌 SQL Series Part 88: Consecutive Logins  (Interview Prep)
+
+Is Short mein seekho:
+✅ Gap aur Island problem ko row_number se solve karo
+✅ Partition by user se login order set karo
+✅ Date - rn constant group banake streak identify karo
+✅ GROUP BY + HAVING se 3+ consecutive login count karo
+✅ Common mistake: sirf COUNT(DISTINCT date) use na karo
+
+💻 Example query:
+WITH t AS (
+  SELECT u_id, l_dt,
+    ROW_NUMBER() OVER(PARTITION BY u_id
+      ORDER BY l_dt) AS rn
+  FROM logins
+)
+SELECT u_id FROM t
+GROUP BY u_id, (l_dt - rn)
+HAVING COUNT(*) ›= 3;
+
+❌ Common mistake: Sirf COUNT(DISTINCT date) ›= 3 check karna
+✔️ Sahi tareeka: ROW_NUMBER se grouping karke COUNT check karna
+💡 Kyun: COUNT se pata nahi chalta ki dates lagatar hain ya beech mein gap hai ❌
+
+➡️ Next video: Database Triggers
+
+━━━━━━━━━━━━━━━━━━
+🚀 The 30 Sec Dev: roz SQL seekho, sirf 30 second mein, simple Hinglish mein.
+Data analyst, backend developer, data engineer aur SQL interview ki taiyari ke liye
+SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization tak, step by step.
+
+🔔 Subscribe karo aur bell dabao: @the30sec_dev
+📸 Instagram par carousel notes: @the30secdev
+💾 Video save kar lo, interview se pehle revise karna.
+
+🔎 Consecutive Logins SQL interview question Hindi tutorial, SQL in Hindi for beginners, how to find login streaks in SQL
+
+#shorts #sql #sqlinhindi #consecutivelogins #sqltips #sqlinterview #databases #coding #tech #programming #indiancode #sqltutorial #loginstreak #sqlquestions #learnsql","consecutive logins sql, sql interview questions, sql tutorial hindi, sql gap island problem, row_number partition sql, login streak sql, sql having clause, sql group by date, sql count distinct mistake, sql interview prep, hindi sql tutorial, data analyst sql, backend job sql, sql for beginners, sql query example, sql window function, sql rank vs row_number, sql date arithmetic, sql consecutive days, sql coding interview, sql practice problems, sql gap analysis"
