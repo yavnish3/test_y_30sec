@@ -1,36 +1,38 @@
-run at 2026-12-11 17:22 UTC
+run at 2026-12-11 21:22 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-SQL088: AI text
-SQL088: added to yt_videos.csv
-Next: SQL088
+SQL089: AI text
+SQL089: added to yt_videos.csv
+Next: SQL089
 {
  "snippet": {
-  "title": "Consecutive Logins SQL ka secret? Rahul & Amit ka interview twist! 🔥 #shorts",
+  "title": "Database Triggers in SQL: Interview mein kaise impress kare? 🤖 #shorts",
   "tags": [
-   "consecutive logins sql",
-   "sql interview questions",
+   "database triggers sql",
+   "sql triggers example",
+   "sql interview triggers",
+   "audit log trigger sql",
+   "before after trigger",
    "sql tutorial hindi",
-   "sql gap island problem",
-   "row_number partition sql",
-   "login streak sql",
-   "sql having clause",
-   "sql group by date",
-   "sql count distinct mistake",
-   "sql interview prep",
-   "hindi sql tutorial",
-   "data analyst sql",
-   "backend job sql",
+   "sql in hindi",
+   "sql interview questions",
+   "sql basics",
    "sql for beginners",
-   "sql query example",
-   "sql window function",
-   "sql rank vs row_number",
-   "sql date arithmetic",
-   "sql consecutive days",
+   "sql short tutorial",
+   "30 sec sql",
+   "sql tips",
+   "database programming",
+   "sql dml triggers",
+   "old new values sql",
+   "trigger common mistake",
+   "sql trigger audit",
+   "sql trigger use case",
+   "sql trigger syntax",
+   "learn sql hindi",
+   "sql cheat sheet",
    "sql coding interview",
-   "sql practice problems",
-   "sql gap analysis"
+   "data analyst sql"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -43,8 +45,8 @@ Next: SQL088
  }
 }
 Cover intro added (1s)
-Downloaded 16.2 MB, uploading to YouTube…
+Downloaded 15.0 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL088: https://youtube.com/shorts/9DzuKyZGKrk  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL088']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL088']
+Uploaded SQL089: https://youtube.com/shorts/WM7fQjxrYJo  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL089']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL089']

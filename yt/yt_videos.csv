@@ -3289,3 +3289,43 @@ SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization ta
 🔎 Consecutive Logins SQL interview question Hindi tutorial, SQL in Hindi for beginners, how to find login streaks in SQL
 
 #shorts #sql #sqlinhindi #consecutivelogins #sqltips #sqlinterview #databases #coding #tech #programming #indiancode #sqltutorial #loginstreak #sqlquestions #learnsql","consecutive logins sql, sql interview questions, sql tutorial hindi, sql gap island problem, row_number partition sql, login streak sql, sql having clause, sql group by date, sql count distinct mistake, sql interview prep, hindi sql tutorial, data analyst sql, backend job sql, sql for beginners, sql query example, sql window function, sql rank vs row_number, sql date arithmetic, sql consecutive days, sql coding interview, sql practice problems, sql gap analysis"
+SQL089,Database Triggers in SQL: Interview mein kaise impress kare? 🤖 #shorts,"Auto-magic action chahiye? Database Triggers in SQL se ho jao ready! 🚀
+SQL interview ke liye essential tip – triggers ka kaam samjho.
+SQL in Hindi style, bas 30 seconds mein!
+
+📌 SQL Series Part 89: Database Triggers  (Database Programming)
+
+Is Short mein seekho:
+✅ Trigger ka matlab auto-run DML operation
+✅ BEFORE aur AFTER triggers ka farq
+✅ OLD aur NEW values se previous aur new data access
+✅ Audit log aur data validation ke liye use
+✅ Common mistake: same table ko trigger ke andar update karna
+
+💻 Example query:
+CREATE TRIGGER log_sal
+AFTER UPDATE ON emp
+FOR EACH ROW
+BEGIN
+  INSERT INTO audit(id, old, new)
+  VALUES (OLD.id, OLD.sal, NEW.sal);
+END;
+
+❌ Common mistake: Trigger ke andar same table update karo jispe wo laga hai
+✔️ Sahi tareeka: Sirf OLD/NEW values use karo, same table ko mat chhedo
+💡 Kyun: Infinite loop ban jayega, server crash ho sakta hai! 💀
+
+➡️ Next video: JSON in SQL
+
+━━━━━━━━━━━━━━━━━━
+🚀 The 30 Sec Dev: roz SQL seekho, sirf 30 second mein, simple Hinglish mein.
+Data analyst, backend developer, data engineer aur SQL interview ki taiyari ke liye
+SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization tak, step by step.
+
+🔔 Subscribe karo aur bell dabao: @the30sec_dev
+📸 Instagram par carousel notes: @the30secdev
+💾 Video save kar lo, interview se pehle revise karna.
+
+🔎 Database Triggers in SQL tutorial Hindi, SQL interview questions on triggers, audit log trigger example, SQL programming in Hindi, learn triggers quickly.
+
+#shorts #sql #sqlinhindi #databasetriggers #sqltriggers #sqlinterview #sqltutorial #codingshorts #techshorts #datascience #databases #programming #learnsql #indiancoders #techindia","database triggers sql, sql triggers example, sql interview triggers, audit log trigger sql, before after trigger, sql tutorial hindi, sql in hindi, sql interview questions, sql basics, sql for beginners, sql short tutorial, 30 sec sql, sql tips, database programming, sql dml triggers, old new values sql, trigger common mistake, sql trigger audit, sql trigger use case, sql trigger syntax, learn sql hindi, sql cheat sheet, sql coding interview, data analyst sql"
