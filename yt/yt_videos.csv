@@ -3211,3 +3211,39 @@ SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization ta
 🔎 Duplicate Emails in SQL tutorial Hindi, SQL interview question solution, find duplicate emails query, SQL in Hindi for beginners, short SQL hack for data analyst
 
 #shorts #sql #sqlinhindi #duplicateemails #sqlinterview #sqltips #databases #sqlquery #codingshorts #techshorts #indiancoders #learnsql #datascience #sqltutorial #sqlforbeginners","duplicate emails sql, sql duplicate email query, sql interview duplicate emails, sql group by having, find duplicate emails sql, sql tutorial hindi, sql interview questions, sql basics in hindi, sql for beginners, sql query examples, sql tips and tricks, data analyst sql, backend job sql, sql cheat sheet, sql count duplicate, sql having clause, sql group by clause, sql interview prep, sql short tutorial, sql short video, how to find duplicates sql, sql, learn sql"
+SQL087,SQL Injection ka secret: Interview me kaise bachaoge? 🚀 #shorts,"Meri query galat rows de rahi thi, phir SQL Injection ka scene seekha. 🔓
+SQL Injection in SQL ke interview questions bahut aate hain.
+Chalo dekhe kaise safe query likhe!
+
+📌 SQL Series Part 87: SQL Injection  (Database Security)
+
+Is Short mein seekho:
+✅ SQL Injection ek hacking technique hai jo user input se hoti hai
+✅ ‘OR ‘1’=‘1’ jaise payload se condition bypass ho jati hai
+✅ String concatenation se query vulnerable ban jati hai
+✅ Prepared Statements ya parameterized queries use karo
+✅ Always sanitize inputs aur ORM ka istemal karo
+
+💻 Example query:
+SELECT * FROM users
+WHERE user = 'input_user'
+AND pass = 'input_pass';
+
+❌ Common mistake: Query string ko variable se concatenate karna
+✔️ Sahi tareeka: Prepared Statements aur placeholders use karna
+💡 Kyun: Concatenation se hacker query ka logic hi badal sakta hai, placeholders safe hain
+
+➡️ Next video: Consecutive Logins
+
+━━━━━━━━━━━━━━━━━━
+🚀 The 30 Sec Dev: roz SQL seekho, sirf 30 second mein, simple Hinglish mein.
+Data analyst, backend developer, data engineer aur SQL interview ki taiyari ke liye
+SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization tak, step by step.
+
+🔔 Subscribe karo aur bell dabao: @the30sec_dev
+📸 Instagram par carousel notes: @the30secdev
+💾 Video save kar lo, interview se pehle revise karna.
+
+🔎 SQL Injection in SQL Hindi tutorial, SQL interview question, kaise prevent kare SQL Injection, beginners ke liye SQL security guide
+
+#shorts #sql #sqlinhindi #sqlinjection #sqlsecurity #sqlinterview #coding #databases #programming #tech #datascience #interviewprep #learnsql #indiancode #sqltutorial","sql injection tutorial, sql injection hindi, sql injection example, sql injection interview, sql injection prevention, sql prepared statements, sql security basics, sql injection kaise rokhe, sql injection kya hai, sql injection attack, sql injection demo, sql injection python, sql injection php, sql injection java, sql query safe banaye, sql injection training, sql interview questions, sql for beginners, sql in hindi, sql tutorial short, sql injection explained"

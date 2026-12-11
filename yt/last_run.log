@@ -1,37 +1,36 @@
-run at 2026-12-11 09:21 UTC
+run at 2026-12-11 13:21 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-SQL086: AI text
-SQL086: added to yt_videos.csv
-Next: SQL086
+  AI answer missing or invalid (attempt 1)
+SQL087: AI text
+SQL087: added to yt_videos.csv
+Next: SQL087
 {
  "snippet": {
-  "title": "Duplicate Emails SQL Interview Trick? Find Duplicates in 30 Sec 🚀 #shorts",
+  "title": "SQL Injection ka secret: Interview me kaise bachaoge? 🚀 #shorts",
   "tags": [
-   "duplicate emails sql",
-   "sql duplicate email query",
-   "sql interview duplicate emails",
-   "sql group by having",
-   "find duplicate emails sql",
-   "sql tutorial hindi",
+   "sql injection tutorial",
+   "sql injection hindi",
+   "sql injection example",
+   "sql injection interview",
+   "sql injection prevention",
+   "sql prepared statements",
+   "sql security basics",
+   "sql injection kaise rokhe",
+   "sql injection kya hai",
+   "sql injection attack",
+   "sql injection demo",
+   "sql injection python",
+   "sql injection php",
+   "sql injection java",
+   "sql query safe banaye",
+   "sql injection training",
    "sql interview questions",
-   "sql basics in hindi",
    "sql for beginners",
-   "sql query examples",
-   "sql tips and tricks",
-   "data analyst sql",
-   "backend job sql",
-   "sql cheat sheet",
-   "sql count duplicate",
-   "sql having clause",
-   "sql group by clause",
-   "sql interview prep",
-   "sql short tutorial",
-   "sql short video",
-   "how to find duplicates sql",
-   "sql",
-   "learn sql"
+   "sql in hindi",
+   "sql tutorial short",
+   "sql injection explained"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -44,8 +43,8 @@ Next: SQL086
  }
 }
 Cover intro added (1s)
-Downloaded 12.1 MB, uploading to YouTube…
+Downloaded 16.5 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL086: https://youtube.com/shorts/fuk-drMhTF8  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL086']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL086']
+Uploaded SQL087: https://youtube.com/shorts/OalG1L_uwMg  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL087']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL087']
