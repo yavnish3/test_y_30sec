@@ -3131,3 +3131,45 @@ SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization ta
 🔎 Sharding in SQL in Hindi, SQL interview question sharding, data sharding tutorial, scale out database tips, Sharding SQL example
 
 #shorts #sql #sqlinhindi #sharding #sqlsharding #databasescaling #sqltutorial #datascience #coding #tech #programming #interviewtips #indiandevelopers #backend #learnsql","sharding sql, sql sharding tutorial, sharding in sql hindi, sql interview sharding, database sharding basics, scale out database, shard key selection, range sharding example, sql tutorial hindi, sql for beginners, data partitioning, sql scaling tips, backend developer interview, sql interview questions, hindi sql guide, database design hindi, sharding vs replication, when to use sharding, sql performance tuning, sql server sharding, mysql sharding example, sql"
+SQL085,Replication SQL se DB load ka solution? 🤔🚀 #shorts,"Database load se phat raha hai? Replication in SQL se solve karo!
+SQL interview ke liye master-replica ka concept samjho.
+Hindi me full guide, bas 30 seconds!
+
+📌 SQL Series Part 85: Replication  (Database Design)
+
+Is Short mein seekho:
+✅ Replication = DB ka photocopy, master likhta, replica padhta
+✅ High availability aur fast scaling ke liye use hota hai
+✅ Binlog se data sync hota, SHOW MASTER STATUS se status dekho
+✅ Replica side par SHOW REPLICA STATUS\G se replication health check karo
+✅ Common mistake: replica server pe directly UPDATE mat chalaye
+✅ Binary logs dekhne ke liye SHOW BINARY LOGS command use karo
+
+💻 Example query:
+-- MySQL Master check
+SHOW MASTER STATUS;
+
+-- Replica side check
+SHOW REPLICA STATUS\G;
+
+-- Log files check
+SHOW BINARY LOGS;
+
+❌ Common mistake: Replica server par jaake UPDATE query chala dena
+✔️ Sahi tareeka: Hamesha Master pe write karo, Replica pe select
+💡 Kyun: Replica pe direct write kiya toh Data Mismatch ho jayega aur sync toot jayega 💀
+
+➡️ Next video: Duplicate Emails
+
+━━━━━━━━━━━━━━━━━━
+🚀 The 30 Sec Dev: roz SQL seekho, sirf 30 second mein, simple Hinglish mein.
+Data analyst, backend developer, data engineer aur SQL interview ki taiyari ke liye
+SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization tak, step by step.
+
+🔔 Subscribe karo aur bell dabao: @the30sec_dev
+📸 Instagram par carousel notes: @the30secdev
+💾 Video save kar lo, interview se pehle revise karna.
+
+🔎 Replication in SQL Hindi tutorial, SQL interview question on master replica, how to set up replication, high availability SQL guide
+
+#shorts #sql #sqlinhindi #replication #sqlreplication #sqlinterview #databasetech #coding #techshorts #indiancoders #mysql #databases #backendjobs #learnsql #sqltutorial","replication sql, sql replication tutorial, replication in sql hindi, master replica sql, mysql replication setup, show master status, show replica status, binary logs sql, sql interview replication, high availability sql, sql scaling tips, sql tutorial hindi, sql basics hindi, mysql master replica, replication common mistake, sql for backend jobs, data analyst sql, sql short tutorial, sql in 30 seconds, sql cheat sheet hindi, sql interview questions, replication"

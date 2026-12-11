@@ -1,36 +1,36 @@
-run at 2026-12-11 01:20 UTC
+run at 2026-12-11 05:20 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-SQL084: AI text
-SQL084: added to yt_videos.csv
-Next: SQL084
+SQL085: AI text
+SQL085: added to yt_videos.csv
+Next: SQL085
 {
  "snippet": {
-  "title": "Sharding SQL ka secret: Kya aapka DB overload ho raha? 🤔 #shorts",
+  "title": "Replication SQL se DB load ka solution? 🤔🚀 #shorts",
   "tags": [
-   "sharding sql",
-   "sql sharding tutorial",
-   "sharding in sql hindi",
-   "sql interview sharding",
-   "database sharding basics",
-   "scale out database",
-   "shard key selection",
-   "range sharding example",
-   "sql tutorial hindi",
-   "sql for beginners",
-   "data partitioning",
+   "replication sql",
+   "sql replication tutorial",
+   "replication in sql hindi",
+   "master replica sql",
+   "mysql replication setup",
+   "show master status",
+   "show replica status",
+   "binary logs sql",
+   "sql interview replication",
+   "high availability sql",
    "sql scaling tips",
-   "backend developer interview",
+   "sql tutorial hindi",
+   "sql basics hindi",
+   "mysql master replica",
+   "replication common mistake",
+   "sql for backend jobs",
+   "data analyst sql",
+   "sql short tutorial",
+   "sql in 30 seconds",
+   "sql cheat sheet hindi",
    "sql interview questions",
-   "hindi sql guide",
-   "database design hindi",
-   "sharding vs replication",
-   "when to use sharding",
-   "sql performance tuning",
-   "sql server sharding",
-   "mysql sharding example",
-   "sql"
+   "replication"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -43,8 +43,8 @@ Next: SQL084
  }
 }
 Cover intro added (1s)
-Downloaded 12.0 MB, uploading to YouTube…
+Downloaded 13.9 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL084: https://youtube.com/shorts/aVKtUn-JSr4  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL084']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL084']
+Uploaded SQL085: https://youtube.com/shorts/dDxu_D2PIvQ  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL085']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL085']
