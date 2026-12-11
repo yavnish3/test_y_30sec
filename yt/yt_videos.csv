@@ -3173,3 +3173,41 @@ SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization ta
 🔎 Replication in SQL Hindi tutorial, SQL interview question on master replica, how to set up replication, high availability SQL guide
 
 #shorts #sql #sqlinhindi #replication #sqlreplication #sqlinterview #databasetech #coding #techshorts #indiancoders #mysql #databases #backendjobs #learnsql #sqltutorial","replication sql, sql replication tutorial, replication in sql hindi, master replica sql, mysql replication setup, show master status, show replica status, binary logs sql, sql interview replication, high availability sql, sql scaling tips, sql tutorial hindi, sql basics hindi, mysql master replica, replication common mistake, sql for backend jobs, data analyst sql, sql short tutorial, sql in 30 seconds, sql cheat sheet hindi, sql interview questions, replication"
+SQL086,Duplicate Emails SQL Interview Trick? Find Duplicates in 30 Sec 🚀 #shorts,"Interview mein duplicate emails dhundne ka scene kya hai bro? 🧐
+Chalo dekhte hain Duplicate Emails in SQL ka simple solution.
+SQL interview prep ke liye yeh query must‑know hai!
+
+📌 SQL Series Part 86: Duplicate Emails  (Interview Prep)
+
+Is Short mein seekho:
+✅ GROUP BY se email column ko group karte hain
+✅ HAVING clause aggregate result ko filter karta hai
+✅ COUNT(*) › 1 ka matlab duplicate rows mil gaye
+✅ Galat query: WHERE COUNT(*) use karna error deta
+✅ Correct query: SELECT email FROM users GROUP BY email HAVING COUNT(*) › 1
+✅ Performance ke liye email column pe index lagana helpful
+
+💻 Example query:
+SELECT email
+FROM users
+GROUP BY email
+HAVING COUNT(*) › 1;
+
+❌ Common mistake: SELECT email FROM users WHERE COUNT(*) › 1;
+✔️ Sahi tareeka: SELECT email FROM users GROUP BY email HAVING COUNT(*) › 1;
+💡 Kyun: WHERE mein aggregate (COUNT) nahi chalta! Pehle group karo phir filter 🚫
+
+➡️ Next video: SQL Injection
+
+━━━━━━━━━━━━━━━━━━
+🚀 The 30 Sec Dev: roz SQL seekho, sirf 30 second mein, simple Hinglish mein.
+Data analyst, backend developer, data engineer aur SQL interview ki taiyari ke liye
+SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization tak, step by step.
+
+🔔 Subscribe karo aur bell dabao: @the30sec_dev
+📸 Instagram par carousel notes: @the30secdev
+💾 Video save kar lo, interview se pehle revise karna.
+
+🔎 Duplicate Emails in SQL tutorial Hindi, SQL interview question solution, find duplicate emails query, SQL in Hindi for beginners, short SQL hack for data analyst
+
+#shorts #sql #sqlinhindi #duplicateemails #sqlinterview #sqltips #databases #sqlquery #codingshorts #techshorts #indiancoders #learnsql #datascience #sqltutorial #sqlforbeginners","duplicate emails sql, sql duplicate email query, sql interview duplicate emails, sql group by having, find duplicate emails sql, sql tutorial hindi, sql interview questions, sql basics in hindi, sql for beginners, sql query examples, sql tips and tricks, data analyst sql, backend job sql, sql cheat sheet, sql count duplicate, sql having clause, sql group by clause, sql interview prep, sql short tutorial, sql short video, how to find duplicates sql, sql, learn sql"
