@@ -1,38 +1,39 @@
-run at 2026-12-11 21:22 UTC
+run at 2026-12-12 01:22 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-SQL089: AI text
-SQL089: added to yt_videos.csv
-Next: SQL089
+SQL090: AI text
+SQL090: added to yt_videos.csv
+Next: SQL090
 {
  "snippet": {
-  "title": "Database Triggers in SQL: Interview mein kaise impress kare? 🤖 #shorts",
+  "title": "JSON in SQL? NoSQL ki zaroorat nahi! 📦 SQL interview tip #shorts",
   "tags": [
-   "database triggers sql",
-   "sql triggers example",
-   "sql interview triggers",
-   "audit log trigger sql",
-   "before after trigger",
+   "json in sql",
+   "sql json column",
+   "sql interview tips",
    "sql tutorial hindi",
-   "sql in hindi",
-   "sql interview questions",
-   "sql basics",
+   "advanced sql features",
+   "json operator sql",
+   "sql - operator",
+   "dynamic schema sql",
+   "no sql alternative",
+   "sql data types json",
+   "sql best practices",
+   "sql interview question",
    "sql for beginners",
    "sql short tutorial",
-   "30 sec sql",
-   "sql tips",
-   "database programming",
-   "sql dml triggers",
-   "old new values sql",
-   "trigger common mistake",
-   "sql trigger audit",
-   "sql trigger use case",
-   "sql trigger syntax",
-   "learn sql hindi",
-   "sql cheat sheet",
+   "sql hindi tutorial",
+   "learn sql fast",
    "sql coding interview",
-   "data analyst sql"
+   "sql database tricks",
+   "json data handling sql",
+   "sql query examples",
+   "sql error dot operator",
+   "sql safety features",
+   "sql flexibility",
+   "sql",
+   "mysql"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -45,8 +46,8 @@ Next: SQL089
  }
 }
 Cover intro added (1s)
-Downloaded 15.0 MB, uploading to YouTube…
+Downloaded 15.1 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL089: https://youtube.com/shorts/WM7fQjxrYJo  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL089']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL089']
+Uploaded SQL090: https://youtube.com/shorts/DuMLvJl9cFc  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL090']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL090']

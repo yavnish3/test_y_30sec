@@ -3329,3 +3329,43 @@ SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization ta
 🔎 Database Triggers in SQL tutorial Hindi, SQL interview questions on triggers, audit log trigger example, SQL programming in Hindi, learn triggers quickly.
 
 #shorts #sql #sqlinhindi #databasetriggers #sqltriggers #sqlinterview #sqltutorial #codingshorts #techshorts #datascience #databases #programming #learnsql #indiancoders #techindia","database triggers sql, sql triggers example, sql interview triggers, audit log trigger sql, before after trigger, sql tutorial hindi, sql in hindi, sql interview questions, sql basics, sql for beginners, sql short tutorial, 30 sec sql, sql tips, database programming, sql dml triggers, old new values sql, trigger common mistake, sql trigger audit, sql trigger use case, sql trigger syntax, learn sql hindi, sql cheat sheet, sql coding interview, data analyst sql"
+SQL090,JSON in SQL? NoSQL ki zaroorat nahi! 📦 SQL interview tip #shorts,"SQL interview ki taiyari? JSON ko seedha table mein rakhna seekho!
+Modern DBs ka JSON column ka magic, zero extra NoSQL.
+
+📌 SQL Series Part 90: JSON in SQL  (Advanced Database Features)
+
+Is Short mein seekho:
+✅ JSON column type create karna simple hai
+✅ -› operator se object, -›› se text milta hai
+✅ Dynamic schema ke liye JSON best choice
+✅ SQL ki safety aur NoSQL ki flexibility dono
+✅ Galat dot syntax se error, -›/-›› use karo
+
+💻 Example query:
+CREATE TABLE users (
+  id INT,
+  meta JSON
+);
+
+INSERT INTO users VALUES (
+  1, '{""city"": ""Delhi"", ""lang"": ""Hindi""}'
+);
+
+❌ Common mistake: SELECT meta.city FROM users -- dot operator se access
+✔️ Sahi tareeka: SELECT meta-››'city' FROM users -- JSON arrow operators use karo
+💡 Kyun: SQL column dot notation JSON ke andar nahi ja sakta, arrow operators zaroori hain ⚠️
+
+➡️ Next video: Dept Top Earner
+
+━━━━━━━━━━━━━━━━━━
+🚀 The 30 Sec Dev: roz SQL seekho, sirf 30 second mein, simple Hinglish mein.
+Data analyst, backend developer, data engineer aur SQL interview ki taiyari ke liye
+SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization tak, step by step.
+
+🔔 Subscribe karo aur bell dabao: @the30sec_dev
+📸 Instagram par carousel notes: @the30secdev
+💾 Video save kar lo, interview se pehle revise karna.
+
+🔎 JSON in SQL tutorial, SQL interview question, SQL in Hindi, JSON column ka use, modern database features
+
+#shorts #sql #sqlinhindi #jsoninsql #sqltutorial #sqlinterview #json #databases #coding #tech #indiancoders #dataanalysis #backend #programming #learnsql","json in sql, sql json column, sql interview tips, sql tutorial hindi, advanced sql features, json operator sql, sql - operator, dynamic schema sql, no sql alternative, sql data types json, sql best practices, sql interview question, sql for beginners, sql short tutorial, sql hindi tutorial, learn sql fast, sql coding interview, sql database tricks, json data handling sql, sql query examples, sql error dot operator, sql safety features, sql flexibility, sql, mysql"
