@@ -3454,3 +3454,43 @@ SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization ta
 🔎 Audit Trail Log in SQL in Hindi, SQL interview question, audit logging tutorial, trigger se automatic logging, data security tips
 
 #shorts #sql #sqlinhindi #audittraillog #sqltutorial #sqldata #databases #coding #tech #programming #indiancode #sqlinterview #audittrail #triggers #dataanalytics","sql tutorial hindi, audit trail sql, sql trigger example, sql interview questions, audit logging tutorial, data security sql, cctv for data, emp_audit table, old new values trigger, sql interview preparation, sql basics hindi, sql for beginners, database programming, sql audit log example, how to create audit trail, sql trigger tutorial hindi, sql logging best practices, database security tips, sql debugging tricks, sql data tracking, sql audit trail interview"
+SQL093,Rolling 7-Day Avg in SQL ka secret? Interview me aayega! 📈🤔 #shorts,"Weekly trend dekhna hai? Rolling 7-Day Avg in SQL se data smooth karo!
+SQL interview ready? Yeh query yaad rakho.
+Zero confusion, Hindi mein samjhaaya!
+
+📌 SQL Series Part 93: Rolling 7-Day Avg  (Interview Prep)
+
+Is Short mein seekho:
+✅ Rolling avg se trend analysis kaise hota hai
+✅ 6 PRECEDING ka role samjho, warna galat result
+✅ Window functions ko best weapon banao
+✅ Data ko smooth karke actionable insights nikalo
+✅ Common mistake: bina PRECEDING ke AVG lagana
+
+💻 Example query:
+SELECT dt, amt,
+  AVG(amt) OVER (
+    ORDER BY dt
+    ROWS BETWEEN 6 PRECEDING
+    AND CURRENT ROW
+  ) AS roll_avg
+FROM sales;
+
+❌ Common mistake: AVG(amt) OVER (ORDER BY dt)
+✔️ Sahi tareeka: AVG(amt) OVER (ORDER BY dt ROWS BETWEEN 6 PRECEDING AND CURRENT ROW)
+💡 Kyun: Bina ROWS BETWEEN ke default frame poora lifetime average nikal deta hai ⚠️
+
+➡️ Next video: Index Merge
+
+━━━━━━━━━━━━━━━━━━
+🚀 The 30 Sec Dev: roz SQL seekho, sirf 30 second mein, simple Hinglish mein.
+Data analyst, backend developer, data engineer aur SQL interview ki taiyari ke liye
+SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization tak, step by step.
+
+🔔 Subscribe karo aur bell dabao: @the30sec_dev
+📸 Instagram par carousel notes: @the30secdev
+💾 Video save kar lo, interview se pehle revise karna.
+
+🔎 Rolling 7-Day Avg in SQL tutorial Hindi, SQL interview question, window function guide, data trend analysis, SQL interview prep
+
+#shorts #sql #sqlinhindi #rolling7dayavg #sqltutorial #sqlinterview #windowfunctions #datatrends #coding #tech #programming #datascience #bigdata #learnsql #indiancoders","rolling 7 day avg sql, sql rolling average, sql window function, sql interview questions, sql tutorial hindi, sql in hindi, data trend analysis, rolling avg query, sql avg over rows, sql over clause, sql for beginners, sql basics hindi, sql interview prep, sql data smoothing, sql query example, sql tips and tricks, sql best practices, sql training india, sql coding interview, sql cheat sheet, learn sql fast, sql short tutorial, sql hindi tutorial, sql, mysql, dbms"
