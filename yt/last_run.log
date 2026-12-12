@@ -1,37 +1,39 @@
-run at 2026-12-12 17:24 UTC
+run at 2026-12-12 21:24 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-SQL094: AI text
-SQL094: added to yt_videos.csv
-Next: SQL094
+SQL095: AI text
+SQL095: added to yt_videos.csv
+Next: SQL095
 {
  "snippet": {
-  "title": "SQL Index Merge Part 2: Kyu Composite Index Hamesha Better? 🤔 #shorts",
+  "title": "Covering Index Part 3 in SQL: Kyu SELECT * se bachna chahiye? 🚀 #shorts",
   "tags": [
-   "index merge sql",
-   "sql index merge",
+   "covering index sql",
    "sql interview tips",
-   "sql tutorial hindi",
-   "sql optimization",
-   "and or condition sql",
-   "composite index vs merge",
-   "mysql index merge",
-   "postgresql index merge",
-   "sql explain plan",
-   "sql performance tuning",
-   "sql best practices",
-   "database design sql",
-   "sql query optimization",
-   "sql for beginners",
-   "sql short tutorial",
-   "sql interview questions",
    "sql hindi tutorial",
-   "sql index usage",
-   "sql index types",
-   "sql composite index",
-   "sql and condition",
-   "sql or condition"
+   "sql tutorial for beginners",
+   "sql indexing",
+   "covering index example",
+   "select star avoid",
+   "sql performance",
+   "sql index design",
+   "sql query optimization",
+   "sql interview question",
+   "sql for freshers",
+   "sql backend jobs",
+   "sql data analyst",
+   "sql tutorial hindi",
+   "sql short tutorial",
+   "sql tips hindi",
+   "sql indexing tutorial",
+   "sql covering index part 3",
+   "sql best practices",
+   "sql cheat sheet",
+   "sql query speed",
+   "sql learn fast",
+   "sql",
+   "dbms"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -44,8 +46,8 @@ Next: SQL094
  }
 }
 Cover intro added (1s)
-Downloaded 17.5 MB, uploading to YouTube…
+Downloaded 16.4 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL094: https://youtube.com/shorts/NZMsV7KkY38  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL094']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL094']
+Uploaded SQL095: https://youtube.com/shorts/6a_2WeJk6hk  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL095']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL095']
