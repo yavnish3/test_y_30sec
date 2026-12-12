@@ -3413,3 +3413,44 @@ SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization ta
 🔎 Dept Top Earner SQL interview question Hindi me, SQL tutorial for beginners, CTE DENSE_RANK ka use, aur common mistake GROUP BY MAX se bachne ka tarika
 
 #shorts #sql #sqlinhindi #depttopearner #sqlinterview #depttotopearner #ctedense_rank #interviewprep #sqltips #coding #tech #indiancode #datascience #programming #databases","sql interview, dept top earner, sql tutorial hindi, dense_rank example, cte sql, sql interview questions, sql interview prep, sql for beginners, sql hindi tutorial, sql query example, top earner per department, sql ranking functions, sql dense_rank tutorial, sql partition by, sql common mistakes, group by max salary, sql interview tip, sql interview hacks, sql short tutorial, sql short video, sql interview india, sql coding interview, sql data analyst, sql, mysql"
+SQL092,SQL Interview ke liye Audit Trail Log ka secret? 🔍 #shorts,"Kisne data delete kiya? Audit Trail Log in SQL se pata karo!
+Data ka CCTV set karo, interview ready ho jao.
+SQL in Hindi me simple trigger se automatic logging.
+
+📌 SQL Series Part 92: Audit Trail Log  (Database Programming)
+
+Is Short mein seekho:
+✅ Audit Trail = data ka CCTV, har change ka record
+✅ OLD aur NEW values trigger me capture hoti hain
+✅ CREATE TABLE emp_audit se log table banaye
+✅ Trigger likho, automatic insert into emp_audit
+✅ Security aur debugging ke liye audit log best hai
+✅ Common mistake: main table me data overwrite na kare
+
+💻 Example query:
+CREATE TABLE emp_audit (
+  audit_id INT AUTO_INCREMENT,
+  emp_id INT,
+  action VARCHAR(10),
+  old_salary DECIMAL(10,2),
+  changed_at TIMESTAMP
+);
+
+❌ Common mistake: Main table ke andar hi purana data update karke overwrite kar do
+✔️ Sahi tareeka: Main table clean rakho, TRIGGER se alag audit table mein log karo
+💡 Kyun: Overwrite karne se history gayab ho jati hai, audit trail zaroori hai 🕵️
+
+➡️ Next video: Rolling 7-Day Avg
+
+━━━━━━━━━━━━━━━━━━
+🚀 The 30 Sec Dev: roz SQL seekho, sirf 30 second mein, simple Hinglish mein.
+Data analyst, backend developer, data engineer aur SQL interview ki taiyari ke liye
+SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization tak, step by step.
+
+🔔 Subscribe karo aur bell dabao: @the30sec_dev
+📸 Instagram par carousel notes: @the30secdev
+💾 Video save kar lo, interview se pehle revise karna.
+
+🔎 Audit Trail Log in SQL in Hindi, SQL interview question, audit logging tutorial, trigger se automatic logging, data security tips
+
+#shorts #sql #sqlinhindi #audittraillog #sqltutorial #sqldata #databases #coding #tech #programming #indiancode #sqlinterview #audittrail #triggers #dataanalytics","sql tutorial hindi, audit trail sql, sql trigger example, sql interview questions, audit logging tutorial, data security sql, cctv for data, emp_audit table, old new values trigger, sql interview preparation, sql basics hindi, sql for beginners, database programming, sql audit log example, how to create audit trail, sql trigger tutorial hindi, sql logging best practices, database security tips, sql debugging tricks, sql data tracking, sql audit trail interview"

@@ -1,39 +1,36 @@
-run at 2026-12-12 05:23 UTC
+run at 2026-12-12 09:23 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-SQL091: AI text
-SQL091: added to yt_videos.csv
-Next: SQL091
+  AI answer missing or invalid (attempt 1)
+SQL092: AI text
+SQL092: added to yt_videos.csv
+Next: SQL092
 {
  "snippet": {
-  "title": "Dept Top Earner SQL ka secret? Interview me aasan trick! 👑 #shorts",
+  "title": "SQL Interview ke liye Audit Trail Log ka secret? 🔍 #shorts",
   "tags": [
-   "sql interview",
-   "dept top earner",
    "sql tutorial hindi",
-   "dense_rank example",
-   "cte sql",
+   "audit trail sql",
+   "sql trigger example",
    "sql interview questions",
-   "sql interview prep",
+   "audit logging tutorial",
+   "data security sql",
+   "cctv for data",
+   "emp_audit table",
+   "old new values trigger",
+   "sql interview preparation",
+   "sql basics hindi",
    "sql for beginners",
-   "sql hindi tutorial",
-   "sql query example",
-   "top earner per department",
-   "sql ranking functions",
-   "sql dense_rank tutorial",
-   "sql partition by",
-   "sql common mistakes",
-   "group by max salary",
-   "sql interview tip",
-   "sql interview hacks",
-   "sql short tutorial",
-   "sql short video",
-   "sql interview india",
-   "sql coding interview",
-   "sql data analyst",
-   "sql",
-   "mysql"
+   "database programming",
+   "sql audit log example",
+   "how to create audit trail",
+   "sql trigger tutorial hindi",
+   "sql logging best practices",
+   "database security tips",
+   "sql debugging tricks",
+   "sql data tracking",
+   "sql audit trail interview"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -46,8 +43,8 @@ Next: SQL091
  }
 }
 Cover intro added (1s)
-Downloaded 16.4 MB, uploading to YouTube…
+Downloaded 15.9 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL091: https://youtube.com/shorts/VOsU16BtuaY  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL091']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL091']
+Uploaded SQL092: https://youtube.com/shorts/JV-yyR1a5uM  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL092']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL092']
