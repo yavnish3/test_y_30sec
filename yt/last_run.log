@@ -1,37 +1,37 @@
-run at 2026-12-12 01:22 UTC
+run at 2026-12-12 05:23 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-SQL090: AI text
-SQL090: added to yt_videos.csv
-Next: SQL090
+SQL091: AI text
+SQL091: added to yt_videos.csv
+Next: SQL091
 {
  "snippet": {
-  "title": "JSON in SQL? NoSQL ki zaroorat nahi! 📦 SQL interview tip #shorts",
+  "title": "Dept Top Earner SQL ka secret? Interview me aasan trick! 👑 #shorts",
   "tags": [
-   "json in sql",
-   "sql json column",
-   "sql interview tips",
+   "sql interview",
+   "dept top earner",
    "sql tutorial hindi",
-   "advanced sql features",
-   "json operator sql",
-   "sql - operator",
-   "dynamic schema sql",
-   "no sql alternative",
-   "sql data types json",
-   "sql best practices",
-   "sql interview question",
+   "dense_rank example",
+   "cte sql",
+   "sql interview questions",
+   "sql interview prep",
    "sql for beginners",
-   "sql short tutorial",
    "sql hindi tutorial",
-   "learn sql fast",
+   "sql query example",
+   "top earner per department",
+   "sql ranking functions",
+   "sql dense_rank tutorial",
+   "sql partition by",
+   "sql common mistakes",
+   "group by max salary",
+   "sql interview tip",
+   "sql interview hacks",
+   "sql short tutorial",
+   "sql short video",
+   "sql interview india",
    "sql coding interview",
-   "sql database tricks",
-   "json data handling sql",
-   "sql query examples",
-   "sql error dot operator",
-   "sql safety features",
-   "sql flexibility",
+   "sql data analyst",
    "sql",
    "mysql"
   ],
@@ -46,8 +46,8 @@ Next: SQL090
  }
 }
 Cover intro added (1s)
-Downloaded 15.1 MB, uploading to YouTube…
+Downloaded 16.4 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL090: https://youtube.com/shorts/DuMLvJl9cFc  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL090']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL090']
+Uploaded SQL091: https://youtube.com/shorts/VOsU16BtuaY  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL091']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL091']

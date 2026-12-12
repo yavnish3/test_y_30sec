@@ -3369,3 +3369,47 @@ SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization ta
 🔎 JSON in SQL tutorial, SQL interview question, SQL in Hindi, JSON column ka use, modern database features
 
 #shorts #sql #sqlinhindi #jsoninsql #sqltutorial #sqlinterview #json #databases #coding #tech #indiancoders #dataanalysis #backend #programming #learnsql","json in sql, sql json column, sql interview tips, sql tutorial hindi, advanced sql features, json operator sql, sql - operator, dynamic schema sql, no sql alternative, sql data types json, sql best practices, sql interview question, sql for beginners, sql short tutorial, sql hindi tutorial, learn sql fast, sql coding interview, sql database tricks, json data handling sql, sql query examples, sql error dot operator, sql safety features, sql flexibility, sql, mysql"
+SQL091,Dept Top Earner SQL ka secret? Interview me aasan trick! 👑 #shorts,"Har department ka top earner SQL se kaise nikalte hain? 🚀
+Dept Top Earner in SQL ka interview answer aapke liye.
+SQL in Hindi me simple CTE + DENSE_RANK!
+
+📌 SQL Series Part 91: Dept Top Earner  (Interview Prep)
+
+Is Short mein seekho:
+✅ CTE ka use karke temporary table banate hain
+✅ DENSE_RANK() se salary descending rank milta hai
+✅ PARTITION BY dept se har team alag hoti hai
+✅ WHERE rnk = 1 se sirf top earners bachte hain
+✅ GROUP BY + MAX se naam nahi milta, ye galti avoid karo
+
+💻 Example query:
+WITH ranked AS (
+  SELECT name, dept, salary,
+    DENSE_RANK() OVER (
+      PARTITION BY dept
+      ORDER BY salary DESC
+    ) as rnk
+  FROM employees
+)
+SELECT name, dept, salary
+FROM ranked
+WHERE rnk = 1;
+
+❌ Common mistake: GROUP BY dept with MAX(salary) -- naam nahi milega
+✔️ Sahi tareeka: DENSE_RANK() OVER (PARTITION BY dept ORDER BY salary DESC)
+💡 Kyun: GROUP BY se sirf max salary milti hai, employee ka naam gayab ho jata hai! ⚠️
+
+➡️ Next video: Audit Trail Log
+
+━━━━━━━━━━━━━━━━━━
+🚀 The 30 Sec Dev: roz SQL seekho, sirf 30 second mein, simple Hinglish mein.
+Data analyst, backend developer, data engineer aur SQL interview ki taiyari ke liye
+SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization tak, step by step.
+
+🔔 Subscribe karo aur bell dabao: @the30sec_dev
+📸 Instagram par carousel notes: @the30secdev
+💾 Video save kar lo, interview se pehle revise karna.
+
+🔎 Dept Top Earner SQL interview question Hindi me, SQL tutorial for beginners, CTE DENSE_RANK ka use, aur common mistake GROUP BY MAX se bachne ka tarika
+
+#shorts #sql #sqlinhindi #depttopearner #sqlinterview #depttotopearner #ctedense_rank #interviewprep #sqltips #coding #tech #indiancode #datascience #programming #databases","sql interview, dept top earner, sql tutorial hindi, dense_rank example, cte sql, sql interview questions, sql interview prep, sql for beginners, sql hindi tutorial, sql query example, top earner per department, sql ranking functions, sql dense_rank tutorial, sql partition by, sql common mistakes, group by max salary, sql interview tip, sql interview hacks, sql short tutorial, sql short video, sql interview india, sql coding interview, sql data analyst, sql, mysql"
