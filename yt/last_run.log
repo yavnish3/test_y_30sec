@@ -1,37 +1,36 @@
-run at 2026-12-13 05:25 UTC
+run at 2026-12-13 09:26 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-SQL097: AI text
-SQL097: added to yt_videos.csv
-Next: SQL097
+SQL098: AI text
+SQL098: added to yt_videos.csv
+Next: SQL098
 {
  "snippet": {
-  "title": "COUNT(*) vs COUNT Part 2 in SQL - Kaunse se milega exact row count? 🤔📈 #shorts",
+  "title": "Above Dept Average ka secret: SQL se kaise find kare star performer? 🌟 #shorts",
   "tags": [
-   "count star vs count column",
-   "sql aggregate functions",
-   "sql interview questions",
+   "above dept average sql",
+   "sql window functions",
+   "sql interview question",
    "sql tutorial hindi",
-   "sql count null",
-   "sql count vs count star",
-   "sql beginners tutorial",
-   "sql hindi short",
    "sql interview preparation",
-   "data analyst sql",
-   "backend job sql",
-   "count function sql",
-   "sql null handling",
-   "sql query examples",
-   "sql short tutorial",
-   "sql tips hindi",
-   "sql for freshers",
-   "sql basics hindi",
-   "sql row count",
-   "sql column count",
+   "sql for beginners",
+   "partition by avg salary",
+   "cte sql example",
+   "sql salary above average",
+   "sql dept star performer",
    "sql interview tips",
-   "sql coding interview",
-   "sql short video"
+   "sql hindi",
+   "learn sql in hindi",
+   "sql short tutorial",
+   "sql interview prep",
+   "sql query optimization",
+   "window function tutorial",
+   "sql job interview",
+   "sql data analyst",
+   "sql backend developer",
+   "sql salary query",
+   "sql avg partition"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -44,8 +43,8 @@ Next: SQL097
  }
 }
 Cover intro added (1s)
-Downloaded 14.8 MB, uploading to YouTube…
+Downloaded 15.3 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL097: https://youtube.com/shorts/zhL7VyNQFts  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL097']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL097']
+Uploaded SQL098: https://youtube.com/shorts/1UcRHLyarAQ  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL098']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL098']

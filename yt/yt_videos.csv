@@ -3645,3 +3645,43 @@ SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization ta
 🔎 COUNT(*) vs COUNT Part 2 in SQL tutorial Hindi, SQL interview question, aggregate functions ka difference, NULL handling, data analysis ke liye
 
 #shorts #sql #sqlinhindi #countvscountpart2 #sqltutorial #sqlinterview #databases #aggregates #countfunction #sqlhindi #techshorts #indiancoders #datascience #codinglife #programmingtips","count star vs count column, sql aggregate functions, sql interview questions, sql tutorial hindi, sql count null, sql count vs count star, sql beginners tutorial, sql hindi short, sql interview preparation, data analyst sql, backend job sql, count function sql, sql null handling, sql query examples, sql short tutorial, sql tips hindi, sql for freshers, sql basics hindi, sql row count, sql column count, sql interview tips, sql coding interview, sql short video"
+SQL098,Above Dept Average ka secret: SQL se kaise find kare star performer? 🌟 #shorts,"Dept ka star performer dhoondhna hai? Above Dept Average in SQL se solve karo! 🚀
+SQL interview me yeh query bahut common hai, aao dekhte hain kaise.
+
+📌 SQL Series Part 98: Above Dept Average  (Interview Prep)
+
+Is Short mein seekho:
+✅ PARTITION BY se har dept ka avg salary calculate karna
+✅ CTE mein result store karke reuse karna
+✅ Window function ke saath salary › avg filter lagana
+✅ Direct AVG in WHERE galat hota hai, window function use karo
+✅ Query ko single pass me efficiently run karna
+
+💻 Example query:
+WITH cte AS (
+  SELECT name, dept, salary,
+  AVG(salary) OVER(PARTITION BY dept)
+  AS avg_sal FROM employees
+)
+SELECT name, dept, salary
+FROM cte
+WHERE salary › avg_sal;
+
+❌ Common mistake: WHERE salary › AVG(salary) -- (Directly)
+✔️ Sahi tareeka: WHERE salary › (SELECT AVG(s) FROM ...)
+💡 Kyun: WHERE clause aggregate func nahi jhel sakta! Pehle GROUP BY ya Window use karo 🚫
+
+➡️ Next video: NULL in Aggregates
+
+━━━━━━━━━━━━━━━━━━
+🚀 The 30 Sec Dev: roz SQL seekho, sirf 30 second mein, simple Hinglish mein.
+Data analyst, backend developer, data engineer aur SQL interview ki taiyari ke liye
+SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization tak, step by step.
+
+🔔 Subscribe karo aur bell dabao: @the30sec_dev
+📸 Instagram par carousel notes: @the30secdev
+💾 Video save kar lo, interview se pehle revise karna.
+
+🔎 Above Dept Average in SQL Hindi tutorial, SQL interview question, window functions se salary compare, beginners ke liye easy guide
+
+#shorts #sql #sqlinhindi #abovedeptaverage #sqlwindowfunctions #sqlinterview #datascience #coding #programming #tech #indiacoders #learnsql #sqltutorial #databases #sqlforbeginners","above dept average sql, sql window functions, sql interview question, sql tutorial hindi, sql interview preparation, sql for beginners, partition by avg salary, cte sql example, sql salary above average, sql dept star performer, sql interview tips, sql hindi, learn sql in hindi, sql short tutorial, sql interview prep, sql query optimization, window function tutorial, sql job interview, sql data analyst, sql backend developer, sql salary query, sql avg partition"
