@@ -1,37 +1,45 @@
-run at 2026-12-13 13:26 UTC
+run at 2026-12-13 17:27 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-SQL099: AI text
-SQL099: added to yt_videos.csv
-Next: SQL099
+  AI answer missing or invalid (attempt 1)
+  AI answer missing or invalid (attempt 2)
+SQL100: AI unavailable, template text
+SQL100: added to yt_videos.csv
+Next: SQL100
 {
  "snippet": {
-  "title": "NULL in Aggregates ka secret? SQL me kaise fix kare! 🤔📊 #shorts",
+  "title": "ORDER BY 2 Columns | Multiple columns sorting seekho ⚡ | SQL Hindi #100 #shorts",
   "tags": [
-   "null in aggregates sql",
-   "sql null handling",
-   "sql aggregate functions",
-   "sql count vs count column",
-   "sql avg null issue",
-   "coalesce sql example",
-   "sql interview questions",
-   "sql tutorial hindi",
-   "sql basics hindi",
+   "order by 2 columns",
+   "order by 2 columns in sql",
+   "sql order by 2 columns",
+   "order by 2 columns sql in hindi",
+   "sql sorting & limit",
+   "sql",
+   "sql in hindi",
+   "learn sql",
+   "sql tutorial",
+   "sql tutorial in hindi",
    "sql for beginners",
-   "sql tips and tricks",
-   "sql aggregate tutorial",
-   "sql interview prep",
-   "sql data analysis",
-   "sql coding interview",
-   "sql hindi short",
-   "sql aggregate null",
-   "null values sql",
-   "sql sum null ignore",
-   "sql count all rows",
-   "sql avg denominator",
-   "sql coalesce usage",
-   "sql"
+   "sql interview questions",
+   "sql interview questions and answers",
+   "sql queries",
+   "sql query",
+   "mysql",
+   "postgresql",
+   "sql server",
+   "database",
+   "dbms",
+   "rdbms",
+   "data analyst",
+   "data analytics",
+   "data engineer",
+   "sql course",
+   "sql full course",
+   "sql hindi",
+   "sql basics",
+   "learn sql in 30 seconds"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -44,8 +52,8 @@ Next: SQL099
  }
 }
 Cover intro added (1s)
-Downloaded 17.2 MB, uploading to YouTube…
+Downloaded 17.8 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL099: https://youtube.com/shorts/HMZU72CjbDY  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL099']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL099']
+Uploaded SQL100: https://youtube.com/shorts/62sO-2darhU  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL100']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL100']
