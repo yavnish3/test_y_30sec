@@ -1,45 +1,39 @@
-run at 2026-12-13 17:27 UTC
+run at 2026-12-13 21:27 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-  AI answer missing or invalid (attempt 1)
-  AI answer missing or invalid (attempt 2)
-SQL100: AI unavailable, template text
-SQL100: added to yt_videos.csv
-Next: SQL100
+SQL101: AI text
+SQL101: added to yt_videos.csv
+Next: SQL101
 {
  "snippet": {
-  "title": "ORDER BY 2 Columns | Multiple columns sorting seekho ⚡ | SQL Hindi #100 #shorts",
+  "title": "Dept Count with 0 in SQL? Interview me se phansoge! 🤔🧮 #shorts",
   "tags": [
-   "order by 2 columns",
-   "order by 2 columns in sql",
-   "sql order by 2 columns",
-   "order by 2 columns sql in hindi",
-   "sql sorting & limit",
-   "sql",
-   "sql in hindi",
-   "learn sql",
-   "sql tutorial",
-   "sql tutorial in hindi",
-   "sql for beginners",
+   "sql tutorial hindi",
    "sql interview questions",
-   "sql interview questions and answers",
-   "sql queries",
-   "sql query",
-   "mysql",
-   "postgresql",
-   "sql server",
-   "database",
-   "dbms",
-   "rdbms",
-   "data analyst",
-   "data analytics",
-   "data engineer",
-   "sql course",
-   "sql full course",
-   "sql hindi",
-   "sql basics",
-   "learn sql in 30 seconds"
+   "dept count sql",
+   "left join sql",
+   "count null sql",
+   "sql group by example",
+   "sql beginners guide",
+   "sql interview prep",
+   "sql in hindi",
+   "sql short tutorial",
+   "sql count zero",
+   "sql join tutorial",
+   "sql aggregation",
+   "sql for freshers",
+   "sql practice questions",
+   "sql query examples",
+   "sql tips hindi",
+   "sql basics hindi",
+   "sql coding interview",
+   "sql data analyst prep",
+   "sql interview hindi",
+   "sql cheat sheet",
+   "sql exam preparation",
+   "sql training hindi",
+   "sql"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -52,8 +46,8 @@ Next: SQL100
  }
 }
 Cover intro added (1s)
-Downloaded 17.8 MB, uploading to YouTube…
+Downloaded 16.1 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL100: https://youtube.com/shorts/62sO-2darhU  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL100']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL100']
+Uploaded SQL101: https://youtube.com/shorts/9K26S_DJp40  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL101']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL101']
