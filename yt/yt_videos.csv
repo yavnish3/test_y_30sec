@@ -3685,3 +3685,40 @@ SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization ta
 🔎 Above Dept Average in SQL Hindi tutorial, SQL interview question, window functions se salary compare, beginners ke liye easy guide
 
 #shorts #sql #sqlinhindi #abovedeptaverage #sqlwindowfunctions #sqlinterview #datascience #coding #programming #tech #indiacoders #learnsql #sqltutorial #databases #sqlforbeginners","above dept average sql, sql window functions, sql interview question, sql tutorial hindi, sql interview preparation, sql for beginners, partition by avg salary, cte sql example, sql salary above average, sql dept star performer, sql interview tips, sql hindi, learn sql in hindi, sql short tutorial, sql interview prep, sql query optimization, window function tutorial, sql job interview, sql data analyst, sql backend developer, sql salary query, sql avg partition"
+SQL099,NULL in Aggregates ka secret? SQL me kaise fix kare! 🤔📊 #shorts,"NULL in Aggregates in SQL ka trick? 📦
+SQL in Hindi se samjho, interview ke liye ready ho jao!
+
+📌 SQL Series Part 99: NULL in Aggregates  (Aggregate Functions)
+
+Is Short mein seekho:
+✅ COUNT(*) sab rows ginta hai, NULL ko bhi count karta hai
+✅ COUNT(col) aur SUM(col) NULL values ko ignore karte hain
+✅ AVG(col) denominator se NULL rows ghata deta hai, galat result aata hai
+✅ COALESCE(col,0) se NULL ko zero bana ke sahi average milti hai
+✅ Example query: SELECT COUNT(*), COUNT(salary), SUM(salary), AVG(salary) FROM employees;
+
+💻 Example query:
+SELECT COUNT(*),
+       COUNT(salary),
+       SUM(salary),
+       AVG(salary)
+FROM employees;
+
+❌ Common mistake: AVG(salary) = (100+NULL+200) / 3 = 100
+✔️ Sahi tareeka: AVG(salary) = (100+200) / 2 = 150
+💡 Kyun: SQL NULL ko 0 nahi maanta, ignore karta hai 💡
+
+➡️ Next video: ORDER BY 2 Columns
+
+━━━━━━━━━━━━━━━━━━
+🚀 The 30 Sec Dev: roz SQL seekho, sirf 30 second mein, simple Hinglish mein.
+Data analyst, backend developer, data engineer aur SQL interview ki taiyari ke liye
+SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization tak, step by step.
+
+🔔 Subscribe karo aur bell dabao: @the30sec_dev
+📸 Instagram par carousel notes: @the30secdev
+💾 Video save kar lo, interview se pehle revise karna.
+
+🔎 NULL in Aggregates SQL tutorial Hindi, SQL interview tips, aggregate functions kaise kaam karte hain, NULL handling in SQL, beginners ke liye short guide
+
+#shorts #sql #sqlinhindi #nullinaggregates #sqlaggregates #sqlinterview #sqltutorial #datascience #databases #coding #techshorts #indiancode #learnsql #sqlforbeginners #dataanalyst","null in aggregates sql, sql null handling, sql aggregate functions, sql count vs count column, sql avg null issue, coalesce sql example, sql interview questions, sql tutorial hindi, sql basics hindi, sql for beginners, sql tips and tricks, sql aggregate tutorial, sql interview prep, sql data analysis, sql coding interview, sql hindi short, sql aggregate null, null values sql, sql sum null ignore, sql count all rows, sql avg denominator, sql coalesce usage, sql"

@@ -1,36 +1,37 @@
-run at 2026-12-13 09:26 UTC
+run at 2026-12-13 13:26 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-SQL098: AI text
-SQL098: added to yt_videos.csv
-Next: SQL098
+SQL099: AI text
+SQL099: added to yt_videos.csv
+Next: SQL099
 {
  "snippet": {
-  "title": "Above Dept Average ka secret: SQL se kaise find kare star performer? 🌟 #shorts",
+  "title": "NULL in Aggregates ka secret? SQL me kaise fix kare! 🤔📊 #shorts",
   "tags": [
-   "above dept average sql",
-   "sql window functions",
-   "sql interview question",
+   "null in aggregates sql",
+   "sql null handling",
+   "sql aggregate functions",
+   "sql count vs count column",
+   "sql avg null issue",
+   "coalesce sql example",
+   "sql interview questions",
    "sql tutorial hindi",
-   "sql interview preparation",
+   "sql basics hindi",
    "sql for beginners",
-   "partition by avg salary",
-   "cte sql example",
-   "sql salary above average",
-   "sql dept star performer",
-   "sql interview tips",
-   "sql hindi",
-   "learn sql in hindi",
-   "sql short tutorial",
+   "sql tips and tricks",
+   "sql aggregate tutorial",
    "sql interview prep",
-   "sql query optimization",
-   "window function tutorial",
-   "sql job interview",
-   "sql data analyst",
-   "sql backend developer",
-   "sql salary query",
-   "sql avg partition"
+   "sql data analysis",
+   "sql coding interview",
+   "sql hindi short",
+   "sql aggregate null",
+   "null values sql",
+   "sql sum null ignore",
+   "sql count all rows",
+   "sql avg denominator",
+   "sql coalesce usage",
+   "sql"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -43,8 +44,8 @@ Next: SQL098
  }
 }
 Cover intro added (1s)
-Downloaded 15.3 MB, uploading to YouTube…
+Downloaded 17.2 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL098: https://youtube.com/shorts/1UcRHLyarAQ  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL098']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL098']
+Uploaded SQL099: https://youtube.com/shorts/HMZU72CjbDY  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL099']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL099']
