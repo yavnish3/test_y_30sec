@@ -1,36 +1,37 @@
-run at 2026-12-13 01:25 UTC
+run at 2026-12-13 05:25 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-SQL096: AI text
-SQL096: added to yt_videos.csv
-Next: SQL096
+SQL097: AI text
+SQL097: added to yt_videos.csv
+Next: SQL097
 {
  "snippet": {
-  "title": "No-Order Customers ka secret: SQL interview ka trick! 🎯 #shorts",
+  "title": "COUNT(*) vs COUNT Part 2 in SQL - Kaunse se milega exact row count? 🤔📈 #shorts",
   "tags": [
-   "no-order customers sql",
-   "sql left join is null",
-   "sql interview question",
-   "sql hindi tutorial",
+   "count star vs count column",
+   "sql aggregate functions",
+   "sql interview questions",
    "sql tutorial hindi",
-   "sql interview tips",
-   "sql not in null trap",
-   "sql not exists safe",
-   "sql beginners india",
-   "sql for data analyst",
-   "sql query examples",
-   "sql join types",
+   "sql count null",
+   "sql count vs count star",
+   "sql beginners tutorial",
+   "sql hindi short",
    "sql interview preparation",
-   "sql interview hindi",
-   "sql left join example",
+   "data analyst sql",
+   "backend job sql",
+   "count function sql",
    "sql null handling",
-   "sql interview hacks",
-   "sql interview 2024",
-   "sql interview desi",
-   "sql interview tricks",
-   "sql interview guide",
-   "no order customers"
+   "sql query examples",
+   "sql short tutorial",
+   "sql tips hindi",
+   "sql for freshers",
+   "sql basics hindi",
+   "sql row count",
+   "sql column count",
+   "sql interview tips",
+   "sql coding interview",
+   "sql short video"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -43,8 +44,8 @@ Next: SQL096
  }
 }
 Cover intro added (1s)
-Downloaded 16.0 MB, uploading to YouTube…
+Downloaded 14.8 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL096: https://youtube.com/shorts/V4fDd02oiEE  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL096']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL096']
+Uploaded SQL097: https://youtube.com/shorts/zhL7VyNQFts  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL097']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL097']

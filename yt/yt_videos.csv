@@ -3608,3 +3608,40 @@ SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization ta
 🔎 No-Order Customers in SQL Hindi tutorial, SQL interview question, LEFT JOIN IS NULL trick, NOT IN NULL trap avoid, NOT EXISTS safe method
 
 #shorts #sql #sqlinhindi #noordercustomers #sqltutorial #sqlinterview #databases #coding #tech #indiacoders #sqltips #leftjoin #isnull #notexists #learnsql","no-order customers sql, sql left join is null, sql interview question, sql hindi tutorial, sql tutorial hindi, sql interview tips, sql not in null trap, sql not exists safe, sql beginners india, sql for data analyst, sql query examples, sql join types, sql interview preparation, sql interview hindi, sql left join example, sql null handling, sql interview hacks, sql interview 2024, sql interview desi, sql interview tricks, sql interview guide, no order customers"
+SQL097,COUNT(*) vs COUNT Part 2 in SQL - Kaunse se milega exact row count? 🤔📈 #shorts,"COUNT(*) ya COUNT(col) se confused? Dekho yeh short!
+COUNT(*) vs COUNT Part 2 in SQL, interview ke liye sahi function chuno.
+SQL in Hindi ke saath seedha solution.
+
+📌 SQL Series Part 97: COUNT(*) vs COUNT Part 2  (Aggregate Functions)
+
+Is Short mein seekho:
+✅ COUNT(*) total rows count karta hai, NULL ko bhi include karta hai
+✅ COUNT(col) sirf non-NULL values ginata hai
+✅ Business report mein exact filled rows chahiye? COUNT(col) use karo
+✅ NULL ko 0 mat samjho, woh skip hota hai
+✅ Example query: SELECT COUNT(*) AS total_rows, COUNT(name) AS filled_names FROM users;
+
+💻 Example query:
+SELECT 
+  COUNT(*) AS total_rows,
+  COUNT(name) AS filled_names
+FROM users;
+
+❌ Common mistake: COUNT(col) NULL ko 0 ginta hai
+✔️ Sahi tareeka: COUNT(col) NULL ko ignore (skip) karta hai
+💡 Kyun: SQL mein NULL ka matlab 'unknown' hota hai, isliye calculation mein exclude hota hai
+
+➡️ Next video: Above Dept Average
+
+━━━━━━━━━━━━━━━━━━
+🚀 The 30 Sec Dev: roz SQL seekho, sirf 30 second mein, simple Hinglish mein.
+Data analyst, backend developer, data engineer aur SQL interview ki taiyari ke liye
+SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization tak, step by step.
+
+🔔 Subscribe karo aur bell dabao: @the30sec_dev
+📸 Instagram par carousel notes: @the30secdev
+💾 Video save kar lo, interview se pehle revise karna.
+
+🔎 COUNT(*) vs COUNT Part 2 in SQL tutorial Hindi, SQL interview question, aggregate functions ka difference, NULL handling, data analysis ke liye
+
+#shorts #sql #sqlinhindi #countvscountpart2 #sqltutorial #sqlinterview #databases #aggregates #countfunction #sqlhindi #techshorts #indiancoders #datascience #codinglife #programmingtips","count star vs count column, sql aggregate functions, sql interview questions, sql tutorial hindi, sql count null, sql count vs count star, sql beginners tutorial, sql hindi short, sql interview preparation, data analyst sql, backend job sql, count function sql, sql null handling, sql query examples, sql short tutorial, sql tips hindi, sql for freshers, sql basics hindi, sql row count, sql column count, sql interview tips, sql coding interview, sql short video"
