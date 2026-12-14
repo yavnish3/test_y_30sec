@@ -3795,3 +3795,40 @@ SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization ta
 🔎 Dept Count with 0 in SQL Hindi tutorial, SQL interview question, LEFT JOIN count NULL kaise handle kare, beginner ke liye SQL in Hindi
 
 #shorts #sql #sqlinhindi #deptcountwith0 #sqltutorial #sqlinterview #databases #coding #tech #programming #learnsql #sqlindia #sqlshorts #interviewprep #deptcount","sql tutorial hindi, sql interview questions, dept count sql, left join sql, count null sql, sql group by example, sql beginners guide, sql interview prep, sql in hindi, sql short tutorial, sql count zero, sql join tutorial, sql aggregation, sql for freshers, sql practice questions, sql query examples, sql tips hindi, sql basics hindi, sql coding interview, sql data analyst prep, sql interview hindi, sql cheat sheet, sql exam preparation, sql training hindi, sql"
+SQL102,OFFSET Pagination in SQL se pages kaise banaye? 🚀💡 #shorts,"Badi list? Pagination se handle karo bhai 📄
+OFFSET Pagination in SQL ka simple tareeka
+SQL interview ke liye must know!
+
+📌 SQL Series Part 102: OFFSET Pagination  (Sorting & Limit)
+
+Is Short mein seekho:
+✅ Pagination ka matlab data ko pages me split karna
+✅ LIMIT se set karo rows per page
+✅ OFFSET se skip karo pehle ke rows
+✅ Hamesha ORDER BY ke saath use karo accurate results
+✅ Bina ORDER BY ke pagination unpredictable ho sakta hai
+✅ Example: SELECT * FROM products ORDER BY product_id LIMIT 10 OFFSET 10;
+
+💻 Example query:
+SELECT * FROM products
+ORDER BY product_id
+LIMIT 10 OFFSET 10;
+
+❌ Common mistake: SELECT * FROM users LIMIT 10; -- Bina ORDER BY ke
+✔️ Sahi tareeka: SELECT * FROM users ORDER BY id LIMIT 10;
+💡 Kyun: Bina ORDER BY ke SQL decide karega kaunsi rows dikhani hain, page change pe data repeat ho sakta hai 🔄
+
+➡️ Next video: Customer 1st Order
+
+━━━━━━━━━━━━━━━━━━
+🚀 The 30 Sec Dev: roz SQL seekho, sirf 30 second mein, simple Hinglish mein.
+Data analyst, backend developer, data engineer aur SQL interview ki taiyari ke liye
+SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization tak, step by step.
+
+🔔 Subscribe karo aur bell dabao: @the30sec_dev
+📸 Instagram par carousel notes: @the30secdev
+💾 Video save kar lo, interview se pehle revise karna.
+
+🔎 OFFSET Pagination in SQL in Hindi, SQL interview question, SQL tutorial for beginners, pagination limit offset example
+
+#shorts #sql #sqlinhindi #offsetpagination #sqlpagination #sqltutorial #coding #programming #tech #datascience #interviewtips #learnsql #databases #indiancoders #sqlforbeginners","offset pagination sql, sql limit offset example, sql pagination tutorial, sql interview pagination, sql limit offset hindi, sql order by importance, sql pagination best practice, sql tutorial in hindi, sql interview questions, learn sql pagination, sql limit offset query, sql pagination without orderby, sql page wise data, sql pagination mistake, sql limit offset usage, sql pagination concept, sql data pagination, sql pagination for beginners, sql pagination hindi"

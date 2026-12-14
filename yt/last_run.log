@@ -1,39 +1,33 @@
-run at 2026-12-13 21:27 UTC
+run at 2026-12-14 01:28 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-SQL101: AI text
-SQL101: added to yt_videos.csv
-Next: SQL101
+SQL102: AI text
+SQL102: added to yt_videos.csv
+Next: SQL102
 {
  "snippet": {
-  "title": "Dept Count with 0 in SQL? Interview me se phansoge! 🤔🧮 #shorts",
+  "title": "OFFSET Pagination in SQL se pages kaise banaye? 🚀💡 #shorts",
   "tags": [
-   "sql tutorial hindi",
+   "offset pagination sql",
+   "sql limit offset example",
+   "sql pagination tutorial",
+   "sql interview pagination",
+   "sql limit offset hindi",
+   "sql order by importance",
+   "sql pagination best practice",
+   "sql tutorial in hindi",
    "sql interview questions",
-   "dept count sql",
-   "left join sql",
-   "count null sql",
-   "sql group by example",
-   "sql beginners guide",
-   "sql interview prep",
-   "sql in hindi",
-   "sql short tutorial",
-   "sql count zero",
-   "sql join tutorial",
-   "sql aggregation",
-   "sql for freshers",
-   "sql practice questions",
-   "sql query examples",
-   "sql tips hindi",
-   "sql basics hindi",
-   "sql coding interview",
-   "sql data analyst prep",
-   "sql interview hindi",
-   "sql cheat sheet",
-   "sql exam preparation",
-   "sql training hindi",
-   "sql"
+   "learn sql pagination",
+   "sql limit offset query",
+   "sql pagination without orderby",
+   "sql page wise data",
+   "sql pagination mistake",
+   "sql limit offset usage",
+   "sql pagination concept",
+   "sql data pagination",
+   "sql pagination for beginners",
+   "sql pagination hindi"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -46,8 +40,8 @@ Next: SQL101
  }
 }
 Cover intro added (1s)
-Downloaded 16.1 MB, uploading to YouTube…
+Downloaded 17.9 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL101: https://youtube.com/shorts/9K26S_DJp40  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL101']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL101']
+Uploaded SQL102: https://youtube.com/shorts/Sn8QUpc-y4w  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL102']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL102']
