@@ -1,37 +1,40 @@
-run at 2026-12-14 17:30 UTC
+run at 2026-12-14 21:30 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-SQL106: AI text
-SQL106: added to yt_videos.csv
-Next: SQL106
+  AI answer missing or invalid (attempt 1)
+SQL107: AI text
+SQL107: added to yt_videos.csv
+Next: SQL107
 {
  "snippet": {
-  "title": "YoY Growth % in SQL ka formula kya? Interview ke liye must-know! 📈🦸 #shorts",
+  "title": "SQL CHECK Constraint: Flipkart par price -100 kaise avoid kare? 🛡️🤔 #shorts",
   "tags": [
-   "sql tutorial in hindi",
-   "yoy growth sql",
+   "sql check constraint",
+   "check constraint sql",
    "sql interview questions",
-   "lag function sql",
-   "cte sql example",
-   "sql percent calculation",
-   "sql round function",
-   "data analyst interview",
-   "sql for beginners",
-   "sql query basics",
-   "interview prep sql",
-   "sql tips hindi",
-   "sql short tutorial",
-   "yoy percentage sql",
-   "sql hindi tutorial",
+   "sql tutorial hindi",
+   "database design sql",
+   "data validation sql",
+   "sql beginner tutorial",
+   "sql cheat sheet",
+   "sql hindi",
+   "sql basics",
+   "check constraint example",
+   "sql table constraint",
+   "sql data integrity",
+   "flipkart price sql",
    "sql interview prep",
+   "sql tips",
+   "learn sql fast",
+   "sql short tutorial",
+   "sql for freshers",
+   "sql in hindi",
+   "sql queries",
+   "sql constraints",
+   "sql best practices",
    "sql coding interview",
-   "sql lag over",
-   "sql cte usage",
-   "sql calculation mistake",
-   "sql integer division",
-   "sql decimal handling",
-   "sql query optimization"
+   "sql cheat"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -44,8 +47,8 @@ Next: SQL106
  }
 }
 Cover intro added (1s)
-Downloaded 17.1 MB, uploading to YouTube…
+Downloaded 17.3 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL106: https://youtube.com/shorts/ySauRSavyLU  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL106']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL106']
+Uploaded SQL107: https://youtube.com/shorts/9urWg1TBLEI  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL107']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL107']

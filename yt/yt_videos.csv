@@ -3994,3 +3994,41 @@ SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization ta
 🔎 YoY Growth % in SQL in Hindi, SQL interview question, SQL tutorial for beginners, LAG function example, CTE se YoY calculation
 
 #shorts #sql #sqlinhindi #yoygrowth #sqlinterview #sqltips #sqlshorts #datascience #databank #sqlquery #lagfunction #cte #interviewprep #indiancode #learnsql","sql tutorial in hindi, yoy growth sql, sql interview questions, lag function sql, cte sql example, sql percent calculation, sql round function, data analyst interview, sql for beginners, sql query basics, interview prep sql, sql tips hindi, sql short tutorial, yoy percentage sql, sql hindi tutorial, sql interview prep, sql coding interview, sql lag over, sql cte usage, sql calculation mistake, sql integer division, sql decimal handling, sql query optimization"
+SQL107,SQL CHECK Constraint: Flipkart par price -100 kaise avoid kare? 🛡️🤔 #shorts,"CHECK Constraint in SQL se data validation ka super shield!
+SQL in Hindi: Flipkart price rule ko database level par lock karo
+SQL interview ke liye must know!
+
+📌 SQL Series Part 107: CHECK Constraint  (Database Design)
+
+Is Short mein seekho:
+✅ CHECK se rows insert/update par rule auto-run hota
+✅ Multiple columns pe bhi CHECK laga sakte
+✅ Data integrity ka best weapon, negative ya invalid values block
+✅ App code se alag DB level validation, safety badhti
+✅ Syntax: column CHECK (condition) ya table level CHECK
+
+💻 Example query:
+CREATE TABLE products (
+  id INT,
+  price INT CHECK (price › 0),
+  age INT CHECK (age ›= 18)
+);
+
+❌ Common mistake: App code mein check hai, DB mein zaroorat nahi.
+✔️ Sahi tareeka: Hamesha DB mein lagao, kyunki bypass ho sakta hai.
+💡 Kyun: Direct DB entry ya scripts logic bypass kar sakti hain, DB rule hamesha rahega 🛡️.
+
+➡️ Next video: Find Missing IDs
+
+━━━━━━━━━━━━━━━━━━
+🚀 The 30 Sec Dev: roz SQL seekho, sirf 30 second mein, simple Hinglish mein.
+Data analyst, backend developer, data engineer aur SQL interview ki taiyari ke liye
+SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization tak, step by step.
+
+🔔 Subscribe karo aur bell dabao: @the30sec_dev
+📸 Instagram par carousel notes: @the30secdev
+💾 Video save kar lo, interview se pehle revise karna.
+
+🔎 CHECK Constraint in SQL in Hindi, SQL interview question on CHECK, database design CHECK Constraint tutorial, data validation with CHECK in SQL
+
+#shorts #sql #sqlinhindi #checkconstraint #sqltutorial #sqlinterview #databases #datadesign #sqlhindi #coding #techshorts #indiancoders #datascience #sqltips #learnsql","sql check constraint, check constraint sql, sql interview questions, sql tutorial hindi, database design sql, data validation sql, sql beginner tutorial, sql cheat sheet, sql hindi, sql basics, check constraint example, sql table constraint, sql data integrity, flipkart price sql, sql interview prep, sql tips, learn sql fast, sql short tutorial, sql for freshers, sql in hindi, sql queries, sql constraints, sql best practices, sql coding interview, sql cheat"
