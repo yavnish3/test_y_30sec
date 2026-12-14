@@ -1,38 +1,39 @@
-run at 2026-12-14 09:29 UTC
+run at 2026-12-14 13:30 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-  AI answer missing or invalid (attempt 1)
-SQL104: AI text
-SQL104: added to yt_videos.csv
-Next: SQL104
+SQL105: AI text
+SQL105: added to yt_videos.csv
+Next: SQL105
 {
  "snippet": {
-  "title": "INSERT INTO SELECT in SQL: Bulk Copy ka secret? Meri migration ki mistake 😱 #shorts",
+  "title": "AUTO_INCREMENT SQL ka secret: ID kaise auto +1 hota? 🤔🚀 #shorts",
   "tags": [
-   "insert into select sql",
-   "sql bulk copy",
-   "sql insert select example",
-   "sql interview question",
+   "auto_increment sql",
+   "auto_increment mysql",
    "sql tutorial hindi",
-   "sql for beginners",
-   "data migration sql",
-   "where clause sql",
-   "sql column order",
-   "sql datatype match",
-   "insert select mistake",
-   "sql tips hindi",
-   "sql short tutorial",
-   "sql query optimization",
-   "sql data copying",
-   "sql training hindi",
-   "sql practice problems",
-   "sql cheat sheet",
-   "sql coding interview",
+   "sql interview questions",
    "sql basics hindi",
-   "learn sql in hindi",
-   "sql commands hindi",
-   "sql interview prep"
+   "mysql auto_increment",
+   "postgres serial",
+   "sql server identity",
+   "sql insert skip id",
+   "sql table design",
+   "sql for beginners",
+   "sql in hindi",
+   "sql interview prep",
+   "data analyst sql",
+   "backend job sql",
+   "sql short tutorial",
+   "sql hindi short",
+   "sql cheat sheet",
+   "sql tips hindi",
+   "sql tricks",
+   "sql primary key",
+   "sql auto increment example",
+   "sql interview tip",
+   "sql tutorial 30 seconds",
+   "sql"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -45,8 +46,8 @@ Next: SQL104
  }
 }
 Cover intro added (1s)
-Downloaded 15.8 MB, uploading to YouTube…
+Downloaded 16.0 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL104: https://youtube.com/shorts/EgEGFTMc8O8  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL104']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL104']
+Uploaded SQL105: https://youtube.com/shorts/6XM9wiZtnCQ  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL105']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL105']

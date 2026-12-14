@@ -3910,3 +3910,44 @@ SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization ta
 🔎 INSERT INTO SELECT in SQL in Hindi, bulk copy tutorial, SQL interview question for data migration, learn kaise rows copy karein with WHERE filter
 
 #shorts #sql #sqlinhindi #insertintoselect #sqlbulkcopy #sqltutorial #sqlinterview #datamigration #coding #tech #indiancode #programming #datascience #learning #learnsql","insert into select sql, sql bulk copy, sql insert select example, sql interview question, sql tutorial hindi, sql for beginners, data migration sql, where clause sql, sql column order, sql datatype match, insert select mistake, sql tips hindi, sql short tutorial, sql query optimization, sql data copying, sql training hindi, sql practice problems, sql cheat sheet, sql coding interview, sql basics hindi, learn sql in hindi, sql commands hindi, sql interview prep"
+SQL105,AUTO_INCREMENT SQL ka secret: ID kaise auto +1 hota? 🤔🚀 #shorts,"SQL interview mein AUTO_INCREMENT kaise kaam karta?
+AUTO_INCREMENT in SQL ko sirf 30 seconds mein samjho!
+
+📌 SQL Series Part 105: AUTO_INCREMENT  (Create & Insert)
+
+Is Short mein seekho:
+✅ auto +1 counting ka default behavior
+✅ INSERT query mein ID column ko skip karo
+✅ Table mein sirf ek AUTO_INCREMENT column allowed
+✅ Postgres mein SERIAL, SQL Server mein IDENTITY use hota
+✅ Row delete karne pe IDs reuse nahi hoti – common mistake
+
+💻 Example query:
+CREATE TABLE users (
+  id INT AUTO_INCREMENT,
+  name VARCHAR(50),
+  PRIMARY KEY (id)
+);
+
+-- ID skip karo
+INSERT INTO users (name)
+VALUES ('Raj'), ('Sona');
+
+❌ Common mistake: Row delete karne pe SQL ID reuse karega
+✔️ Sahi tareeka: ID mein gaps aayenge, reuse nahi hoga
+💡 Kyun: Consistency ke liye deleted ID wapas nahi aati 🛑
+
+➡️ Next video: YoY Growth %
+
+━━━━━━━━━━━━━━━━━━
+🚀 The 30 Sec Dev: roz SQL seekho, sirf 30 second mein, simple Hinglish mein.
+Data analyst, backend developer, data engineer aur SQL interview ki taiyari ke liye
+SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization tak, step by step.
+
+🔔 Subscribe karo aur bell dabao: @the30sec_dev
+📸 Instagram par carousel notes: @the30secdev
+💾 Video save kar lo, interview se pehle revise karna.
+
+🔎 AUTO_INCREMENT in SQL tutorial Hindi, SQL interview question AUTO_INCREMENT, kaise use kare AUTO_INCREMENT, SQL beginners guide Hindi
+
+#shorts #sql #sqlinhindi #auto_increment #sqltutorial #sqlinterview #coding #tech #datascience #programming #indiancode #learnsql #sqlshorts #autoincrement #mysql","auto_increment sql, auto_increment mysql, sql tutorial hindi, sql interview questions, sql basics hindi, mysql auto_increment, postgres serial, sql server identity, sql insert skip id, sql table design, sql for beginners, sql in hindi, sql interview prep, data analyst sql, backend job sql, sql short tutorial, sql hindi short, sql cheat sheet, sql tips hindi, sql tricks, sql primary key, sql auto increment example, sql interview tip, sql tutorial 30 seconds, sql"
