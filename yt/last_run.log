@@ -1,33 +1,40 @@
-run at 2026-12-14 01:28 UTC
+run at 2026-12-14 05:28 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-SQL102: AI text
-SQL102: added to yt_videos.csv
-Next: SQL102
+  AI answer missing or invalid (attempt 1)
+SQL103: AI text
+SQL103: added to yt_videos.csv
+Next: SQL103
 {
  "snippet": {
-  "title": "OFFSET Pagination in SQL se pages kaise banaye? 🚀💡 #shorts",
+  "title": "Customer 1st Order SQL ka secret? 🎯 Find out! #shorts",
   "tags": [
-   "offset pagination sql",
-   "sql limit offset example",
-   "sql pagination tutorial",
-   "sql interview pagination",
-   "sql limit offset hindi",
-   "sql order by importance",
-   "sql pagination best practice",
-   "sql tutorial in hindi",
+   "sql tutorial hindi",
    "sql interview questions",
-   "learn sql pagination",
-   "sql limit offset query",
-   "sql pagination without orderby",
-   "sql page wise data",
-   "sql pagination mistake",
-   "sql limit offset usage",
-   "sql pagination concept",
-   "sql data pagination",
-   "sql pagination for beginners",
-   "sql pagination hindi"
+   "customer first order sql",
+   "first order sql query",
+   "window function sql",
+   "row_number sql example",
+   "sql partition by",
+   "sql order by",
+   "sql for beginners",
+   "sql interview prep",
+   "data analyst sql",
+   "backend job sql",
+   "sql tips hindi",
+   "sql tricks",
+   "sql query tutorial",
+   "sql interview hacks",
+   "sql first order problem",
+   "sql best practices",
+   "sql group by mistake",
+   "sql min vs row_number",
+   "sql cte example",
+   "sql with clause",
+   "sql learning hindi",
+   "sql",
+   "dbms"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -40,8 +47,8 @@ Next: SQL102
  }
 }
 Cover intro added (1s)
-Downloaded 17.9 MB, uploading to YouTube…
+Downloaded 16.9 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL102: https://youtube.com/shorts/Sn8QUpc-y4w  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL102']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL102']
+Uploaded SQL103: https://youtube.com/shorts/LWCDFxLVliw  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL103']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL103']

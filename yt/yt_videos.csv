@@ -3832,3 +3832,44 @@ SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization ta
 🔎 OFFSET Pagination in SQL in Hindi, SQL interview question, SQL tutorial for beginners, pagination limit offset example
 
 #shorts #sql #sqlinhindi #offsetpagination #sqlpagination #sqltutorial #coding #programming #tech #datascience #interviewtips #learnsql #databases #indiancoders #sqlforbeginners","offset pagination sql, sql limit offset example, sql pagination tutorial, sql interview pagination, sql limit offset hindi, sql order by importance, sql pagination best practice, sql tutorial in hindi, sql interview questions, learn sql pagination, sql limit offset query, sql pagination without orderby, sql page wise data, sql pagination mistake, sql limit offset usage, sql pagination concept, sql data pagination, sql pagination for beginners, sql pagination hindi"
+SQL103,Customer 1st Order SQL ka secret? 🎯 Find out! #shorts,"Har customer ka pehla order kaise nikaloge?
+SQL interview ke liye Customer 1st Order in SQL sikho.
+SQL in Hindi me simple example ke sath.
+
+📌 SQL Series Part 103: Customer 1st Order  (Interview Prep)
+
+Is Short mein seekho:
+✅ Window function se first/last order asani se milta
+✅ PARTITION BY se customer groups banao
+✅ ORDER BY se order date ka sequence set karo
+✅ ROW_NUMBER() use karke rn=1 se first order filter karo
+✅ Galat approach: GROUP BY + MIN se wrong result aata
+
+💻 Example query:
+WITH cte AS (
+ SELECT *, ROW_NUMBER() OVER(
+  PARTITION BY cid
+  ORDER BY o_date
+ ) as rn FROM orders
+)
+SELECT * FROM cte
+WHERE rn = 1;
+
+❌ Common mistake: SELECT cid, MIN(o_date), amt FROM orders GROUP BY cid
+✔️ Sahi tareeka: Use ROW_NUMBER() with a CTE to filter for rn = 1
+💡 Kyun: GROUP BY mein non-aggregate columns (amt) galat result de sakte hain ❌
+
+➡️ Next video: INSERT INTO SELECT
+
+━━━━━━━━━━━━━━━━━━
+🚀 The 30 Sec Dev: roz SQL seekho, sirf 30 second mein, simple Hinglish mein.
+Data analyst, backend developer, data engineer aur SQL interview ki taiyari ke liye
+SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization tak, step by step.
+
+🔔 Subscribe karo aur bell dabao: @the30sec_dev
+📸 Instagram par carousel notes: @the30secdev
+💾 Video save kar lo, interview se pehle revise karna.
+
+🔎 Customer 1st Order in SQL tutorial Hindi, SQL interview question, kaise find kare first order using window function
+
+#shorts #sql #sqlinhindi #customer1storder #sqltutorial #sqlinterview #databases #dataanalysis #codingshorts #techshorts #indiancode #sqlwindowfunction #firstorder #sqltips #sqlquestions","sql tutorial hindi, sql interview questions, customer first order sql, first order sql query, window function sql, row_number sql example, sql partition by, sql order by, sql for beginners, sql interview prep, data analyst sql, backend job sql, sql tips hindi, sql tricks, sql query tutorial, sql interview hacks, sql first order problem, sql best practices, sql group by mistake, sql min vs row_number, sql cte example, sql with clause, sql learning hindi, sql, dbms"
