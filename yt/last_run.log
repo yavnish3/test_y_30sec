@@ -1,39 +1,37 @@
-run at 2026-12-14 13:30 UTC
+run at 2026-12-14 17:30 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-SQL105: AI text
-SQL105: added to yt_videos.csv
-Next: SQL105
+SQL106: AI text
+SQL106: added to yt_videos.csv
+Next: SQL106
 {
  "snippet": {
-  "title": "AUTO_INCREMENT SQL ka secret: ID kaise auto +1 hota? 🤔🚀 #shorts",
+  "title": "YoY Growth % in SQL ka formula kya? Interview ke liye must-know! 📈🦸 #shorts",
   "tags": [
-   "auto_increment sql",
-   "auto_increment mysql",
-   "sql tutorial hindi",
+   "sql tutorial in hindi",
+   "yoy growth sql",
    "sql interview questions",
-   "sql basics hindi",
-   "mysql auto_increment",
-   "postgres serial",
-   "sql server identity",
-   "sql insert skip id",
-   "sql table design",
+   "lag function sql",
+   "cte sql example",
+   "sql percent calculation",
+   "sql round function",
+   "data analyst interview",
    "sql for beginners",
-   "sql in hindi",
-   "sql interview prep",
-   "data analyst sql",
-   "backend job sql",
-   "sql short tutorial",
-   "sql hindi short",
-   "sql cheat sheet",
+   "sql query basics",
+   "interview prep sql",
    "sql tips hindi",
-   "sql tricks",
-   "sql primary key",
-   "sql auto increment example",
-   "sql interview tip",
-   "sql tutorial 30 seconds",
-   "sql"
+   "sql short tutorial",
+   "yoy percentage sql",
+   "sql hindi tutorial",
+   "sql interview prep",
+   "sql coding interview",
+   "sql lag over",
+   "sql cte usage",
+   "sql calculation mistake",
+   "sql integer division",
+   "sql decimal handling",
+   "sql query optimization"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -46,8 +44,8 @@ Next: SQL105
  }
 }
 Cover intro added (1s)
-Downloaded 16.0 MB, uploading to YouTube…
+Downloaded 17.1 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL105: https://youtube.com/shorts/6XM9wiZtnCQ  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL105']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL105']
+Uploaded SQL106: https://youtube.com/shorts/ySauRSavyLU  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL106']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL106']

@@ -3951,3 +3951,46 @@ SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization ta
 🔎 AUTO_INCREMENT in SQL tutorial Hindi, SQL interview question AUTO_INCREMENT, kaise use kare AUTO_INCREMENT, SQL beginners guide Hindi
 
 #shorts #sql #sqlinhindi #auto_increment #sqltutorial #sqlinterview #coding #tech #datascience #programming #indiancode #learnsql #sqlshorts #autoincrement #mysql","auto_increment sql, auto_increment mysql, sql tutorial hindi, sql interview questions, sql basics hindi, mysql auto_increment, postgres serial, sql server identity, sql insert skip id, sql table design, sql for beginners, sql in hindi, sql interview prep, data analyst sql, backend job sql, sql short tutorial, sql hindi short, sql cheat sheet, sql tips hindi, sql tricks, sql primary key, sql auto increment example, sql interview tip, sql tutorial 30 seconds, sql"
+SQL106,YoY Growth % in SQL ka formula kya? Interview ke liye must-know! 📈🦸 #shorts,"YoY Growth % in SQL ka secret formula bata rahe hain!
+Interview prep ke liye ye query aapke liye game changer hai.
+Chalo dekhe, kaise LAG() aur CTE se simple calculation hoti hai.
+
+📌 SQL Series Part 106: YoY Growth %  (Interview Prep)
+
+Is Short mein seekho:
+✅ LAG() function se previous year revenue fetch karo
+✅ CTE use karke query ko readable banao
+✅ YoY % calculate karne ke liye (rev-prev)*100.0/prev formula
+✅ ROUND() se decimal ko 2 places tak limit karo
+✅ Common mistake: (rev-prev)/prev*100 se wrong result aata
+✅ 100.0 multiply karne se integer division avoid hoti hai
+
+💻 Example query:
+WITH cte AS (
+  SELECT yr, rev,
+  LAG(rev) OVER(ORDER BY yr)
+  AS prev FROM sales
+)
+SELECT yr, rev,
+ROUND((rev-prev)*100.0/
+prev, 2) AS yoy_pct
+FROM cte;
+
+❌ Common mistake: SELECT (rev - prev) / prev * 100
+✔️ Sahi tareeka: SELECT (rev - prev) * 100.0 / prev
+💡 Kyun: Integer division se answer 0 aa sakta hai. 100.0 use karne se float calculation hoti hai 🎯
+
+➡️ Next video: CHECK Constraint
+
+━━━━━━━━━━━━━━━━━━
+🚀 The 30 Sec Dev: roz SQL seekho, sirf 30 second mein, simple Hinglish mein.
+Data analyst, backend developer, data engineer aur SQL interview ki taiyari ke liye
+SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization tak, step by step.
+
+🔔 Subscribe karo aur bell dabao: @the30sec_dev
+📸 Instagram par carousel notes: @the30secdev
+💾 Video save kar lo, interview se pehle revise karna.
+
+🔎 YoY Growth % in SQL in Hindi, SQL interview question, SQL tutorial for beginners, LAG function example, CTE se YoY calculation
+
+#shorts #sql #sqlinhindi #yoygrowth #sqlinterview #sqltips #sqlshorts #datascience #databank #sqlquery #lagfunction #cte #interviewprep #indiancode #learnsql","sql tutorial in hindi, yoy growth sql, sql interview questions, lag function sql, cte sql example, sql percent calculation, sql round function, data analyst interview, sql for beginners, sql query basics, interview prep sql, sql tips hindi, sql short tutorial, yoy percentage sql, sql hindi tutorial, sql interview prep, sql coding interview, sql lag over, sql cte usage, sql calculation mistake, sql integer division, sql decimal handling, sql query optimization"
