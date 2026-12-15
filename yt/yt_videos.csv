@@ -4113,3 +4113,43 @@ SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization ta
 🔎 Composite Key in SQL in Hindi, SQL interview question, kaise banaye composite primary key, SQL tutorial for beginners, data modeling tips
 
 #shorts #sql #sqlinhindi #compositekey #sqlinterview #sqltutorial #databases #coding #tech #indiandevelopers #datadesign #learnsql #programming #career #sqlforbeginners","composite key sql, sql primary key multiple cols, sql interview composite key, sql tutorial hindi, sql in hindi, database design basics, sql short tutorial, sql for beginners, sql interview prep, hindi sql tutorial, sql primary key, sql unique constraint, sql table create syntax, sql duplicate rows, sql error duplicate key, composite key example, sql interview questions hindi, data analyst sql tips, backend job sql, learn sql quickly, sql short video, sql, mysql"
+SQL110,Primary vs Unique SQL: Interview ka favourite sawaal? 🤔 #shorts,"Primary vs Unique in SQL ka confusion sabko hota hai!
+SQL interview ke liye ye farq jaanna zaroori hai.
+Chalo short me samjhte hain!
+
+📌 SQL Series Part 110: Primary vs Unique  (Database Design)
+
+Is Short mein seekho:
+✅ Primary Key = Unique + NOT NULL + sirf ek per table
+✅ Unique Key = Unique + NULL allowed + ek se zyada columns
+✅ Dono duplicate data ko block karte hain
+✅ Interview me PK vs Unique ka sawaal favourite hota hai
+✅ Common mistake: Unique key me multiple NULL values allowed nahi samajhna
+
+💻 Example query:
+CREATE TABLE users (
+  id INT PRIMARY KEY,
+  email VARCHAR(50) UNIQUE,
+  phone VARCHAR(15) UNIQUE
+);
+
+-- Ek PK, do Unique!
+
+❌ Common mistake: Unique key mein ek se zyada NULL values allowed nahi hoti
+✔️ Sahi tareeka: Standard SQL mein multiple NULLs allowed hain (Unique rule)
+💡 Kyun: SQL mein NULL = NULL false hai, isliye multiple NULL values insert ho sakti hain 🧠
+
+➡️ Next video: Median Salary
+
+━━━━━━━━━━━━━━━━━━
+🚀 The 30 Sec Dev: roz SQL seekho, sirf 30 second mein, simple Hinglish mein.
+Data analyst, backend developer, data engineer aur SQL interview ki taiyari ke liye
+SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization tak, step by step.
+
+🔔 Subscribe karo aur bell dabao: @the30sec_dev
+📸 Instagram par carousel notes: @the30secdev
+💾 Video save kar lo, interview se pehle revise karna.
+
+🔎 Primary vs Unique in SQL tutorial Hindi, SQL interview questions, Primary Key vs Unique Key difference, SQL basics in Hindi, database design short
+
+#shorts #sql #sqlinhindi #primaryvsunique #sqldesign #sqlinterview #databases #coding #programming #learnsql #datamodeling #tech #indiancoders #careerdevelopment #sqltutorial","primary vs unique sql, primary key vs unique key, sql interview questions, sql basics hindi, sql tutorial hindi, database design sql, unique key null allowed, primary key not null, sql difference primary unique, sql interview prep, sql for beginners, sql short video, sql in hindi, sql cheat sheet, sql key constraints, sql primary key example, sql unique key example, sql interview favorite, sql tips and tricks, sql interview prep india, sql karne ka tarika, sql"

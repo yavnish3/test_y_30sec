@@ -1,37 +1,37 @@
-run at 2026-12-15 05:31 UTC
+run at 2026-12-15 09:32 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-SQL109: AI text
-SQL109: added to yt_videos.csv
-Next: SQL109
+  AI answer missing or invalid (attempt 1)
+SQL110: AI text
+SQL110: added to yt_videos.csv
+Next: SQL110
 {
  "snippet": {
-  "title": "Composite Key SQL ka magic: Interview me kaise bachaoge? 🤔🗝️ #shorts",
+  "title": "Primary vs Unique SQL: Interview ka favourite sawaal? 🤔 #shorts",
   "tags": [
-   "composite key sql",
-   "sql primary key multiple cols",
-   "sql interview composite key",
+   "primary vs unique sql",
+   "primary key vs unique key",
+   "sql interview questions",
+   "sql basics hindi",
    "sql tutorial hindi",
-   "sql in hindi",
-   "database design basics",
-   "sql short tutorial",
-   "sql for beginners",
+   "database design sql",
+   "unique key null allowed",
+   "primary key not null",
+   "sql difference primary unique",
    "sql interview prep",
-   "hindi sql tutorial",
-   "sql primary key",
-   "sql unique constraint",
-   "sql table create syntax",
-   "sql duplicate rows",
-   "sql error duplicate key",
-   "composite key example",
-   "sql interview questions hindi",
-   "data analyst sql tips",
-   "backend job sql",
-   "learn sql quickly",
+   "sql for beginners",
    "sql short video",
-   "sql",
-   "mysql"
+   "sql in hindi",
+   "sql cheat sheet",
+   "sql key constraints",
+   "sql primary key example",
+   "sql unique key example",
+   "sql interview favorite",
+   "sql tips and tricks",
+   "sql interview prep india",
+   "sql karne ka tarika",
+   "sql"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -44,8 +44,8 @@ Next: SQL109
  }
 }
 Cover intro added (1s)
-Downloaded 16.3 MB, uploading to YouTube…
+Downloaded 14.4 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL109: https://youtube.com/shorts/6c6Gk6YjP2k  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL109']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL109']
+Uploaded SQL110: https://youtube.com/shorts/4yqtqhMOujc  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL110']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL110']
