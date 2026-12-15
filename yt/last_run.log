@@ -1,37 +1,38 @@
-run at 2026-12-15 09:32 UTC
+run at 2026-12-15 13:32 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-  AI answer missing or invalid (attempt 1)
-SQL110: AI text
-SQL110: added to yt_videos.csv
-Next: SQL110
+SQL111: AI text
+SQL111: added to yt_videos.csv
+Next: SQL111
 {
  "snippet": {
-  "title": "Primary vs Unique SQL: Interview ka favourite sawaal? 🤔 #shorts",
+  "title": "Median Salary ka secret? SQL interview mein yeh trick jaan lo! 🤯 #shorts",
   "tags": [
-   "primary vs unique sql",
-   "primary key vs unique key",
-   "sql interview questions",
-   "sql basics hindi",
+   "sql median salary",
+   "median salary sql",
+   "sql interview question",
+   "sql interview tips",
    "sql tutorial hindi",
-   "database design sql",
-   "unique key null allowed",
-   "primary key not null",
-   "sql difference primary unique",
-   "sql interview prep",
-   "sql for beginners",
-   "sql short video",
    "sql in hindi",
-   "sql cheat sheet",
-   "sql key constraints",
-   "sql primary key example",
-   "sql unique key example",
-   "sql interview favorite",
-   "sql tips and tricks",
-   "sql interview prep india",
-   "sql karne ka tarika",
-   "sql"
+   "sql cte row_number",
+   "sql median calculation",
+   "sql avg vs median",
+   "interview prep sql",
+   "data analyst sql",
+   "backend job sql",
+   "salary median query",
+   "sql for beginners",
+   "sql basics hindi",
+   "sql short tutorial",
+   "sql coding interview",
+   "sql tricks",
+   "sql common mistakes",
+   "sql row_number function",
+   "sql count over",
+   "sql window function",
+   "sql salary example",
+   "sql hindi short"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -44,8 +45,8 @@ Next: SQL110
  }
 }
 Cover intro added (1s)
-Downloaded 14.4 MB, uploading to YouTube…
+Downloaded 16.0 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL110: https://youtube.com/shorts/4yqtqhMOujc  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL110']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL110']
+Uploaded SQL111: https://youtube.com/shorts/LQWgPnnoDx0  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL111']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL111']
