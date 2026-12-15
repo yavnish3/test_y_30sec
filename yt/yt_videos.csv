@@ -4236,3 +4236,45 @@ SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization ta
 🔎 ON DELETE CASCADE in SQL in Hindi, SQL interview question, database design tutorial, auto cleanup rule ka example dekho
 
 #shorts #sql #sqlinhindi #ondeletecascade #sqlcascade #sqlinterview #databasedesign #sqltutorial #coding #programming #tech #learnsql #dataanalysis #jobprep #sqlforbeginners","on delete cascade sql, sql cascade delete, sql interview hindi, database design basics, sql foreign key cascade, sql tutorial hindi, sql interview questions, sql for beginners, sql data cleanup, sql orphan records, sql fk cascade example, sql delete rule, sql interview tip, sql interview prep, sql interview preparation, sql interview 2024, sql interview india, sql hindi tutorial, sql coding tips, sql interview desi, sql cascade explanation, sql cascade in hindi"
+SQL113,Odd / Even Rows in SQL ka interview trick? 🤔💡 #shorts,"Odd / Even Rows in SQL ka favorite interview sawaal! 🎯
+ROW_NUMBER se asaan se odd ya even rows nikaalo.
+Bina ORDER BY ke mistake se bacho!
+
+📌 SQL Series Part 113: Odd / Even Rows  (Interview Prep)
+
+Is Short mein seekho:
+✅ ROW_NUMBER() se rows ko sequentially number karo
+✅ CTE ya subquery mein ROW_NUMBER ka result store karo
+✅ rn % 2 = 1 se sirf odd rows filter karo
+✅ rn % 2 = 0 se even rows filter karo
+✅ Bina ORDER BY ke ROW_NUMBER galat result de sakta hai
+
+💻 Example query:
+WITH cte AS (
+  SELECT *, 
+    ROW_NUMBER() OVER 
+    (ORDER BY id) AS rn
+  FROM users
+)
+SELECT id, name
+FROM cte
+WHERE rn % 2 = 1;
+
+❌ Common mistake: Bina ORDER BY ke ROW_NUMBER lagana
+✔️ Sahi tareeka: Hamesha ORDER BY do
+💡 Kyun: ORDER BY nahi doge toh rows random order mein number hongi 🛑
+
+➡️ Next video: ROUND, CEIL, FLOOR
+
+━━━━━━━━━━━━━━━━━━
+🚀 The 30 Sec Dev: roz SQL seekho, sirf 30 second mein, simple Hinglish mein.
+Data analyst, backend developer, data engineer aur SQL interview ki taiyari ke liye
+SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization tak, step by step.
+
+🔔 Subscribe karo aur bell dabao: @the30sec_dev
+📸 Instagram par carousel notes: @the30secdev
+💾 Video save kar lo, interview se pehle revise karna.
+
+🔎 Odd / Even Rows in SQL interview question Hindi tutorial, SQL in Hindi, SQL interview prep, learn ROW_NUMBER function
+
+#shorts #sql #sqlinhindi #oddevenrows #sqltutorial #sqlinterview #databases #coding #tech #indiancode #dataanalysis #sqlhindi #oddorevenrows #row_number #interviewprep","odd even rows sql, sql odd rows, sql even rows, row_number tutorial, sql interview question, sql interview hindi, sql in hindi, sql tutorial hindi, sql interview prep, sql basics, sql for beginners, sql queries, sql examples, sql cte, sql subquery, order by sql, row_number function, sql tips, sql tricks, sql interview tips, data analyst interview, backend job sql, sql interview preparation, sql interview questions india, sql interview practice, odd even rows"
