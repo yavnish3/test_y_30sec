@@ -4074,3 +4074,42 @@ SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization ta
 🔎 Find Missing IDs in SQL tutorial Hindi, SQL interview question solution, recursive CTE se missing IDs kaise dhundhe, SQL in Hindi for beginners
 
 #shorts #sql #sqlinhindi #findmissingids #sqltutorial #sqlinterview #datascience #databases #coding #programming #techshorts #indiancode #sqlhindi #missingids #recursivecte","find missing ids sql, sql missing ids tutorial, sql interview questions, recursive cte sql, sql left join example, sql is null vs not in, sql tutorial hindi, sql in hindi, sql basics hindi, sql for beginners, data analyst interview, backend developer sql, sql gap detection, missing ids query, sql short tutorial, sql coding tips, learn sql fast, sql practice problems, sql cheat sheet hindi, sql hindi tutorial, interview prep sql, sql query optimization, sql, mysql"
+SQL109,Composite Key SQL ka magic: Interview me kaise bachaoge? 🤔🗝️ #shorts,"Meri query galat rows de rahi thi, phir maine Composite Key seekha! 🆔
+Composite Key in SQL ka use kaise hota hai, dekho yeh 30 sec mein
+SQL interview prep ke liye must know!
+
+📌 SQL Series Part 109: Composite Key  (Database Design)
+
+Is Short mein seekho:
+✅ Do columns ya usse zyada ko milake Primary Key banate hain
+✅ Extra ID column ki zaroorat nahi, rows unique rehti hain
+✅ Syntax: PRIMARY KEY (c1, c2) likho table create karte waqt
+✅ Duplicate combination insert karne par error aayega
+✅ Common mistake: alag-alag PRIMARY KEY declarations se error hota hai
+
+💻 Example query:
+CREATE TABLE scores (
+  stu_id INT,
+  sub_id VARCHAR(10),
+  marks INT,
+  PRIMARY KEY (stu_id, sub_id)
+);
+
+❌ Common mistake: stu_id INT PRIMARY KEY, sub_id INT PRIMARY KEY
+✔️ Sahi tareeka: PRIMARY KEY (stu_id, sub_id)
+💡 Kyun: Table mein sirf EK Primary Key ho sakti hai. Multiple cols ka combo hi ek PK banta hai! 🛑
+
+➡️ Next video: Primary vs Unique
+
+━━━━━━━━━━━━━━━━━━
+🚀 The 30 Sec Dev: roz SQL seekho, sirf 30 second mein, simple Hinglish mein.
+Data analyst, backend developer, data engineer aur SQL interview ki taiyari ke liye
+SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization tak, step by step.
+
+🔔 Subscribe karo aur bell dabao: @the30sec_dev
+📸 Instagram par carousel notes: @the30secdev
+💾 Video save kar lo, interview se pehle revise karna.
+
+🔎 Composite Key in SQL in Hindi, SQL interview question, kaise banaye composite primary key, SQL tutorial for beginners, data modeling tips
+
+#shorts #sql #sqlinhindi #compositekey #sqlinterview #sqltutorial #databases #coding #tech #indiandevelopers #datadesign #learnsql #programming #career #sqlforbeginners","composite key sql, sql primary key multiple cols, sql interview composite key, sql tutorial hindi, sql in hindi, database design basics, sql short tutorial, sql for beginners, sql interview prep, hindi sql tutorial, sql primary key, sql unique constraint, sql table create syntax, sql duplicate rows, sql error duplicate key, composite key example, sql interview questions hindi, data analyst sql tips, backend job sql, learn sql quickly, sql short video, sql, mysql"

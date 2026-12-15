@@ -1,36 +1,35 @@
-run at 2026-12-15 01:31 UTC
+run at 2026-12-15 05:31 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-SQL108: AI text
-SQL108: added to yt_videos.csv
-Next: SQL108
+SQL109: AI text
+SQL109: added to yt_videos.csv
+Next: SQL109
 {
  "snippet": {
-  "title": "Find Missing IDs in SQL ka secret? 🤔💡 #shorts",
+  "title": "Composite Key SQL ka magic: Interview me kaise bachaoge? 🤔🗝️ #shorts",
   "tags": [
-   "find missing ids sql",
-   "sql missing ids tutorial",
-   "sql interview questions",
-   "recursive cte sql",
-   "sql left join example",
-   "sql is null vs not in",
+   "composite key sql",
+   "sql primary key multiple cols",
+   "sql interview composite key",
    "sql tutorial hindi",
    "sql in hindi",
-   "sql basics hindi",
-   "sql for beginners",
-   "data analyst interview",
-   "backend developer sql",
-   "sql gap detection",
-   "missing ids query",
+   "database design basics",
    "sql short tutorial",
-   "sql coding tips",
-   "learn sql fast",
-   "sql practice problems",
-   "sql cheat sheet hindi",
-   "sql hindi tutorial",
-   "interview prep sql",
-   "sql query optimization",
+   "sql for beginners",
+   "sql interview prep",
+   "hindi sql tutorial",
+   "sql primary key",
+   "sql unique constraint",
+   "sql table create syntax",
+   "sql duplicate rows",
+   "sql error duplicate key",
+   "composite key example",
+   "sql interview questions hindi",
+   "data analyst sql tips",
+   "backend job sql",
+   "learn sql quickly",
+   "sql short video",
    "sql",
    "mysql"
   ],
@@ -45,8 +44,8 @@ Next: SQL108
  }
 }
 Cover intro added (1s)
-Downloaded 14.7 MB, uploading to YouTube…
+Downloaded 16.3 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL108: https://youtube.com/shorts/HyceBz4sTS0  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL108']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL108']
+Uploaded SQL109: https://youtube.com/shorts/6c6Gk6YjP2k  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL109']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL109']
