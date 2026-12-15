@@ -4032,3 +4032,45 @@ SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization ta
 🔎 CHECK Constraint in SQL in Hindi, SQL interview question on CHECK, database design CHECK Constraint tutorial, data validation with CHECK in SQL
 
 #shorts #sql #sqlinhindi #checkconstraint #sqltutorial #sqlinterview #databases #datadesign #sqlhindi #coding #techshorts #indiancoders #datascience #sqltips #learnsql","sql check constraint, check constraint sql, sql interview questions, sql tutorial hindi, database design sql, data validation sql, sql beginner tutorial, sql cheat sheet, sql hindi, sql basics, check constraint example, sql table constraint, sql data integrity, flipkart price sql, sql interview prep, sql tips, learn sql fast, sql short tutorial, sql for freshers, sql in hindi, sql queries, sql constraints, sql best practices, sql coding interview, sql cheat"
+SQL108,Find Missing IDs in SQL ka secret? 🤔💡 #shorts,"Find Missing IDs in SQL ka tareeka ab sirf 30 seconds mein!
+SQL interview prep ke liye perfect, Hindi aur English mix mein.
+Chalo dekhte hain kaise gap ko pakde!
+
+📌 SQL Series Part 108: Find Missing IDs  (Interview Prep)
+
+Is Short mein seekho:
+✅ Recursive CTE se 1 se N tak ka sequence generate karo
+✅ LEFT JOIN use karke orders table ke saath compare karo
+✅ WHERE o.id IS NULL se missing IDs identify hoti hain
+✅ NOT IN se galat result aata, IS NULL use karo
+✅ Sequence analysis ka best practice samjho
+
+💻 Example query:
+WITH RECURSIVE seq AS (
+  SELECT 1 AS n
+  UNION ALL
+  SELECT n + 1 FROM seq
+  WHERE n ‹ 5
+)
+SELECT n FROM seq s
+LEFT JOIN orders o ON s.n=o.id
+WHERE o.id IS NULL;
+
+❌ Common mistake: SELECT * FROM orders WHERE id NOT IN (1,2,3,4,5)
+✔️ Sahi tareeka: CTE se range banao, phir LEFT JOIN + IS NULL use karo
+💡 Kyun: Hardcoding nahi chalti yaar, data badlega toh query fail ho jayegi! ❌
+
+➡️ Next video: Composite Key
+
+━━━━━━━━━━━━━━━━━━
+🚀 The 30 Sec Dev: roz SQL seekho, sirf 30 second mein, simple Hinglish mein.
+Data analyst, backend developer, data engineer aur SQL interview ki taiyari ke liye
+SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization tak, step by step.
+
+🔔 Subscribe karo aur bell dabao: @the30sec_dev
+📸 Instagram par carousel notes: @the30secdev
+💾 Video save kar lo, interview se pehle revise karna.
+
+🔎 Find Missing IDs in SQL tutorial Hindi, SQL interview question solution, recursive CTE se missing IDs kaise dhundhe, SQL in Hindi for beginners
+
+#shorts #sql #sqlinhindi #findmissingids #sqltutorial #sqlinterview #datascience #databases #coding #programming #techshorts #indiancode #sqlhindi #missingids #recursivecte","find missing ids sql, sql missing ids tutorial, sql interview questions, recursive cte sql, sql left join example, sql is null vs not in, sql tutorial hindi, sql in hindi, sql basics hindi, sql for beginners, data analyst interview, backend developer sql, sql gap detection, missing ids query, sql short tutorial, sql coding tips, learn sql fast, sql practice problems, sql cheat sheet hindi, sql hindi tutorial, interview prep sql, sql query optimization, sql, mysql"

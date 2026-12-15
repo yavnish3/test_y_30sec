@@ -1,40 +1,38 @@
-run at 2026-12-14 21:30 UTC
+run at 2026-12-15 01:31 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-  AI answer missing or invalid (attempt 1)
-SQL107: AI text
-SQL107: added to yt_videos.csv
-Next: SQL107
+SQL108: AI text
+SQL108: added to yt_videos.csv
+Next: SQL108
 {
  "snippet": {
-  "title": "SQL CHECK Constraint: Flipkart par price -100 kaise avoid kare? 🛡️🤔 #shorts",
+  "title": "Find Missing IDs in SQL ka secret? 🤔💡 #shorts",
   "tags": [
-   "sql check constraint",
-   "check constraint sql",
+   "find missing ids sql",
+   "sql missing ids tutorial",
    "sql interview questions",
+   "recursive cte sql",
+   "sql left join example",
+   "sql is null vs not in",
    "sql tutorial hindi",
-   "database design sql",
-   "data validation sql",
-   "sql beginner tutorial",
-   "sql cheat sheet",
-   "sql hindi",
-   "sql basics",
-   "check constraint example",
-   "sql table constraint",
-   "sql data integrity",
-   "flipkart price sql",
-   "sql interview prep",
-   "sql tips",
-   "learn sql fast",
-   "sql short tutorial",
-   "sql for freshers",
    "sql in hindi",
-   "sql queries",
-   "sql constraints",
-   "sql best practices",
-   "sql coding interview",
-   "sql cheat"
+   "sql basics hindi",
+   "sql for beginners",
+   "data analyst interview",
+   "backend developer sql",
+   "sql gap detection",
+   "missing ids query",
+   "sql short tutorial",
+   "sql coding tips",
+   "learn sql fast",
+   "sql practice problems",
+   "sql cheat sheet hindi",
+   "sql hindi tutorial",
+   "interview prep sql",
+   "sql query optimization",
+   "sql",
+   "mysql"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -47,8 +45,8 @@ Next: SQL107
  }
 }
 Cover intro added (1s)
-Downloaded 17.3 MB, uploading to YouTube…
+Downloaded 14.7 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL107: https://youtube.com/shorts/9urWg1TBLEI  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL107']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL107']
+Uploaded SQL108: https://youtube.com/shorts/HyceBz4sTS0  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL108']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL108']
