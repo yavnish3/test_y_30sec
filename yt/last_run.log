@@ -1,38 +1,36 @@
-run at 2026-12-15 13:32 UTC
+run at 2026-12-15 17:33 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-SQL111: AI text
-SQL111: added to yt_videos.csv
-Next: SQL111
+SQL112: AI text
+SQL112: added to yt_videos.csv
+Next: SQL112
 {
  "snippet": {
-  "title": "Median Salary ka secret? SQL interview mein yeh trick jaan lo! 🤯 #shorts",
+  "title": "ON DELETE CASCADE in SQL se Swiggy account delete jaisa auto cleanup! 🤔🚀 #shorts",
   "tags": [
-   "sql median salary",
-   "median salary sql",
-   "sql interview question",
-   "sql interview tips",
+   "on delete cascade sql",
+   "sql cascade delete",
+   "sql interview hindi",
+   "database design basics",
+   "sql foreign key cascade",
    "sql tutorial hindi",
-   "sql in hindi",
-   "sql cte row_number",
-   "sql median calculation",
-   "sql avg vs median",
-   "interview prep sql",
-   "data analyst sql",
-   "backend job sql",
-   "salary median query",
+   "sql interview questions",
    "sql for beginners",
-   "sql basics hindi",
-   "sql short tutorial",
-   "sql coding interview",
-   "sql tricks",
-   "sql common mistakes",
-   "sql row_number function",
-   "sql count over",
-   "sql window function",
-   "sql salary example",
-   "sql hindi short"
+   "sql data cleanup",
+   "sql orphan records",
+   "sql fk cascade example",
+   "sql delete rule",
+   "sql interview tip",
+   "sql interview prep",
+   "sql interview preparation",
+   "sql interview 2024",
+   "sql interview india",
+   "sql hindi tutorial",
+   "sql coding tips",
+   "sql interview desi",
+   "sql cascade explanation",
+   "sql cascade in hindi"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -45,8 +43,8 @@ Next: SQL111
  }
 }
 Cover intro added (1s)
-Downloaded 16.0 MB, uploading to YouTube…
+Downloaded 14.3 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL111: https://youtube.com/shorts/LQWgPnnoDx0  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL111']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL111']
+Uploaded SQL112: https://youtube.com/shorts/tFMWrTdvzyQ  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL112']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL112']

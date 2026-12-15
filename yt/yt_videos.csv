@@ -4196,3 +4196,43 @@ SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization ta
 🔎 Median Salary in SQL tutorial Hindi, SQL interview question median salary, kaise nikalenge median salary using CTE and ROW_NUMBER
 
 #shorts #sql #sqlinhindi #mediansalary #sqlinterview #sqltips #databases #dataanalysis #coding #tech #learnsql #sqlshorts #interviewprep #indiancoders #sqltutorial","sql median salary, median salary sql, sql interview question, sql interview tips, sql tutorial hindi, sql in hindi, sql cte row_number, sql median calculation, sql avg vs median, interview prep sql, data analyst sql, backend job sql, salary median query, sql for beginners, sql basics hindi, sql short tutorial, sql coding interview, sql tricks, sql common mistakes, sql row_number function, sql count over, sql window function, sql salary example, sql hindi short"
+SQL112,ON DELETE CASCADE in SQL se Swiggy account delete jaisa auto cleanup! 🤔🚀 #shorts,"ON DELETE CASCADE in SQL ka magic samjho!
+Swiggy account delete karte hi sab data automatically hata jata hai.
+SQL interview mein yeh trick zaroor pucho!
+
+📌 SQL Series Part 112: ON DELETE CASCADE  (Database Design)
+
+Is Short mein seekho:
+✅ Cascade se parent row delete hone par child rows automatically delete ho jate hain
+✅ FK definition mein ON DELETE CASCADE likhna hota hai
+✅ Orphan records se bachata hai, data integrity maintain hoti hai
+✅ Application code mein manual loops chalane ki zarurat nahi
+✅ Use karein jab child data sirf parent pe depend karta ho
+
+💻 Example query:
+CREATE TABLE orders (
+  id INT PRIMARY KEY,
+  uid INT,
+  FOREIGN KEY (uid)
+  REFERENCES users(id)
+  ON DELETE CASCADE
+);
+
+❌ Common mistake: Application code mein loop chala kar child rows delete karna
+✔️ Sahi tareeka: ON DELETE CASCADE use karke DB ko automatic handle karne dena
+💡 Kyun: CASCADE fast hai aur data consistency ki guarantee deta hai 🛡️
+
+➡️ Next video: Odd / Even Rows
+
+━━━━━━━━━━━━━━━━━━
+🚀 The 30 Sec Dev: roz SQL seekho, sirf 30 second mein, simple Hinglish mein.
+Data analyst, backend developer, data engineer aur SQL interview ki taiyari ke liye
+SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization tak, step by step.
+
+🔔 Subscribe karo aur bell dabao: @the30sec_dev
+📸 Instagram par carousel notes: @the30secdev
+💾 Video save kar lo, interview se pehle revise karna.
+
+🔎 ON DELETE CASCADE in SQL in Hindi, SQL interview question, database design tutorial, auto cleanup rule ka example dekho
+
+#shorts #sql #sqlinhindi #ondeletecascade #sqlcascade #sqlinterview #databasedesign #sqltutorial #coding #programming #tech #learnsql #dataanalysis #jobprep #sqlforbeginners","on delete cascade sql, sql cascade delete, sql interview hindi, database design basics, sql foreign key cascade, sql tutorial hindi, sql interview questions, sql for beginners, sql data cleanup, sql orphan records, sql fk cascade example, sql delete rule, sql interview tip, sql interview prep, sql interview preparation, sql interview 2024, sql interview india, sql hindi tutorial, sql coding tips, sql interview desi, sql cascade explanation, sql cascade in hindi"
