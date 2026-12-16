@@ -1,39 +1,35 @@
-run at 2026-12-16 01:33 UTC
+run at 2026-12-16 05:34 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-  AI answer missing or invalid (attempt 1)
-SQL114: AI text
-SQL114: added to yt_videos.csv
-Next: SQL114
+SQL115: AI text
+SQL115: added to yt_videos.csv
+Next: SQL115
 {
  "snippet": {
-  "title": "SQL ROUND, CEIL, FLOOR se Decimal Clean kaise? 🤔📈 #shorts",
+  "title": "STRING_AGG se banaye comma-separated list – SQL interview tip! 🔥🤔 #shorts",
   "tags": [
-   "sql round function",
-   "sql ceil function",
-   "sql floor function",
-   "round ceil floor sql hindi",
-   "sql rounding tutorial",
-   "sql interview questions",
-   "sql basics hindi",
+   "sql tutorial hindi",
+   "string_agg sql",
+   "sql interview question",
+   "sql functions hindi",
+   "how to use string_agg",
+   "group_concat vs string_agg",
+   "sql aggregation function",
+   "sql order by within group",
+   "mysql group_concat tutorial",
+   "postgresql string_agg example",
    "sql for beginners",
-   "sql price rounding",
-   "sql rating rounding",
-   "sql data cleaning",
-   "sql functions tutorial",
-   "sql tutorial in hindi",
+   "data analyst interview sql",
+   "backend job sql tips",
    "sql short tutorial",
-   "sql cheat sheet",
-   "sql tricks hindi",
-   "data analyst sql",
-   "backend job sql",
-   "sql query example",
-   "round function example",
-   "ceil function example",
-   "floor function example",
-   "sql",
-   "dbms"
+   "sql query examples",
+   "sql comma separated list",
+   "sql aggregate strings",
+   "sql learn fast",
+   "sql hindi guide",
+   "string_agg without separator",
+   "sql"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -46,8 +42,8 @@ Next: SQL114
  }
 }
 Cover intro added (1s)
-Downloaded 15.3 MB, uploading to YouTube…
+Downloaded 13.5 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL114: https://youtube.com/shorts/X2AnR2Afojc  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL114']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL114']
+Uploaded SQL115: https://youtube.com/shorts/l5unvMuBp-Q  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL115']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL115']
