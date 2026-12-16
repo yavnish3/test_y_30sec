@@ -4278,3 +4278,42 @@ SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization ta
 🔎 Odd / Even Rows in SQL interview question Hindi tutorial, SQL in Hindi, SQL interview prep, learn ROW_NUMBER function
 
 #shorts #sql #sqlinhindi #oddevenrows #sqltutorial #sqlinterview #databases #coding #tech #indiancode #dataanalysis #sqlhindi #oddorevenrows #row_number #interviewprep","odd even rows sql, sql odd rows, sql even rows, row_number tutorial, sql interview question, sql interview hindi, sql in hindi, sql tutorial hindi, sql interview prep, sql basics, sql for beginners, sql queries, sql examples, sql cte, sql subquery, order by sql, row_number function, sql tips, sql tricks, sql interview tips, data analyst interview, backend job sql, sql interview preparation, sql interview questions india, sql interview practice, odd even rows"
+SQL114,"SQL ROUND, CEIL, FLOOR se Decimal Clean kaise? 🤔📈 #shorts","Decimal values pehle messy lagti thi, ab ROUND, CEIL, FLOOR se clean hain! 📊
+SQL in Hindi me seekho kaise rounding functions use kare.
+Interview me price ya rating rounding ka question aata hai!
+
+📌 SQL Series Part 114: ROUND, CEIL, FLOOR  (Functions)
+
+Is Short mein seekho:
+✅ ROUND: sabse najdeek integer, 0.5 se upar round up hota
+✅ CEIL: hamesha upar wala integer, chahe decimal chhota ho
+✅ FLOOR: hamesha neeche wala integer, decimal chahe kitna bhi ho
+✅ Price, ratings, stats ko clean rounding se present karo
+✅ Common mistake: SELECT ROUND(10.1) galat result deta, dhyan rakho
+
+💻 Example query:
+SELECT 
+  item, price,
+  ROUND(price) AS r,
+  CEIL(price) AS c,
+  FLOOR(price) AS f
+FROM bills;
+
+❌ Common mistake: SELECT ROUND(10.1) -- result 11
+✔️ Sahi tareeka: SELECT CEIL(10.1) -- result 11
+💡 Kyun: ROUND hamesha paas wale number pe jata hai. 10.1 ke liye woh 10 hoga 🎯
+
+➡️ Next video: STRING_AGG
+
+━━━━━━━━━━━━━━━━━━
+🚀 The 30 Sec Dev: roz SQL seekho, sirf 30 second mein, simple Hinglish mein.
+Data analyst, backend developer, data engineer aur SQL interview ki taiyari ke liye
+SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization tak, step by step.
+
+🔔 Subscribe karo aur bell dabao: @the30sec_dev
+📸 Instagram par carousel notes: @the30secdev
+💾 Video save kar lo, interview se pehle revise karna.
+
+🔎 ROUND, CEIL, FLOOR in SQL Hindi tutorial, SQL interview rounding functions, price rounding SQL query
+
+#shorts #sql #sqlinhindi #roundceilfloor #sqltutorial #sqldemo #sqlinterview #datascience #datamanagement #coding #programming #tech #indiancoders #databases #roundfunction","sql round function, sql ceil function, sql floor function, round ceil floor sql hindi, sql rounding tutorial, sql interview questions, sql basics hindi, sql for beginners, sql price rounding, sql rating rounding, sql data cleaning, sql functions tutorial, sql tutorial in hindi, sql short tutorial, sql cheat sheet, sql tricks hindi, data analyst sql, backend job sql, sql query example, round function example, ceil function example, floor function example, sql, dbms"

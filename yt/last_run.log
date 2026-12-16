@@ -1,40 +1,39 @@
-run at 2026-12-15 21:33 UTC
+run at 2026-12-16 01:33 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-SQL113: AI text
-SQL113: added to yt_videos.csv
-Next: SQL113
+  AI answer missing or invalid (attempt 1)
+SQL114: AI text
+SQL114: added to yt_videos.csv
+Next: SQL114
 {
  "snippet": {
-  "title": "Odd / Even Rows in SQL ka interview trick? 🤔💡 #shorts",
+  "title": "SQL ROUND, CEIL, FLOOR se Decimal Clean kaise? 🤔📈 #shorts",
   "tags": [
-   "odd even rows sql",
-   "sql odd rows",
-   "sql even rows",
-   "row_number tutorial",
-   "sql interview question",
-   "sql interview hindi",
-   "sql in hindi",
-   "sql tutorial hindi",
-   "sql interview prep",
-   "sql basics",
+   "sql round function",
+   "sql ceil function",
+   "sql floor function",
+   "round ceil floor sql hindi",
+   "sql rounding tutorial",
+   "sql interview questions",
+   "sql basics hindi",
    "sql for beginners",
-   "sql queries",
-   "sql examples",
-   "sql cte",
-   "sql subquery",
-   "order by sql",
-   "row_number function",
-   "sql tips",
-   "sql tricks",
-   "sql interview tips",
-   "data analyst interview",
+   "sql price rounding",
+   "sql rating rounding",
+   "sql data cleaning",
+   "sql functions tutorial",
+   "sql tutorial in hindi",
+   "sql short tutorial",
+   "sql cheat sheet",
+   "sql tricks hindi",
+   "data analyst sql",
    "backend job sql",
-   "sql interview preparation",
-   "sql interview questions india",
-   "sql interview practice",
-   "odd even rows"
+   "sql query example",
+   "round function example",
+   "ceil function example",
+   "floor function example",
+   "sql",
+   "dbms"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -47,8 +46,8 @@ Next: SQL113
  }
 }
 Cover intro added (1s)
-Downloaded 19.9 MB, uploading to YouTube…
+Downloaded 15.3 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL113: https://youtube.com/shorts/R3zW1djZ5Lw  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL113']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL113']
+Uploaded SQL114: https://youtube.com/shorts/X2AnR2Afojc  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL114']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL114']
