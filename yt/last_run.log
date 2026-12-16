@@ -1,39 +1,40 @@
-run at 2026-12-16 13:35 UTC
+run at 2026-12-16 17:35 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-SQL117: AI text
-SQL117: added to yt_videos.csv
-Next: SQL117
+SQL118: AI text
+SQL118: added to yt_videos.csv
+Next: SQL118
 {
  "snippet": {
-  "title": "SQL ke 4 pillars: DDL DML DCL TCL kya hai? 🤔 Interview ke liye zaroori! #shorts",
+  "title": "Pass All Subjects in SQL ka secret? 🤔✅ #shorts",
   "tags": [
-   "sql tutorial hindi",
-   "ddl dml dcl tcl",
+   "pass all subjects sql",
+   "sql group by min",
    "sql interview questions",
-   "sql basics hindi",
+   "sql tutorial hindi",
    "sql for beginners",
-   "sql commands",
-   "create table sql",
-   "alter table sql",
-   "drop table sql",
-   "grant revoke sql",
-   "commit rollback sql",
-   "sql interview prep",
-   "sql short tutorial",
-   "database design sql",
+   "student marks sql",
+   "having clause sql",
    "sql hindi short",
-   "sql pillars",
-   "sql interview tips",
-   "sql cheat sheet",
-   "sql cheat sheet hindi",
-   "sql concepts",
-   "sql tutorial 30 sec",
-   "sql in 30 seconds",
+   "sql query example",
+   "group by tutorial",
+   "min function sql",
+   "sql interview prep",
+   "sql interview tip",
+   "sql fail student",
+   "sql pass all subjects",
+   "sql hindi",
+   "sql interview india",
+   "sql coding challenge",
+   "sql tips",
+   "sql tricks",
    "sql short video",
-   "sql learning hindi",
-   "sql training india"
+   "sql query hindi",
+   "sql basics",
+   "sql exam",
+   "sql data analysis",
+   "sql practice"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -46,8 +47,8 @@ Next: SQL117
  }
 }
 Cover intro added (1s)
-Downloaded 15.4 MB, uploading to YouTube…
+Downloaded 18.8 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL117: https://youtube.com/shorts/eLF8j6FwRDU  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL117']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL117']
+Uploaded SQL118: https://youtube.com/shorts/if3Sge0q6Zk  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL118']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL118']

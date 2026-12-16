@@ -4434,3 +4434,40 @@ SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization ta
 🔎 DDL DML DCL TCL in SQL tutorial Hindi, SQL interview basics, SQL in Hindi for beginners
 
 #shorts #sql #sqlinhindi #ddldmldcltcl #sqltutorial #sqlinterview #databases #sqlhindi #coding #datascience #techindia #programming #sqlddl #sqldml #sqltcl","sql tutorial hindi, ddl dml dcl tcl, sql interview questions, sql basics hindi, sql for beginners, sql commands, create table sql, alter table sql, drop table sql, grant revoke sql, commit rollback sql, sql interview prep, sql short tutorial, database design sql, sql hindi short, sql pillars, sql interview tips, sql cheat sheet, sql cheat sheet hindi, sql concepts, sql tutorial 30 sec, sql in 30 seconds, sql short video, sql learning hindi, sql training india"
+SQL118,Pass All Subjects in SQL ka secret? 🤔✅ #shorts,"Ek bhi subject fail? Interview me fail! 🚫
+Pass All Subjects in SQL seekho aasan tareeke se
+SQL interview ke liye must-know trick
+
+📌 SQL Series Part 118: Pass All Subjects  (Interview Prep)
+
+Is Short mein seekho:
+✅ student-wise GROUP BY ka use karo
+✅ MIN(marks) se lowest score nikaalo
+✅ HAVING MIN(marks) ›= 40 se fail students filter karo
+✅ Sahi query: SELECT student_name FROM student_marks GROUP BY student_name HAVING MIN(marks) ›= 40
+✅ Common galti: WHERE marks ›= 40 se galat result milta hai
+
+💻 Example query:
+SELECT student_name
+FROM student_marks
+GROUP BY student_name
+HAVING MIN(marks) ›= 40;
+
+❌ Common mistake: SELECT name FROM marks WHERE marks ›= 40;
+✔️ Sahi tareeka: SELECT name FROM marks GROUP BY name HAVING MIN(marks) ›= 40;
+💡 Kyun: WHERE sirf individual rows filter karta hai. Priya ke '90' wali row pass ho jati, par use poora fail hona chahiye tha! ❌
+
+➡️ Next video: 3 Tables JOIN
+
+━━━━━━━━━━━━━━━━━━
+🚀 The 30 Sec Dev: roz SQL seekho, sirf 30 second mein, simple Hinglish mein.
+Data analyst, backend developer, data engineer aur SQL interview ki taiyari ke liye
+SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization tak, step by step.
+
+🔔 Subscribe karo aur bell dabao: @the30sec_dev
+📸 Instagram par carousel notes: @the30secdev
+💾 Video save kar lo, interview se pehle revise karna.
+
+🔎 Pass All Subjects in SQL Hindi tutorial, SQL interview question, student marks query, GROUP BY MIN HAVING ka example
+
+#shorts #sql #sqlinhindi #passallsubjects #sqltutorial #sqlinterview #databases #coding #tech #indiancoders #sqlshorts #datamanagement #sqlquery #groupby #learnsql","pass all subjects sql, sql group by min, sql interview questions, sql tutorial hindi, sql for beginners, student marks sql, having clause sql, sql hindi short, sql query example, group by tutorial, min function sql, sql interview prep, sql interview tip, sql fail student, sql pass all subjects, sql hindi, sql interview india, sql coding challenge, sql tips, sql tricks, sql short video, sql query hindi, sql basics, sql exam, sql data analysis, sql practice"
