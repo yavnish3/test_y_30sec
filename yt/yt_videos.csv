@@ -4356,3 +4356,40 @@ SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization ta
 🔎 Learn STRING_AGG in SQL in Hindi, best SQL interview question tips, aur complete SQL tutorial for beginners.
 
 #shorts #sql #sqlinhindi #string_agg #sqltutorial #sqlinterview #dataanalysis #coding #tech #programming #learnsql #sqlfunctions #stringagg #mysql #postgresql","sql tutorial hindi, string_agg sql, sql interview question, sql functions hindi, how to use string_agg, group_concat vs string_agg, sql aggregation function, sql order by within group, mysql group_concat tutorial, postgresql string_agg example, sql for beginners, data analyst interview sql, backend job sql tips, sql short tutorial, sql query examples, sql comma separated list, sql aggregate strings, sql learn fast, sql hindi guide, string_agg without separator, sql"
+SQL116,Swap Gender in SQL? Interview me ek hi query se kaise? 🧠🚀 #shorts,"SQL interview me gender swap karna hai? Dekho ek hi UPDATE se kaise hota hai!
+CASE logic se bina temp table ke sex values flip karo.
+
+📌 SQL Series Part 116: Swap Gender  (Interview Prep)
+
+Is Short mein seekho:
+✅ Single UPDATE statement se do values swap karo
+✅ CASE expression use karke conditional assignment likho
+✅ temp table ki zaroorat bina data loss ke swap ho jayega
+✅ Common mistake: sequential UPDATEs se wrong result milta hai
+✅ Interview ke classic logic sawal ko fast solve karo
+
+💻 Example query:
+UPDATE Salary
+SET sex = CASE
+  WHEN sex = 'm' THEN 'f'
+  ELSE 'm'
+END;
+
+❌ Common mistake: UPDATE set sex='f' WHERE sex='m'; UPDATE set sex='m' WHERE sex='f';
+✔️ Sahi tareeka: UPDATE Salary SET sex = CASE WHEN sex='m' THEN 'f' ELSE 'm' END;
+💡 Kyun: Do queries se sabka gender SAME ho jayega (pehle sab f, phir wahi m ban jayenge) 🤦‍♂️
+
+➡️ Next video: DDL DML DCL TCL
+
+━━━━━━━━━━━━━━━━━━
+🚀 The 30 Sec Dev: roz SQL seekho, sirf 30 second mein, simple Hinglish mein.
+Data analyst, backend developer, data engineer aur SQL interview ki taiyari ke liye
+SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization tak, step by step.
+
+🔔 Subscribe karo aur bell dabao: @the30sec_dev
+📸 Instagram par carousel notes: @the30secdev
+💾 Video save kar lo, interview se pehle revise karna.
+
+🔎 Swap Gender in SQL tutorial Hindi, SQL interview question ka solution, single UPDATE with CASE use karke gender swap ka example
+
+#shorts #sql #sqlinhindi #swapgender #sqlshorts #sqlinterview #sqltutorial #databases #coding #tech #indiancoders #interviewprep #sqlcase #30secdev #learnsql","swap gender sql, sql interview question, sql case statement, sql update case, gender swap sql, sql tutorial hindi, sql interview tips, sql basics, sql for beginners, sql hindi tutorial, swap gender without temp, sql update single query, case when sql, sql interview prep, sql interview classic, sql interview india, sql short tutorial, 30 sec dev sql, sql interview query, sql interview hack, sql update multiple rows, sql case swap, sql interview practice, sql, dbms"

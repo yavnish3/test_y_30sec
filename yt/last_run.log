@@ -1,35 +1,39 @@
-run at 2026-12-16 05:34 UTC
+run at 2026-12-16 09:34 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-SQL115: AI text
-SQL115: added to yt_videos.csv
-Next: SQL115
+SQL116: AI text
+SQL116: added to yt_videos.csv
+Next: SQL116
 {
  "snippet": {
-  "title": "STRING_AGG se banaye comma-separated list – SQL interview tip! 🔥🤔 #shorts",
+  "title": "Swap Gender in SQL? Interview me ek hi query se kaise? 🧠🚀 #shorts",
   "tags": [
-   "sql tutorial hindi",
-   "string_agg sql",
+   "swap gender sql",
    "sql interview question",
-   "sql functions hindi",
-   "how to use string_agg",
-   "group_concat vs string_agg",
-   "sql aggregation function",
-   "sql order by within group",
-   "mysql group_concat tutorial",
-   "postgresql string_agg example",
+   "sql case statement",
+   "sql update case",
+   "gender swap sql",
+   "sql tutorial hindi",
+   "sql interview tips",
+   "sql basics",
    "sql for beginners",
-   "data analyst interview sql",
-   "backend job sql tips",
+   "sql hindi tutorial",
+   "swap gender without temp",
+   "sql update single query",
+   "case when sql",
+   "sql interview prep",
+   "sql interview classic",
+   "sql interview india",
    "sql short tutorial",
-   "sql query examples",
-   "sql comma separated list",
-   "sql aggregate strings",
-   "sql learn fast",
-   "sql hindi guide",
-   "string_agg without separator",
-   "sql"
+   "30 sec dev sql",
+   "sql interview query",
+   "sql interview hack",
+   "sql update multiple rows",
+   "sql case swap",
+   "sql interview practice",
+   "sql",
+   "dbms"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -42,8 +46,8 @@ Next: SQL115
  }
 }
 Cover intro added (1s)
-Downloaded 13.5 MB, uploading to YouTube…
+Downloaded 14.0 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL115: https://youtube.com/shorts/l5unvMuBp-Q  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL115']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL115']
+Uploaded SQL116: https://youtube.com/shorts/ryZE6eJGipM  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL116']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL116']
