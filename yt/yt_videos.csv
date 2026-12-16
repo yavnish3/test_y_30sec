@@ -4471,3 +4471,42 @@ SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization ta
 🔎 Pass All Subjects in SQL Hindi tutorial, SQL interview question, student marks query, GROUP BY MIN HAVING ka example
 
 #shorts #sql #sqlinhindi #passallsubjects #sqltutorial #sqlinterview #databases #coding #tech #indiancoders #sqlshorts #datamanagement #sqlquery #groupby #learnsql","pass all subjects sql, sql group by min, sql interview questions, sql tutorial hindi, sql for beginners, student marks sql, having clause sql, sql hindi short, sql query example, group by tutorial, min function sql, sql interview prep, sql interview tip, sql fail student, sql pass all subjects, sql hindi, sql interview india, sql coding challenge, sql tips, sql tricks, sql short video, sql query hindi, sql basics, sql exam, sql data analysis, sql practice"
+SQL119,3 Tables JOIN in SQL ka secret? 🔗 Interview ready! #shorts,"SELECT * se shuru, 3 tables join kaise? ⛓️
+SQL interview ke liye chain logic seekho.
+Hindi me fast SQL tutorial!
+
+📌 SQL Series Part 119: 3 Tables JOIN  (Joins)
+
+Is Short mein seekho:
+✅ Har table ke liye ek JOIN aur ON clause lagao
+✅ Bridge table dhoondna zaroori hai
+✅ JOIN ka order matter nahi, logic sahi ho
+✅ SELECT * se bach ke specific columns lo
+✅ Common mistake: ON condition miss karna
+
+💻 Example query:
+SELECT u.name, i.dish
+FROM users u
+JOIN orders o
+  ON u.id = o.u_id
+JOIN items i
+  ON o.id = i.o_id;
+
+❌ Common mistake: SELECT * FROM users JOIN orders JOIN items (ON conditions miss karna)
+✔️ Sahi tareeka: SELECT * FROM users u JOIN orders o ON u.id=o.u_id JOIN items i ON o.id=i.o_id
+💡 Kyun: Bina ON condition ke Cross Join ban jayega aur junk data aayega! 😱
+
+➡️ Next video: Anti Join
+
+━━━━━━━━━━━━━━━━━━
+🚀 The 30 Sec Dev: roz SQL seekho, sirf 30 second mein, simple Hinglish mein.
+Data analyst, backend developer, data engineer aur SQL interview ki taiyari ke liye
+SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization tak, step by step.
+
+🔔 Subscribe karo aur bell dabao: @the30sec_dev
+📸 Instagram par carousel notes: @the30secdev
+💾 Video save kar lo, interview se pehle revise karna.
+
+🔎 3 Tables JOIN in SQL in Hindi, SQL interview question, SQL tutorial for beginners, how to join three tables, learn SQL fast
+
+#shorts #sql #sqlinhindi #3tablesjoin #sqljoin #sqlinterview #datascience #coding #techshorts #learnsql #programming #databases #sqltutorial #indiancoders #sqlforbeginners","3 tables join sql, sql join three tables, sql interview questions, sql tutorial hindi, sql in hindi, join tables tutorial, sql basics, sql for beginners, data analyst sql, backend job sql, sql chain join, sql join example, sql query tutorial, sql join syntax, how to join tables, sql join practice, sql join mistake, sql interview prep, sql tips hindi, learn sql fast, sql short video, sql hindi tutorial, sql join explanation, sql join step by step, sql joins"
