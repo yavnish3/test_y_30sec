@@ -4510,3 +4510,41 @@ SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization ta
 🔎 3 Tables JOIN in SQL in Hindi, SQL interview question, SQL tutorial for beginners, how to join three tables, learn SQL fast
 
 #shorts #sql #sqlinhindi #3tablesjoin #sqljoin #sqlinterview #datascience #coding #techshorts #learnsql #programming #databases #sqltutorial #indiancoders #sqlforbeginners","3 tables join sql, sql join three tables, sql interview questions, sql tutorial hindi, sql in hindi, join tables tutorial, sql basics, sql for beginners, data analyst sql, backend job sql, sql chain join, sql join example, sql query tutorial, sql join syntax, how to join tables, sql join practice, sql join mistake, sql interview prep, sql tips hindi, learn sql fast, sql short video, sql hindi tutorial, sql join explanation, sql join step by step, sql joins"
+SQL120,Anti Join in SQL: Swiggy ke customers jo aaj order nahi kiye kaise dhoonde? 🚀 #shorts,"Anti Join in SQL ka magic dekho!
+Swiggy ke wo customers jo aaj order nahi kiye, unko find karne ka best tareeka.
+SQL interview ke liye must‑know!
+
+📌 SQL Series Part 120: Anti Join  (Joins)
+
+Is Short mein seekho:
+✅ Anti Join ka matlab unmatched rows
+✅ NOT EXISTS sabse efficient way hai
+✅ LEFT JOIN + IS NULL alternative solution
+✅ NULL values se NOT IN fail ho sakta hai
+✅ Real example: Users table se aise users jinhone order nahi kiya
+
+💻 Example query:
+SELECT name FROM Users u
+WHERE NOT EXISTS (
+  SELECT 1 FROM Orders o
+  WHERE o.user_id = u.id
+);
+
+❌ Common mistake: NOT IN (SELECT user_id FROM Orders) -- If Orders has NULLs
+✔️ Sahi tareeka: NOT EXISTS (SELECT 1 FROM Orders WHERE ...)
+💡 Kyun: Subquery mein ek bhi NULL hua toh NOT IN poora result khaali kar dega 🛑
+
+➡️ Next video: Active Users
+
+━━━━━━━━━━━━━━━━━━
+🚀 The 30 Sec Dev: roz SQL seekho, sirf 30 second mein, simple Hinglish mein.
+Data analyst, backend developer, data engineer aur SQL interview ki taiyari ke liye
+SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization tak, step by step.
+
+🔔 Subscribe karo aur bell dabao: @the30sec_dev
+📸 Instagram par carousel notes: @the30secdev
+💾 Video save kar lo, interview se pehle revise karna.
+
+🔎 Anti Join in SQL tutorial Hindi, SQL interview question Anti Join, how to use NOT EXISTS vs NOT IN in SQL, anti join example with Swiggy data
+
+#shorts #sql #sqlinhindi #antijoin #sqltutorial #sqlinterview #sqljoin #sqltips #codingshorts #techshorts #indiancoders #databases #sqlquery #learnsql #sqlforbeginners","anti join sql, sql anti join tutorial, sql not exists vs not in, sql interview anti join, sql join types hindi, sql tutorial hindi, sql interview questions, sql for beginners, sql join examples, anti join example, sql not exists, sql left join is null, null handling sql, sql null not in, sql beginners tutorial, swiggy data sql, sql data analysis, sql tips and tricks, sql query optimization, sql practice questions, sql interview prep, sql hindi short, anti join"

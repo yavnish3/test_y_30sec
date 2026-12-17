@@ -1,39 +1,37 @@
-run at 2026-12-16 21:36 UTC
+run at 2026-12-17 01:36 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-SQL119: AI text
-SQL119: added to yt_videos.csv
-Next: SQL119
+SQL120: AI text
+SQL120: added to yt_videos.csv
+Next: SQL120
 {
  "snippet": {
-  "title": "3 Tables JOIN in SQL ka secret? 🔗 Interview ready! #shorts",
+  "title": "Anti Join in SQL: Swiggy ke customers jo aaj order nahi kiye kaise dhoonde? 🚀 #shorts",
   "tags": [
-   "3 tables join sql",
-   "sql join three tables",
-   "sql interview questions",
+   "anti join sql",
+   "sql anti join tutorial",
+   "sql not exists vs not in",
+   "sql interview anti join",
+   "sql join types hindi",
    "sql tutorial hindi",
-   "sql in hindi",
-   "join tables tutorial",
-   "sql basics",
+   "sql interview questions",
    "sql for beginners",
-   "data analyst sql",
-   "backend job sql",
-   "sql chain join",
-   "sql join example",
-   "sql query tutorial",
-   "sql join syntax",
-   "how to join tables",
-   "sql join practice",
-   "sql join mistake",
+   "sql join examples",
+   "anti join example",
+   "sql not exists",
+   "sql left join is null",
+   "null handling sql",
+   "sql null not in",
+   "sql beginners tutorial",
+   "swiggy data sql",
+   "sql data analysis",
+   "sql tips and tricks",
+   "sql query optimization",
+   "sql practice questions",
    "sql interview prep",
-   "sql tips hindi",
-   "learn sql fast",
-   "sql short video",
-   "sql hindi tutorial",
-   "sql join explanation",
-   "sql join step by step",
-   "sql joins"
+   "sql hindi short",
+   "anti join"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -46,8 +44,8 @@ Next: SQL119
  }
 }
 Cover intro added (1s)
-Downloaded 16.6 MB, uploading to YouTube…
+Downloaded 16.0 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL119: https://youtube.com/shorts/R_6J16qVGXk  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL119']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL119']
+Uploaded SQL120: https://youtube.com/shorts/X1TwpFPOmW0  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL120']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL120']
