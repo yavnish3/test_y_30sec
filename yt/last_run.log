@@ -1,38 +1,38 @@
-run at 2026-12-17 09:37 UTC
+run at 2026-12-17 13:37 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-SQL122: AI text
-SQL122: added to yt_videos.csv
-Next: SQL122
+  AI answer missing or invalid (attempt 1)
+SQL123: AI text
+SQL123: added to yt_videos.csv
+Next: SQL123
 {
  "snippet": {
-  "title": "SQL INTERSECT & EXCEPT se kaise fast query likhe? 🚀 #shorts",
+  "title": "Customer Purchase SQL: Item A liya par B nahi? 🤔 #shorts",
   "tags": [
-   "sql intersect except",
-   "sql set operations",
-   "sql interview questions",
    "sql tutorial hindi",
-   "sql basics",
+   "customer purchase sql",
+   "anti join sql",
+   "left join is null",
+   "sql interview questions",
+   "sql interview hindi",
    "sql for beginners",
-   "mysql intersect",
-   "mysql except",
-   "sql join alternative",
-   "how to use intersect sql",
-   "set operations sql",
-   "sql duplicate removal",
-   "sql optimization tips",
-   "sql query performance",
-   "sql interview prep",
-   "data analyst sql",
-   "backend job sql",
-   "sql hindi tutorial",
-   "sql short video",
-   "sql in 30 seconds",
-   "sql cheat sheet",
-   "sql practice questions",
    "sql query examples",
+   "sql logical subtraction",
+   "sql anti join example",
+   "sql interview prep",
+   "sql interview tip",
+   "sql left join tutorial",
+   "sql where clause mistake",
+   "sql subquery vs except",
+   "sql except operator",
+   "sql interview desi",
+   "sql interview preparation",
+   "sql hindi tutorial",
+   "sql interview india",
+   "sql coding interview",
    "sql",
+   "mysql",
    "dbms"
   ],
   "categoryId": "27",
@@ -46,8 +46,14 @@ Next: SQL122
  }
 }
 Cover intro added (1s)
-Downloaded 16.1 MB, uploading to YouTube…
-Thumbnail: set
-Uploaded SQL122: https://youtube.com/shorts/wKQv0XcKqIc  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL122']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL122']
+Downloaded 16.9 MB, uploading to YouTube…
+Thumbnail: failed (403) {
+  "error": {
+    "code": 403,
+    "message": "The thumbnail can't be set for the specified video. The request might not be properly authorized.",
+    "errors": [
+      {
+        "message": "The thum
+Uploaded SQL123: https://youtube.com/shorts/Rp4D5tfPETU  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL123']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL123']

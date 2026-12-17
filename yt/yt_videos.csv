@@ -4629,3 +4629,43 @@ SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization ta
 🔎 INTERSECT & EXCEPT in SQL in Hindi, SQL interview tips, set operations kaise use kare, fast query optimization
 
 #shorts #sql #sqlinhindi #intersectexcept #sqltutorial #sqlinterview #databases #coding #tech #programming #datascience #sqlhindi #setoperations #indiancode #learnsql","sql intersect except, sql set operations, sql interview questions, sql tutorial hindi, sql basics, sql for beginners, mysql intersect, mysql except, sql join alternative, how to use intersect sql, set operations sql, sql duplicate removal, sql optimization tips, sql query performance, sql interview prep, data analyst sql, backend job sql, sql hindi tutorial, sql short video, sql in 30 seconds, sql cheat sheet, sql practice questions, sql query examples, sql, dbms"
+SQL123,Customer Purchase SQL: Item A liya par B nahi? 🤔 #shorts,"Customer Purchase in SQL ka interview trick dekho!
+LEFT JOIN + IS NULL se A lekin B nahi, simple.
+SQL in Hindi se logical subtraction master karo.
+
+📌 SQL Series Part 123: Customer Purchase  (Interview Prep)
+
+Is Short mein seekho:
+✅ A lekin B nahi ke liye LEFT JOIN + IS NULL use karo
+✅ WHERE clause galat: prod='iPhone' AND prod!='AirPods' avoid karo
+✅ EXCEPT ya subquery se bhi anti‑join possible hai
+✅ Logical subtraction ka concept samjho aur interview crack karo
+✅ NULL zero nahi hota, isliye IS NULL condition zaroori hai
+
+💻 Example query:
+SELECT a.cust_id
+FROM orders a
+LEFT JOIN orders b
+  ON a.cust_id = b.cust_id
+  AND b.product = 'AirPods'
+WHERE a.product = 'iPhone'
+  AND b.cust_id IS NULL;
+
+❌ Common mistake: WHERE prod = 'iPhone' AND prod != 'AirPods'
+✔️ Sahi tareeka: Use LEFT JOIN + IS NULL or EXCEPT
+💡 Kyun: Ek row mein ek hi product hota hai, AND kabhi true nahi hoga! ❌
+
+➡️ Next video: UPDATE with JOIN
+
+━━━━━━━━━━━━━━━━━━
+🚀 The 30 Sec Dev: roz SQL seekho, sirf 30 second mein, simple Hinglish mein.
+Data analyst, backend developer, data engineer aur SQL interview ki taiyari ke liye
+SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization tak, step by step.
+
+🔔 Subscribe karo aur bell dabao: @the30sec_dev
+📸 Instagram par carousel notes: @the30secdev
+💾 Video save kar lo, interview se pehle revise karna.
+
+🔎 Customer Purchase SQL interview question Hindi, SQL tutorial in Hindi for customer purchase, anti join pattern tutorial, LEFT JOIN IS NULL example, logical subtraction SQL
+
+#shorts #sql #sqlinhindi #customerpurchase #sqlinterview #sqlshorts #databases #coding #tech #programming #dataanalysis #interviewquestions #antijoin #leftjoin #learnsql","sql tutorial hindi, customer purchase sql, anti join sql, left join is null, sql interview questions, sql interview hindi, sql for beginners, sql query examples, sql logical subtraction, sql anti join example, sql interview prep, sql interview tip, sql left join tutorial, sql where clause mistake, sql subquery vs except, sql except operator, sql interview desi, sql interview preparation, sql hindi tutorial, sql interview india, sql coding interview, sql, mysql, dbms"
