@@ -4706,3 +4706,42 @@ SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization ta
 🔎 UPDATE with JOIN in SQL Hindi tutorial, SQL interview tip, cross table update ka best tarika, SQL in Hindi, data sync query
 
 #shorts #sql #sqlinhindi #updatewithjoin #sqltutorial #sqlinterview #sqlupdates #mysql #postgresql #coding #datascience #techshorts #indiancode #programming #learnsql","update with join sql, sql update join tutorial, sql join update example, mysql update join syntax, postgres update join syntax, sql interview questions, sql tutorial hindi, sql in hindi, sql for beginners, sql data modification, update query sql, cross table update, sql where clause, sql best practices, sql tips and tricks, sql interview prep, sql job interview, learn sql fast, sql short tutorial, sql coding interview, sql backend jobs, sql data sync, sql, mysql"
+SQL125,DELETE with JOIN in SQL: Swiggy ka secret data clean kaise? 🧹🚀 #shorts,"DELETE with JOIN in SQL ka magic dekhna hai? 🚀
+SQL interview prep ke liye yeh technique must hai.
+SQL in Hindi mein simple example ke saath.
+
+📌 SQL Series Part 125: DELETE with JOIN  (Modify Data)
+
+Is Short mein seekho:
+✅ DELETE + JOIN se cross‑table rows easily delete karo
+✅ MySQL mein DELETE ke baad alias likho, jaise DELETE u FROM users u
+✅ Postgres mein USING keyword se join specify karo
+✅ Hamesha pehle SELECT chala ke rows verify karo
+✅ Galat syntax: DELETE FROM users JOIN orders... avoid karo
+✅ NULL zero nahi hota, IS NULL condition use karo
+
+💻 Example query:
+DELETE u
+FROM users u
+LEFT JOIN orders o
+  ON u.id = o.user_id
+WHERE o.user_id IS NULL;
+
+❌ Common mistake: DELETE FROM users JOIN orders ON ...
+✔️ Sahi tareeka: DELETE u FROM users u JOIN orders o ON ...
+💡 Kyun: MySQL ko batana padega ki 'u' (users) table se delete karna hai, warna confuse ho jayega! 🎯
+
+➡️ Next video: Project Deadlines
+
+━━━━━━━━━━━━━━━━━━
+🚀 The 30 Sec Dev: roz SQL seekho, sirf 30 second mein, simple Hinglish mein.
+Data analyst, backend developer, data engineer aur SQL interview ki taiyari ke liye
+SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization tak, step by step.
+
+🔔 Subscribe karo aur bell dabao: @the30sec_dev
+📸 Instagram par carousel notes: @the30secdev
+💾 Video save kar lo, interview se pehle revise karna.
+
+🔎 DELETE with JOIN in SQL tutorial Hindi, SQL interview question DELETE JOIN example, MySQL vs Postgres DELETE syntax, data cleanup using DELETE with JOIN
+
+#shorts #sql #sqlinhindi #deletewithjoin #sqltutorial #sqlinterview #datacleaning #mysql #postgresql #coding #tech #programming #datascience #sqljoin #learnsql","delete with join sql, sql delete join example, mysql delete join, postgres delete join using, sql interview delete join, sql tutorial hindi, sql in hindi, sql data cleanup, delete rows with join, sql join delete syntax, delete from join mysql, using keyword postgres delete, select before delete sql, null is null sql, sql tips for interview, sql shortcuts, sql for beginners, data analyst sql, backend job sql, sql query examples, sql practice questions, sql, mysql"
