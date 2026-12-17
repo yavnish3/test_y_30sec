@@ -1,37 +1,39 @@
-run at 2026-12-17 05:36 UTC
+run at 2026-12-17 09:37 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-  AI answer missing or invalid (attempt 1)
-SQL121: AI text
-SQL121: added to yt_videos.csv
-Next: SQL121
+SQL122: AI text
+SQL122: added to yt_videos.csv
+Next: SQL122
 {
  "snippet": {
-  "title": "Active Users SQL ka secret? Interview me poochoge! 👀 #shorts",
+  "title": "SQL INTERSECT & EXCEPT se kaise fast query likhe? 🚀 #shorts",
   "tags": [
-   "active users sql",
+   "sql intersect except",
+   "sql set operations",
    "sql interview questions",
    "sql tutorial hindi",
-   "sql in hindi",
-   "how to find active users",
-   "count distinct month sql",
-   "month function sql",
-   "having clause sql",
-   "sql for data analyst",
-   "sql basics hindi",
-   "sql tips for interview",
-   "multi month activity sql",
-   "sql query active users",
+   "sql basics",
+   "sql for beginners",
+   "mysql intersect",
+   "mysql except",
+   "sql join alternative",
+   "how to use intersect sql",
+   "set operations sql",
+   "sql duplicate removal",
+   "sql optimization tips",
+   "sql query performance",
    "sql interview prep",
-   "sql short tutorial",
-   "sql for beginners hindi",
+   "data analyst sql",
+   "backend job sql",
    "sql hindi tutorial",
-   "active user definition sql",
+   "sql short video",
+   "sql in 30 seconds",
+   "sql cheat sheet",
    "sql practice questions",
-   "sql cheat sheet hindi",
-   "sql coding interview",
-   "sql"
+   "sql query examples",
+   "sql",
+   "dbms"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -44,8 +46,8 @@ Next: SQL121
  }
 }
 Cover intro added (1s)
-Downloaded 13.4 MB, uploading to YouTube…
+Downloaded 16.1 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL121: https://youtube.com/shorts/zcBXWTF0zT0  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL121']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL121']
+Uploaded SQL122: https://youtube.com/shorts/wKQv0XcKqIc  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL122']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL122']
