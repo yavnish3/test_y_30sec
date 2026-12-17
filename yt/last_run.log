@@ -1,39 +1,39 @@
-run at 2026-12-17 13:37 UTC
+run at 2026-12-17 17:38 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
   AI answer missing or invalid (attempt 1)
-SQL123: AI text
-SQL123: added to yt_videos.csv
-Next: SQL123
+SQL124: AI text
+SQL124: added to yt_videos.csv
+Next: SQL124
 {
  "snippet": {
-  "title": "Customer Purchase SQL: Item A liya par B nahi? 🤔 #shorts",
+  "title": "UPDATE with JOIN in SQL: Swiggy order ka status kaise set hota? 🤔 #shorts",
   "tags": [
-   "sql tutorial hindi",
-   "customer purchase sql",
-   "anti join sql",
-   "left join is null",
+   "update with join sql",
+   "sql update join tutorial",
+   "sql join update example",
+   "mysql update join syntax",
+   "postgres update join syntax",
    "sql interview questions",
-   "sql interview hindi",
+   "sql tutorial hindi",
+   "sql in hindi",
    "sql for beginners",
-   "sql query examples",
-   "sql logical subtraction",
-   "sql anti join example",
+   "sql data modification",
+   "update query sql",
+   "cross table update",
+   "sql where clause",
+   "sql best practices",
+   "sql tips and tricks",
    "sql interview prep",
-   "sql interview tip",
-   "sql left join tutorial",
-   "sql where clause mistake",
-   "sql subquery vs except",
-   "sql except operator",
-   "sql interview desi",
-   "sql interview preparation",
-   "sql hindi tutorial",
-   "sql interview india",
+   "sql job interview",
+   "learn sql fast",
+   "sql short tutorial",
    "sql coding interview",
+   "sql backend jobs",
+   "sql data sync",
    "sql",
-   "mysql",
-   "dbms"
+   "mysql"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -46,14 +46,8 @@ Next: SQL123
  }
 }
 Cover intro added (1s)
-Downloaded 16.9 MB, uploading to YouTube…
-Thumbnail: failed (403) {
-  "error": {
-    "code": 403,
-    "message": "The thumbnail can't be set for the specified video. The request might not be properly authorized.",
-    "errors": [
-      {
-        "message": "The thum
-Uploaded SQL123: https://youtube.com/shorts/Rp4D5tfPETU  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL123']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL123']
+Downloaded 15.6 MB, uploading to YouTube…
+Thumbnail: set
+Uploaded SQL124: https://youtube.com/shorts/HFuMYBDe_SM  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL124']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL124']

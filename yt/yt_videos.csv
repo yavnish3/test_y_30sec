@@ -4669,3 +4669,40 @@ SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization ta
 🔎 Customer Purchase SQL interview question Hindi, SQL tutorial in Hindi for customer purchase, anti join pattern tutorial, LEFT JOIN IS NULL example, logical subtraction SQL
 
 #shorts #sql #sqlinhindi #customerpurchase #sqlinterview #sqlshorts #databases #coding #tech #programming #dataanalysis #interviewquestions #antijoin #leftjoin #learnsql","sql tutorial hindi, customer purchase sql, anti join sql, left join is null, sql interview questions, sql interview hindi, sql for beginners, sql query examples, sql logical subtraction, sql anti join example, sql interview prep, sql interview tip, sql left join tutorial, sql where clause mistake, sql subquery vs except, sql except operator, sql interview desi, sql interview preparation, sql hindi tutorial, sql interview india, sql coding interview, sql, mysql, dbms"
+SQL124,UPDATE with JOIN in SQL: Swiggy order ka status kaise set hota? 🤔 #shorts,"Swiggy par order 'Delivered' kaise hota? Dekho UPDATE with JOIN in SQL! 🚀
+Is technique se cross-table data sync kar sakte ho, interview ready ho jao.
+
+📌 SQL Series Part 124: UPDATE with JOIN  (Modify Data)
+
+Is Short mein seekho:
+✅ UPDATE aur JOIN ka combo use karke dusri table se data sync karo
+✅ MySQL syntax: UPDATE...JOIN...SET with proper WHERE
+✅ Postgres syntax: UPDATE...SET...FROM...WHERE
+✅ Hamesha WHERE clause lagao, warna sab rows update ho jayengi
+✅ Common mistake: sirf UPDATE orders SET... likhne se join condition miss ho jati
+
+💻 Example query:
+UPDATE orders o
+JOIN tracking t
+  ON o.id = t.oid
+SET o.status = 'DONE'
+WHERE t.stage = 'Deliv';
+
+❌ Common mistake: UPDATE orders SET status = 'DONE' WHERE stage = 'Deliv'
+✔️ Sahi tareeka: UPDATE orders o JOIN tracking t ON o.id = t.oid SET o.status = 'DONE' WHERE t.stage = 'Deliv'
+💡 Kyun: Bina JOIN ke SQL ko pata nahi chalega ki 'stage' column doosri table ka hai! ❌
+
+➡️ Next video: DELETE with JOIN
+
+━━━━━━━━━━━━━━━━━━
+🚀 The 30 Sec Dev: roz SQL seekho, sirf 30 second mein, simple Hinglish mein.
+Data analyst, backend developer, data engineer aur SQL interview ki taiyari ke liye
+SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization tak, step by step.
+
+🔔 Subscribe karo aur bell dabao: @the30sec_dev
+📸 Instagram par carousel notes: @the30secdev
+💾 Video save kar lo, interview se pehle revise karna.
+
+🔎 UPDATE with JOIN in SQL Hindi tutorial, SQL interview tip, cross table update ka best tarika, SQL in Hindi, data sync query
+
+#shorts #sql #sqlinhindi #updatewithjoin #sqltutorial #sqlinterview #sqlupdates #mysql #postgresql #coding #datascience #techshorts #indiancode #programming #learnsql","update with join sql, sql update join tutorial, sql join update example, mysql update join syntax, postgres update join syntax, sql interview questions, sql tutorial hindi, sql in hindi, sql for beginners, sql data modification, update query sql, cross table update, sql where clause, sql best practices, sql tips and tricks, sql interview prep, sql job interview, learn sql fast, sql short tutorial, sql coding interview, sql backend jobs, sql data sync, sql, mysql"
