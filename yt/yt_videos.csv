@@ -4548,3 +4548,43 @@ SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization ta
 🔎 Anti Join in SQL tutorial Hindi, SQL interview question Anti Join, how to use NOT EXISTS vs NOT IN in SQL, anti join example with Swiggy data
 
 #shorts #sql #sqlinhindi #antijoin #sqltutorial #sqlinterview #sqljoin #sqltips #codingshorts #techshorts #indiancoders #databases #sqlquery #learnsql #sqlforbeginners","anti join sql, sql anti join tutorial, sql not exists vs not in, sql interview anti join, sql join types hindi, sql tutorial hindi, sql interview questions, sql for beginners, sql join examples, anti join example, sql not exists, sql left join is null, null handling sql, sql null not in, sql beginners tutorial, swiggy data sql, sql data analysis, sql tips and tricks, sql query optimization, sql practice questions, sql interview prep, sql hindi short, anti join"
+SQL121,Active Users SQL ka secret? Interview me poochoge! 👀 #shorts,"Active Users in SQL kaise find kare? 🤔
+SQL interview prep ke liye essential.
+Multi-month activity ko count karna seekho!
+
+📌 SQL Series Part 121: Active Users  (Interview Prep)
+
+Is Short mein seekho:
+✅ Active user ko multi-month login activity se define karo
+✅ MONTH() function se mahina extract hota hai
+✅ COUNT(DISTINCT) duplicates hata ke unique months count karta hai
+✅ HAVING clause se aggregated result filter karo
+✅ Common mistake: HAVING COUNT(MONTH(...)) galat result deta hai
+✅ YEAR() filter se specific saal ke users hi consider karo
+
+💻 Example query:
+SELECT user_id
+FROM logins
+WHERE YEAR(login_date) = 2023
+GROUP BY user_id
+HAVING COUNT(DISTINCT
+  MONTH(login_date)) ›= 2;
+
+❌ Common mistake: HAVING COUNT(MONTH(login_date)) ›= 2
+✔️ Sahi tareeka: HAVING COUNT(DISTINCT MONTH(login_date)) ›= 2
+💡 Kyun: Bina DISTINCT ke, ek hi month mein 2 baar login karne pe count 2 ho jayega! Humne multiple months maange hain 📅
+
+➡️ Next video: INTERSECT & EXCEPT
+
+━━━━━━━━━━━━━━━━━━
+🚀 The 30 Sec Dev: roz SQL seekho, sirf 30 second mein, simple Hinglish mein.
+Data analyst, backend developer, data engineer aur SQL interview ki taiyari ke liye
+SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization tak, step by step.
+
+🔔 Subscribe karo aur bell dabao: @the30sec_dev
+📸 Instagram par carousel notes: @the30secdev
+💾 Video save kar lo, interview se pehle revise karna.
+
+🔎 Active Users in SQL in Hindi, SQL interview question, multi month active user query, SQL tutorial for beginners, Hindi SQL tips
+
+#shorts #sql #sqlinhindi #activeusers #sqltutorial #sqlinterview #databases #datascience #coding #techshorts #indiancode #programming #sqlhindi #sqltips #learnsql","active users sql, sql interview questions, sql tutorial hindi, sql in hindi, how to find active users, count distinct month sql, month function sql, having clause sql, sql for data analyst, sql basics hindi, sql tips for interview, multi month activity sql, sql query active users, sql interview prep, sql short tutorial, sql for beginners hindi, sql hindi tutorial, active user definition sql, sql practice questions, sql cheat sheet hindi, sql coding interview, sql"
