@@ -1,38 +1,39 @@
-run at 2026-12-18 01:39 UTC
+run at 2026-12-18 05:39 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-SQL126: AI text
-SQL126: added to yt_videos.csv
-Next: SQL126
+SQL127: AI text
+SQL127: added to yt_videos.csv
+Next: SQL127
 {
  "snippet": {
-  "title": "Project Deadlines SQL ka secret? Interview me impress karo! 🔥💼 #shorts",
+  "title": "UPSERT in SQL ka magic? Interview me aayega? 🤔🚀 #shorts",
   "tags": [
-   "project deadlines sql",
-   "sql deadline filter",
-   "sql interview questions",
-   "sql tutorial hindi",
-   "sql basics",
-   "sql where clause",
-   "sql and operator",
-   "sql not equal",
-   "sql select specific columns",
-   "sql date comparison",
-   "sql for data analyst",
-   "sql backend job",
-   "sql interview prep",
-   "sql hindi short",
-   "sql short tutorial",
-   "project management sql",
-   "deadline query sql",
+   "upsert sql",
+   "sql upsert tutorial",
+   "sql interview upsert",
+   "mysql on duplicate key",
+   "postgres on conflict",
+   "sql insert update",
+   "sql hindi tutorial",
+   "sql for beginners",
+   "data analyst sql",
+   "backend job sql",
+   "sql unique key",
+   "sql primary key",
+   "sql tips hindi",
+   "sql tricks",
    "sql query examples",
-   "sql tips india",
-   "learn sql hindi",
-   "sql practice",
+   "sql short video",
+   "sql in 30 seconds",
+   "upsert example mysql",
+   "upsert example postgres",
+   "sql interview questions",
+   "sql interview tips",
    "sql cheat sheet",
-   "sql for freshers",
-   "sql interview tips"
+   "sql coding interview",
+   "learn sql fast",
+   "upsert"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -45,8 +46,8 @@ Next: SQL126
  }
 }
 Cover intro added (1s)
-Downloaded 16.1 MB, uploading to YouTube…
+Downloaded 16.2 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL126: https://youtube.com/shorts/KT0mFwdO1d8  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL126']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL126']
+Uploaded SQL127: https://youtube.com/shorts/paDAN22Dyq0  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL127']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL127']

@@ -4782,3 +4782,41 @@ SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization ta
 🔎 Project Deadlines in SQL, SQL interview questions, SQL tutorial in Hindi, deadline filter query, SQL for data analyst
 
 #shorts #sql #sqlinhindi #projectdeadlines #sqltutorial #sqlinterview #databasetips #codingshorts #techshorts #datascience #backendjobs #interviewprep #indiancode #learnsql #sqlforbeginners","project deadlines sql, sql deadline filter, sql interview questions, sql tutorial hindi, sql basics, sql where clause, sql and operator, sql not equal, sql select specific columns, sql date comparison, sql for data analyst, sql backend job, sql interview prep, sql hindi short, sql short tutorial, project management sql, deadline query sql, sql query examples, sql tips india, learn sql hindi, sql practice, sql cheat sheet, sql for freshers, sql interview tips"
+SQL127,UPSERT in SQL ka magic? Interview me aayega? 🤔🚀 #shorts,"Meri query galat rows de rahi thi, phir maine UPSERT seekha, no cap! 🤝
+UPSERT in SQL se insert ya update dono ek hi line me
+SQL interview tip: unique key ke bina UPSERT kaam nahi karega
+
+📌 SQL Series Part 127: UPSERT  (Modify Data)
+
+Is Short mein seekho:
+✅ UPSERT ka matlab Insert ya Update ek query me
+✅ MySQL me syntax: ON DUPLICATE KEY
+✅ Postgres me syntax: ON CONFLICT
+✅ UPSERT chalane ke liye unique/primary key zaroori hai
+✅ Common mistake: bina constraint ke har column pe UPSERT expect karna
+✅ Example query: INSERT INTO users (id, score) VALUES (1,100) ON DUPLICATE KEY UPDATE score=100
+
+💻 Example query:
+INSERT INTO users (id, score)
+VALUES (1, 100)
+ON DUPLICATE KEY UPDATE
+score = 100;
+
+❌ Common mistake: Har column pe UPSERT kaam karega bina kisi constraint ke
+✔️ Sahi tareeka: UPSERT ke liye Table mein Unique/Primary Key hona chahiye
+💡 Kyun: Bina unique key ke DB ko pata kaise chalega ki row duplicate hai? 🧐
+
+➡️ Next video: Project Overlap
+
+━━━━━━━━━━━━━━━━━━
+🚀 The 30 Sec Dev: roz SQL seekho, sirf 30 second mein, simple Hinglish mein.
+Data analyst, backend developer, data engineer aur SQL interview ki taiyari ke liye
+SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization tak, step by step.
+
+🔔 Subscribe karo aur bell dabao: @the30sec_dev
+📸 Instagram par carousel notes: @the30secdev
+💾 Video save kar lo, interview se pehle revise karna.
+
+🔎 UPSERT in SQL in Hindi, UPSERT SQL interview question, SQL tutorial for beginners, MySQL ON DUPLICATE KEY, Postgres ON CONFLICT
+
+#shorts #sql #sqlinhindi #upsert #sqlinterview #mysqltutorial #postgrestutorial #datascience #coding #tech #indiancode #programming #sqltips #databases #learnsql","upsert sql, sql upsert tutorial, sql interview upsert, mysql on duplicate key, postgres on conflict, sql insert update, sql hindi tutorial, sql for beginners, data analyst sql, backend job sql, sql unique key, sql primary key, sql tips hindi, sql tricks, sql query examples, sql short video, sql in 30 seconds, upsert example mysql, upsert example postgres, sql interview questions, sql interview tips, sql cheat sheet, sql coding interview, learn sql fast, upsert"
