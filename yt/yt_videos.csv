@@ -4859,3 +4859,40 @@ SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization ta
 🔎 Project Overlap SQL interview question Hindi tutorial, Project Overlap in SQL, SQL interview tips, SQL in Hindi for beginners
 
 #shorts #sql #sqlinhindi #projectoverlap #sqlinterview #sqltips #sqltutorial #codingshorts #techshorts #indiancode #databases #interviewprep #sqlqueries #learnsql #sqlforbeginners","sql interview questions, project overlap sql, sql self join example, sql date overlap, sql interview hindi, sql tutorial hindi, sql overlap query, sql join tutorial, sql for beginners, sql interview tips, sql interview prep, sql coding challenge, sql query examples, sql date functions, sql interview preparation, sql self join, sql interview trick, sql overlap check, sql interview hindi tutorial, sql interview project overlap, sql short tutorial, sql join overlap"
+SQL129,Scalar Subquery se SQL interview ki taiyari? 🚀 Learn 1x1 result! #shorts,"Scalar Subquery in SQL ka magic dekho!
+SQL interview ke liye must-know tip.
+SQL in Hindi simple aur short.
+
+📌 SQL Series Part 129: Scalar Subquery  (CTE & Subqueries)
+
+Is Short mein seekho:
+✅ Scalar subquery hamesha single cell (1x1) result deta
+✅ SELECT aur WHERE clause mein direct use kar sakte ho
+✅ Multiple rows aane par query fail hogi, dhyan rakho
+✅ Aggregation (AVG, SUM) se tie handle kar sakte ho
+✅ Common mistake: subquery se multiple columns ya rows return karna
+
+💻 Example query:
+SELECT item, price,
+  (SELECT AVG(price)
+   FROM sales) AS avg_p
+FROM sales;
+
+❌ Common mistake: SELECT item, (SELECT id FROM sales) FROM orders;
+✔️ Sahi tareeka: SELECT item, (SELECT MAX(id) FROM sales) FROM orders;
+💡 Kyun: Scalar subquery ko sirf ek value chahiye. 2 rows aayi toh SQL error dega 🛑
+
+➡️ Next video: Temporary Table
+
+━━━━━━━━━━━━━━━━━━
+🚀 The 30 Sec Dev: roz SQL seekho, sirf 30 second mein, simple Hinglish mein.
+Data analyst, backend developer, data engineer aur SQL interview ki taiyari ke liye
+SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization tak, step by step.
+
+🔔 Subscribe karo aur bell dabao: @the30sec_dev
+📸 Instagram par carousel notes: @the30secdev
+💾 Video save kar lo, interview se pehle revise karna.
+
+🔎 Scalar Subquery in SQL in Hindi, SQL interview tip, scalar subquery tutorial, SQL short video, learn SQL quickly
+
+#shorts #sql #sqlinhindi #scalarsubquery #sqlinterview #sqltips #datascience #coding #programming #tech #indiancode #learnsql #sqlshorts #databases #sqltutorial","scalar subquery sql, sql interview tips, sql tutorial hindi, sql short tutorial, sql basics hindi, sql scalar subquery example, how to use scalar subquery, sql aggregation avg, sql where clause subquery, sql select clause subquery, sql common mistakes, sql interview questions, learn sql in 30 seconds, sql for freshers, sql for data analyst, sql cte and subqueries, sql hindi tutorial, sql tips and tricks, sql short video, sql cheat sheet, sql interview preparation"
