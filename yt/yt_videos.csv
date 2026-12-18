@@ -4934,3 +4934,46 @@ SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization ta
 🔎 Temporary Table in SQL in Hindi, SQL interview tip, temporary table tutorial, how to use temporary tables, SQL advanced basics
 
 #shorts #sql #sqlinhindi #temporarytable #sqltutorial #sqlinterview #databases #coding #tech #indiancode #programming #dataanalysis #sqltips #learnsql #sqlforbeginners","sql temporary table, temporary table sql, sql interview questions, sql tutorial hindi, sql basics hindi, advanced sql concepts, temporary table example, sql temp table usage, sql session table, sql auto cleanup, sql user access, sql data aggregation, sql for data analyst, sql job interview, sql short tutorial, sql in hindi, sql for beginners, sql tips and tricks, sql cheat sheet, sql query examples, sql practice problems, sql learning hindi, sql interview prep"
+SQL131,2nd Lowest Price ka SQL trick? Interview me aayega! 💡💸 #shorts,"2nd Lowest Price in SQL dhoondna hai?
+SQL interview ke liye must know!
+Hindi me seedha CTE se solution.
+
+📌 SQL Series Part 131: 2nd Lowest Price  (Interview Prep)
+
+Is Short mein seekho:
+✅ DENSE_RANK() use karke 2nd lowest price asaani se milta hai
+✅ ORDER BY price ASC zaroori hai, warna rank galat ho sakta hai
+✅ Ties ko handle karne ke liye gap mat chhodo, dense rank hi best
+✅ CTE ya subquery se filter laga ke final result nikalo
+✅ Common mistake: LIMIT 1 OFFSET 1 se galat result milta hai
+
+💻 Example query:
+WITH rnk_table AS (
+  SELECT item, price,
+  DENSE_RANK() OVER(
+    ORDER BY price ASC
+  ) as r
+  FROM menu
+)
+SELECT item, price
+FROM rnk_table
+WHERE r = 2;
+
+❌ Common mistake: ORDER BY price LIMIT 1 OFFSET 1
+✔️ Sahi tareeka: DENSE_RANK() use karke WHERE r = 2
+💡 Kyun: Agar 2 products ka price 10 (lowest) hai, to OFFSET 1 phir se 10 hi dega, 2nd unique price nahi ❌
+
+➡️ Next video: DATEDIFF & EXTRACT
+
+━━━━━━━━━━━━━━━━━━
+🚀 The 30 Sec Dev: roz SQL seekho, sirf 30 second mein, simple Hinglish mein.
+Data analyst, backend developer, data engineer aur SQL interview ki taiyari ke liye
+SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization tak, step by step.
+
+🔔 Subscribe karo aur bell dabao: @the30sec_dev
+📸 Instagram par carousel notes: @the30secdev
+💾 Video save kar lo, interview se pehle revise karna.
+
+🔎 2nd Lowest Price in SQL tutorial Hindi, SQL interview question 2nd lowest price, DENSE_RANK se 2nd lowest price ka solution, SQL in Hindi for data analyst, interview prep ke liye SQL tips
+
+#shorts #sql #sqlinhindi #2ndlowestprice #sqltutorial #sqlinterview #sqlhindi #databases #datascience #coding #techshorts #indiancoders #interviewprep #densorank #learnsql","sql tutorial hindi, sql interview questions, 2nd lowest price sql, dense_rank sql, sql ranking functions, sql cte example, sql subquery, order by sql, sql interview prep, sql for beginners, data analyst interview, backend job sql, sql interview india, sql tips hindi, sql tricks short, sql query example, sql ranking, sql dense_rank tutorial, sql order by asc, sql limit offset mistake, sql interview question hindi, sql interview preparation, sql interview 2023"
