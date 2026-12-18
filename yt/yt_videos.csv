@@ -4896,3 +4896,41 @@ SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization ta
 🔎 Scalar Subquery in SQL in Hindi, SQL interview tip, scalar subquery tutorial, SQL short video, learn SQL quickly
 
 #shorts #sql #sqlinhindi #scalarsubquery #sqlinterview #sqltips #datascience #coding #programming #tech #indiancode #learnsql #sqlshorts #databases #sqltutorial","scalar subquery sql, sql interview tips, sql tutorial hindi, sql short tutorial, sql basics hindi, sql scalar subquery example, how to use scalar subquery, sql aggregation avg, sql where clause subquery, sql select clause subquery, sql common mistakes, sql interview questions, learn sql in 30 seconds, sql for freshers, sql for data analyst, sql cte and subqueries, sql hindi tutorial, sql tips and tricks, sql short video, sql cheat sheet, sql interview preparation"
+SQL130,Temporary Table SQL ka secret: Interview me kaise fast report banao? 🧊🚀 #shorts,"Temporary Table in SQL se heavy data ko instantly summarize karo!
+SQL in Hindi ke short tutorial se interview ready ho jao!
+
+📌 SQL Series Part 130: Temporary Table  (Advanced Basics)
+
+Is Short mein seekho:
+✅ Temporary Table session tak chalti hai, session end par auto drop
+✅ Complex aggregations ko simple temp table se break karo
+✅ Manual delete ki tension nahi, auto-cleanup hota hai
+✅ Sirf current user ko hi access milta hai, security bhi
+✅ Common mistake: temp table ka data permanent mat samjho
+
+💻 Example query:
+CREATE TEMPORARY TABLE top_sales AS
+SELECT name, SUM(amt) AS total
+FROM orders
+GROUP BY name;
+
+SELECT * FROM top_sales;
+
+❌ Common mistake: Temp table mein data hamesha ke liye save rehta hai
+✔️ Sahi tareeka: Session close hote hi table aur data delete ho jata hai
+💡 Kyun: Ye temporary storage hai, permanent storage nahi 🛑
+
+➡️ Next video: 2nd Lowest Price
+
+━━━━━━━━━━━━━━━━━━
+🚀 The 30 Sec Dev: roz SQL seekho, sirf 30 second mein, simple Hinglish mein.
+Data analyst, backend developer, data engineer aur SQL interview ki taiyari ke liye
+SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization tak, step by step.
+
+🔔 Subscribe karo aur bell dabao: @the30sec_dev
+📸 Instagram par carousel notes: @the30secdev
+💾 Video save kar lo, interview se pehle revise karna.
+
+🔎 Temporary Table in SQL in Hindi, SQL interview tip, temporary table tutorial, how to use temporary tables, SQL advanced basics
+
+#shorts #sql #sqlinhindi #temporarytable #sqltutorial #sqlinterview #databases #coding #tech #indiancode #programming #dataanalysis #sqltips #learnsql #sqlforbeginners","sql temporary table, temporary table sql, sql interview questions, sql tutorial hindi, sql basics hindi, advanced sql concepts, temporary table example, sql temp table usage, sql session table, sql auto cleanup, sql user access, sql data aggregation, sql for data analyst, sql job interview, sql short tutorial, sql in hindi, sql for beginners, sql tips and tricks, sql cheat sheet, sql query examples, sql practice problems, sql learning hindi, sql interview prep"

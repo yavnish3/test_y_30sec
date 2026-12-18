@@ -1,36 +1,37 @@
-run at 2026-12-18 13:40 UTC
+run at 2026-12-18 17:41 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-  AI answer missing or invalid (attempt 1)
-SQL129: AI text
-SQL129: added to yt_videos.csv
-Next: SQL129
+SQL130: AI text
+SQL130: added to yt_videos.csv
+Next: SQL130
 {
  "snippet": {
-  "title": "Scalar Subquery se SQL interview ki taiyari? 🚀 Learn 1x1 result! #shorts",
+  "title": "Temporary Table SQL ka secret: Interview me kaise fast report banao? 🧊🚀 #shorts",
   "tags": [
-   "scalar subquery sql",
-   "sql interview tips",
-   "sql tutorial hindi",
-   "sql short tutorial",
-   "sql basics hindi",
-   "sql scalar subquery example",
-   "how to use scalar subquery",
-   "sql aggregation avg",
-   "sql where clause subquery",
-   "sql select clause subquery",
-   "sql common mistakes",
+   "sql temporary table",
+   "temporary table sql",
    "sql interview questions",
-   "learn sql in 30 seconds",
-   "sql for freshers",
+   "sql tutorial hindi",
+   "sql basics hindi",
+   "advanced sql concepts",
+   "temporary table example",
+   "sql temp table usage",
+   "sql session table",
+   "sql auto cleanup",
+   "sql user access",
+   "sql data aggregation",
    "sql for data analyst",
-   "sql cte and subqueries",
-   "sql hindi tutorial",
+   "sql job interview",
+   "sql short tutorial",
+   "sql in hindi",
+   "sql for beginners",
    "sql tips and tricks",
-   "sql short video",
    "sql cheat sheet",
-   "sql interview preparation"
+   "sql query examples",
+   "sql practice problems",
+   "sql learning hindi",
+   "sql interview prep"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -43,8 +44,8 @@ Next: SQL129
  }
 }
 Cover intro added (1s)
-Downloaded 15.1 MB, uploading to YouTube…
+Downloaded 16.1 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL129: https://youtube.com/shorts/UzCYnmkEsiM  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL129']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL129']
+Uploaded SQL130: https://youtube.com/shorts/26fqk9ly498  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL130']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL130']
