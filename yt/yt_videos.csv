@@ -4745,3 +4745,40 @@ SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization ta
 🔎 DELETE with JOIN in SQL tutorial Hindi, SQL interview question DELETE JOIN example, MySQL vs Postgres DELETE syntax, data cleanup using DELETE with JOIN
 
 #shorts #sql #sqlinhindi #deletewithjoin #sqltutorial #sqlinterview #datacleaning #mysql #postgresql #coding #tech #programming #datascience #sqljoin #learnsql","delete with join sql, sql delete join example, mysql delete join, postgres delete join using, sql interview delete join, sql tutorial hindi, sql in hindi, sql data cleanup, delete rows with join, sql join delete syntax, delete from join mysql, using keyword postgres delete, select before delete sql, null is null sql, sql tips for interview, sql shortcuts, sql for beginners, data analyst sql, backend job sql, sql query examples, sql practice questions, sql, mysql"
+SQL126,Project Deadlines SQL ka secret? Interview me impress karo! 🔥💼 #shorts,"Project Deadlines in SQL kaise filter karte hain? 🚀
+SQL interview ke liye must-know trick!
+SQL in Hindi se fast query banao!
+
+📌 SQL Series Part 126: Project Deadlines  (Interview Prep)
+
+Is Short mein seekho:
+✅ deadline column ko date se compare karo using ‹ operator
+✅ late projects ko status condition ke saath AND use karo
+✅ status != 'Completed' likhna mat bhoolna
+✅ SELECT * se bachke specific columns choose karo
+✅ query run kar ke overdue projects ka list mil jayega
+
+💻 Example query:
+SELECT name, deadline
+FROM projects
+WHERE deadline ‹ '2023-11-01'
+AND status != 'Completed';
+
+❌ Common mistake: SELECT * FROM projects WHERE deadline ‹ '2023-11-01';
+✔️ Sahi tareeka: SELECT * FROM projects WHERE deadline ‹ '2023-11-01' AND status != 'Completed';
+💡 Kyun: Status filter bina 'Completed' projects bhi late dikhenge, jo galat hai! ❌
+
+➡️ Next video: UPSERT
+
+━━━━━━━━━━━━━━━━━━
+🚀 The 30 Sec Dev: roz SQL seekho, sirf 30 second mein, simple Hinglish mein.
+Data analyst, backend developer, data engineer aur SQL interview ki taiyari ke liye
+SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization tak, step by step.
+
+🔔 Subscribe karo aur bell dabao: @the30sec_dev
+📸 Instagram par carousel notes: @the30secdev
+💾 Video save kar lo, interview se pehle revise karna.
+
+🔎 Project Deadlines in SQL, SQL interview questions, SQL tutorial in Hindi, deadline filter query, SQL for data analyst
+
+#shorts #sql #sqlinhindi #projectdeadlines #sqltutorial #sqlinterview #databasetips #codingshorts #techshorts #datascience #backendjobs #interviewprep #indiancode #learnsql #sqlforbeginners","project deadlines sql, sql deadline filter, sql interview questions, sql tutorial hindi, sql basics, sql where clause, sql and operator, sql not equal, sql select specific columns, sql date comparison, sql for data analyst, sql backend job, sql interview prep, sql hindi short, sql short tutorial, project management sql, deadline query sql, sql query examples, sql tips india, learn sql hindi, sql practice, sql cheat sheet, sql for freshers, sql interview tips"
