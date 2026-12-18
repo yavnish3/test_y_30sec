@@ -4820,3 +4820,42 @@ SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization ta
 🔎 UPSERT in SQL in Hindi, UPSERT SQL interview question, SQL tutorial for beginners, MySQL ON DUPLICATE KEY, Postgres ON CONFLICT
 
 #shorts #sql #sqlinhindi #upsert #sqlinterview #mysqltutorial #postgrestutorial #datascience #coding #tech #indiancode #programming #sqltips #databases #learnsql","upsert sql, sql upsert tutorial, sql interview upsert, mysql on duplicate key, postgres on conflict, sql insert update, sql hindi tutorial, sql for beginners, data analyst sql, backend job sql, sql unique key, sql primary key, sql tips hindi, sql tricks, sql query examples, sql short video, sql in 30 seconds, upsert example mysql, upsert example postgres, sql interview questions, sql interview tips, sql cheat sheet, sql coding interview, learn sql fast, upsert"
+SQL128,Project Overlap SQL ka secret: Interview mein kaise catch karo? 🤔 #shorts,"Dates overlap ho gayi? Tension mat lo! 📅
+Project Overlap in SQL ka quick solution dekho
+SQL interview ke liye must know trick!
+
+📌 SQL Series Part 128: Project Overlap  (Interview Prep)
+
+Is Short mein seekho:
+✅ Self JOIN se overlapping projects find karo
+✅ Condition: a.start_dt ‹= b.end_dt AND b.start_dt ‹= a.end_dt
+✅ Duplicate rows avoid karne ke liye a.id ‹ b.id use karo
+✅ Common mistake: sirf start date compare karna galat
+✅ Query ko dry run karke interview mein confidently explain karo
+
+💻 Example query:
+SELECT a.proj, b.proj
+FROM projects a
+JOIN projects b
+  ON a.id ‹ b.id
+WHERE a.start_dt ‹= b.end_dt
+  AND b.start_dt ‹= a.end_dt;
+
+❌ Common mistake: WHERE a.start_dt = b.start_dt -- Sirf same start date check
+✔️ Sahi tareeka: WHERE a.start ‹= b.end AND b.start ‹= a.end
+💡 Kyun: Overlap ka matlab dates ka takrana hai, sirf same start hona nahi! ❌
+
+➡️ Next video: Scalar Subquery
+
+━━━━━━━━━━━━━━━━━━
+🚀 The 30 Sec Dev: roz SQL seekho, sirf 30 second mein, simple Hinglish mein.
+Data analyst, backend developer, data engineer aur SQL interview ki taiyari ke liye
+SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization tak, step by step.
+
+🔔 Subscribe karo aur bell dabao: @the30sec_dev
+📸 Instagram par carousel notes: @the30secdev
+💾 Video save kar lo, interview se pehle revise karna.
+
+🔎 Project Overlap SQL interview question Hindi tutorial, Project Overlap in SQL, SQL interview tips, SQL in Hindi for beginners
+
+#shorts #sql #sqlinhindi #projectoverlap #sqlinterview #sqltips #sqltutorial #codingshorts #techshorts #indiancode #databases #interviewprep #sqlqueries #learnsql #sqlforbeginners","sql interview questions, project overlap sql, sql self join example, sql date overlap, sql interview hindi, sql tutorial hindi, sql overlap query, sql join tutorial, sql for beginners, sql interview tips, sql interview prep, sql coding challenge, sql query examples, sql date functions, sql interview preparation, sql self join, sql interview trick, sql overlap check, sql interview hindi tutorial, sql interview project overlap, sql short tutorial, sql join overlap"
