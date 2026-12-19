@@ -5057,3 +5057,42 @@ SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization ta
 🔎 Cancelation Rate in SQL interview, SQL tutorial in Hindi, cancelation rate calculation, SQL interview questions, data analyst prep
 
 #shorts #sql #sqlinhindi #cancelationrate #cancellationrate #sqlinterview #sqlshorts #datascience #datamanagement #coding #tech #indiancode #learnsql #sqltips #sqlqueries","cancelation rate sql, sql interview question, sql tutorial hindi, sql shortcuts, sql case when, sql round function, sql join tutorial, data analyst interview, backend job sql, sql for beginners, sql query example, cancelled trips sql, banned users filter, sql sum case, sql count trick, sql interview prep, sql hindi, sql interview tips, sql short tutorial, sql interview cancelation, sql interview query, sql interview cancel rate, sql interview hacks, sql, mysql"
+SQL134,SQL me Clustered Index kya hota hai? Interview secret 🤔🚀 #shorts,"Clustered Index in SQL ka magic samjho!
+Physical order se data fast read hota hai.
+SQL interview me yeh point zaroor aayega.
+
+📌 SQL Series Part 134: Clustered Index  (Database Design)
+
+Is Short mein seekho:
+✅ Data physical order me store hota hai
+✅ Table per sirf ONE clustered index allowed
+✅ Usually Primary Key hi clustered hoti hai
+✅ Range aur sequential reads ke liye best
+✅ MySQL me PRIMARY KEY automatically clustered hoti hai
+
+💻 Example query:
+-- SQL Server syntax
+CREATE CLUSTERED INDEX idx_id
+ON users(user_id);
+
+-- MySQL automatically uses
+-- the PRIMARY KEY as clustered
+
+❌ Common mistake: Ek table mein 5-6 Clustered Index bana do, fast ho jayega
+✔️ Sahi tareeka: Poore table mein sirf 1 hi Clustered Index ho sakta hai
+💡 Kyun: Aap ek physical line ko height aur weight dono se ek sath sort nahi kar sakte ❌
+
+➡️ Next video: Composite Index
+
+━━━━━━━━━━━━━━━━━━
+🚀 The 30 Sec Dev: roz SQL seekho, sirf 30 second mein, simple Hinglish mein.
+Data analyst, backend developer, data engineer aur SQL interview ki taiyari ke liye
+SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization tak, step by step.
+
+🔔 Subscribe karo aur bell dabao: @the30sec_dev
+📸 Instagram par carousel notes: @the30secdev
+💾 Video save kar lo, interview se pehle revise karna.
+
+🔎 Clustered Index in SQL in Hindi, SQL interview question, SQL tutorial for beginners, kaise create kare clustered index, performance tip
+
+#shorts #sql #sqlinhindi #clusteredindex #sqltutorial #sqlinterview #databases #databasedesign #sqlperformance #coding #tech #indiancode #learnsql #dataanalysis #sqlforbeginners","sql tutorial hindi, sql interview questions, clustered index sql, what is clustered index, sql server clustered index, mysql primary key clustered, database design basics, sql performance tips, sql indexing guide, sql for beginners, sql interview preparation, sql hindi short, sql short tutorial, data analyst interview, backend developer sql, sql query optimization, clustered vs nonclustered, sql server basics, mysql indexing, oracle clustered index, sql, learn sql"

@@ -1,39 +1,36 @@
-run at 2026-12-19 05:42 UTC
+run at 2026-12-19 09:42 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-SQL133: AI text
-SQL133: added to yt_videos.csv
-Next: SQL133
+SQL134: AI text
+SQL134: added to yt_videos.csv
+Next: SQL134
 {
  "snippet": {
-  "title": "Cancelation Rate ka formula SQL se? 🚗📊 #shorts",
+  "title": "SQL me Clustered Index kya hota hai? Interview secret 🤔🚀 #shorts",
   "tags": [
-   "cancelation rate sql",
-   "sql interview question",
    "sql tutorial hindi",
-   "sql shortcuts",
-   "sql case when",
-   "sql round function",
-   "sql join tutorial",
-   "data analyst interview",
-   "backend job sql",
+   "sql interview questions",
+   "clustered index sql",
+   "what is clustered index",
+   "sql server clustered index",
+   "mysql primary key clustered",
+   "database design basics",
+   "sql performance tips",
+   "sql indexing guide",
    "sql for beginners",
-   "sql query example",
-   "cancelled trips sql",
-   "banned users filter",
-   "sql sum case",
-   "sql count trick",
-   "sql interview prep",
-   "sql hindi",
-   "sql interview tips",
+   "sql interview preparation",
+   "sql hindi short",
    "sql short tutorial",
-   "sql interview cancelation",
-   "sql interview query",
-   "sql interview cancel rate",
-   "sql interview hacks",
+   "data analyst interview",
+   "backend developer sql",
+   "sql query optimization",
+   "clustered vs nonclustered",
+   "sql server basics",
+   "mysql indexing",
+   "oracle clustered index",
    "sql",
-   "mysql"
+   "learn sql"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -46,8 +43,8 @@ Next: SQL133
  }
 }
 Cover intro added (1s)
-Downloaded 14.2 MB, uploading to YouTube…
+Downloaded 15.7 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL133: https://youtube.com/shorts/9I8yIhkuFug  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL133']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL133']
+Uploaded SQL134: https://youtube.com/shorts/dTz4Mp53Xfg  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL134']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL134']
