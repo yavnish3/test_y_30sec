@@ -1,42 +1,36 @@
-run at 2026-12-19 17:43 UTC
+run at 2026-12-19 21:43 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-SQL136: AI text
-SQL136: added to yt_videos.csv
-Next: SQL136
+Next: QUK001-quick
 {
  "snippet": {
-  "title": "Busy Store Days SQL ka raaz? 📈 Kaise nikaloge store avg? 🤔 #shorts",
+  "title": "Second Highest Salary - SQL Interview Question in 30 sec #shorts",
   "tags": [
-   "busy store days sql",
-   "sql avg over example",
-   "sql interview questions",
-   "sql tutorial hindi",
-   "sql interview prep",
-   "partition by sql",
-   "cte sql example",
-   "sql where clause",
-   "sql for beginners",
-   "sql tips hindi",
-   "sql interview india",
-   "sql data analysis",
-   "sql queries",
-   "sql avg function",
-   "sql window functions",
-   "sql interview classic",
-   "sql practice",
-   "sql coding challenge",
-   "sql interview prep hindi",
-   "sql interview busy days",
-   "sql store average",
-   "sql sales query",
-   "sql interview preparation",
-   "sql"
+   "SQL",
+   "SQL interview questions",
+   "SQL query",
+   "SQL tutorial",
+   "learn SQL",
+   "SQL for beginners",
+   "SQL interview",
+   "LeetCode SQL",
+   "database",
+   "MySQL",
+   "PostgreSQL",
+   "data analyst",
+   "data analyst interview",
+   "SQL practice",
+   "SQL shorts",
+   "coding interview",
+   "data engineer interview",
+   "DBMS",
+   "tech interview",
+   "SQL in 30 seconds"
   ],
   "categoryId": "27",
-  "defaultLanguage": "hi",
-  "defaultAudioLanguage": "hi"
+  "defaultLanguage": "en",
+  "defaultAudioLanguage": "en"
  },
  "status": {
   "privacyStatus": "public",
@@ -45,8 +39,8 @@ Next: SQL136
  }
 }
 Cover intro added (1s)
-Downloaded 16.5 MB, uploading to YouTube…
+Downloaded 1.3 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL136: https://youtube.com/shorts/ydRIAE4Y0ys  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL136']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL136']
+Uploaded QUK001-quick: https://youtube.com/shorts/TswnD72hGf8  (privacy: public, upload: uploaded)
+Deleted quick reel files from Cloudinary (insta/quick, posted on both): ['insta/quick/QUK001']
+Deleted quick reel files from Cloudinary (insta/thumbnails, posted on both): ['insta/thumbnails/QUK001']
