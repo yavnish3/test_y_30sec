@@ -17,12 +17,12 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 POSTED = os.path.join(HERE, "yt_posted.csv")
 QUEUE_URL = "https://raw.githubusercontent.com/yavnish3/test_in_up/main/scheduler/sql_reel_posts.csv"
 # quick reels (10-30 s, no voice) from test_in_up, user 2026-12-20: uploaded as Shorts too, taking turns with
-# the full reels (6 uploads a day is the YouTube API limit). Their id here is "SQLxxx-quick".
+# the full reels (6 uploads a day is the YouTube API limit). Their id here is "QUKxxx-quick" (Quick SQL series).
 QUICK_URL = "https://raw.githubusercontent.com/yavnish3/test_in_up/main/scheduler/quick_posts.csv"
 IG_QUICK_POSTED_URL = "https://raw.githubusercontent.com/yavnish3/test_in_up/main/scheduler/posted_quick.csv"
-QTAGS = ("SQL,SQL interview questions,SQL in Hindi,SQL query,SQL tutorial,learn SQL,SQL for beginners,"
-         "SQL interview,database,MySQL,PostgreSQL,data analyst,data analyst interview,SQL practice,"
-         "SQL shorts,coding interview,SQL Hinglish,DBMS,placement preparation,tech interview")
+QTAGS = ("SQL,SQL interview questions,SQL query,SQL tutorial,learn SQL,SQL for beginners,SQL interview,"
+         "LeetCode SQL,database,MySQL,PostgreSQL,data analyst,data analyst interview,SQL practice,"
+         "SQL shorts,coding interview,data engineer interview,DBMS,tech interview,SQL in 30 seconds")
 
 
 def load_posted():
@@ -70,7 +70,8 @@ def metadata(pid, item):
     return {
         "snippet": {"title": clean(row["title"])[:100], "description": clean(row["description"])[:4900],
                     "tags": [t.strip() for t in row["tags"].split(",") if t.strip()],
-                    "categoryId": "27", "defaultLanguage": "hi", "defaultAudioLanguage": "hi"},
+                    "categoryId": "27", "defaultLanguage": "en" if pid.endswith("-quick") else "hi",
+                    "defaultAudioLanguage": "en" if pid.endswith("-quick") else "hi"},
         "status": {"privacyStatus": os.environ.get("YT_PRIVACY", "public"),
                    "selfDeclaredMadeForKids": False, "embeddable": True},
     }
@@ -127,13 +128,13 @@ def quick_meta(pid, item):
         lines = [l.strip() for l in cap.splitlines() if l.strip()]
         hook = lines[0] if lines else item.get("topic", "SQL")
         tags = re.findall(r"#\w+", cap)[:5]
-        body = [l for l in lines[1:] if not l.startswith("#") and "profile pe" not in l]
+        body = [l for l in lines[1:] if not l.startswith("#")]
         title = f"{item.get('topic', 'SQL')} - SQL Interview Question in 30 sec #shorts"
         if len(title) > 100:
             title = f"{item.get('topic', 'SQL')} #sql #shorts"[:100]
         desc = "\n".join([hook, "", f"SQL interview question: {item.get('topic', '')}",
-                          "Query line by line chalao aur dekho table kaise badalti hai 👀", *body, "",
-                          "Iska poora explanation wala Short bhi channel pe milega. Subscribe karo daily SQL ke liye!",
+                          "Run the query line by line and watch the table change 👀", *body, "",
+                          "One famous SQL interview question every day. Subscribe for daily SQL!",
                           "", " ".join(dict.fromkeys(tags + ["#shorts", "#sql"]))])
         row = {"id": pid, "title": title, "description": desc, "tags": QTAGS}
         new_file = not os.path.exists(VIDEOS)
