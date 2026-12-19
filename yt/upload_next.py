@@ -240,10 +240,11 @@ def delete_quick_from_cloudinary(media):
         return print("No quick reel to delete yet (not posted on Instagram yet, or keys missing)")
     cloud = media.rstrip("/").rsplit("/", 1)[-1]
     try:
-        resp = requests.delete(f"https://api.cloudinary.com/v1_1/{cloud}/resources/video/upload",
-                               params=[("public_ids[]", f"insta/quick/{i}") for i in ids], auth=(key, secret), timeout=60)
-        gone = [i for i, v in resp.json().get("deleted", {}).items() if v == "deleted"]
-        print(f"Deleted quick reels from Cloudinary (posted on both): {gone}")
+        for rtype, folder in (("video", "insta/quick"), ("image", "insta/thumbnails")):
+            resp = requests.delete(f"https://api.cloudinary.com/v1_1/{cloud}/resources/{rtype}/upload",
+                                   params=[("public_ids[]", f"{folder}/{i}") for i in ids], auth=(key, secret), timeout=60)
+            gone = [i for i, v in resp.json().get("deleted", {}).items() if v == "deleted"]
+            print(f"Deleted quick reel files from Cloudinary ({folder}, posted on both): {gone}")
     except Exception as e:
         print(f"Warning: could not delete quick reels from Cloudinary: {e}")
 
@@ -317,14 +318,12 @@ def main():
     with tempfile.TemporaryDirectory() as tmp:
         path = os.path.join(tmp, f"{pid}.mp4")
         download(video_url(media, pid), path)
-        if not pid.endswith("-quick"):
-            add_cover(path, media, pid)
+        add_cover(path, media, pid.removesuffix("-quick"))
         print(f"Downloaded {os.path.getsize(path) / 1e6:.1f} MB, uploading to YouTube…", flush=True)
         video = upload(token, path, meta)
     vid = video["id"]
     mark_posted(pid, vid)
-    if not pid.endswith("-quick"):
-        set_thumbnail(token, vid, media, pid)
+    set_thumbnail(token, vid, media, pid.removesuffix("-quick"))
     print(f"Uploaded {pid}: https://youtube.com/shorts/{vid}  "
           f"(privacy: {video.get('status', {}).get('privacyStatus')}, "
           f"upload: {video.get('status', {}).get('uploadStatus')})")
