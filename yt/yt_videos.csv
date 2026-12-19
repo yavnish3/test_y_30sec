@@ -4977,3 +4977,41 @@ SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization ta
 🔎 2nd Lowest Price in SQL tutorial Hindi, SQL interview question 2nd lowest price, DENSE_RANK se 2nd lowest price ka solution, SQL in Hindi for data analyst, interview prep ke liye SQL tips
 
 #shorts #sql #sqlinhindi #2ndlowestprice #sqltutorial #sqlinterview #sqlhindi #databases #datascience #coding #techshorts #indiancoders #interviewprep #densorank #learnsql","sql tutorial hindi, sql interview questions, 2nd lowest price sql, dense_rank sql, sql ranking functions, sql cte example, sql subquery, order by sql, sql interview prep, sql for beginners, data analyst interview, backend job sql, sql interview india, sql tips hindi, sql tricks short, sql query example, sql ranking, sql dense_rank tutorial, sql order by asc, sql limit offset mistake, sql interview question hindi, sql interview preparation, sql interview 2023"
+SQL132,SQL DATEDIFF & EXTRACT ka secret? Interview me aayega? ⏳🤔 #shorts,"SELECT * se shuru, date math ka darr khatam! ⏳
+DATEDIFF & EXTRACT in SQL ka quick cheat sheet
+SQL interview ke liye must-know functions
+
+📌 SQL Series Part 132: DATEDIFF & EXTRACT  (Functions)
+
+Is Short mein seekho:
+✅ DATEDIFF se do dates ke beech din ka gap nikalte hain
+✅ EXTRACT se year, month, day alag alag milte hain
+✅ Syntax DB ke hisaab se thoda alag hota hai
+✅ Reporting aur logic me date diff bahut kaam aata hai
+✅ Common mistake: DATEDIFF('2024-01-01','2024-01-10') hamesha positive 9 dega
+
+💻 Example query:
+SELECT
+  order_id,
+  DATEDIFF(ship_dt, order_dt)
+  AS delivery_days
+FROM orders;
+
+❌ Common mistake: DATEDIFF('2024-01-01', '2024-01-10') hamesha positive 9 dega.
+✔️ Sahi tareeka: Pehla date chhota hai toh result -9 aayega.
+💡 Kyun: MySQL mein formula `date1 - date2` hota hai. Order hamesha check karo!
+
+➡️ Next video: Cancelation Rate
+
+━━━━━━━━━━━━━━━━━━
+🚀 The 30 Sec Dev: roz SQL seekho, sirf 30 second mein, simple Hinglish mein.
+Data analyst, backend developer, data engineer aur SQL interview ki taiyari ke liye
+SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization tak, step by step.
+
+🔔 Subscribe karo aur bell dabao: @the30sec_dev
+📸 Instagram par carousel notes: @the30secdev
+💾 Video save kar lo, interview se pehle revise karna.
+
+🔎 DATEDIFF & EXTRACT in SQL in Hindi, SQL interview question, date functions tutorial, SQL date math explained
+
+#shorts #sql #sqlinhindi #datediffextract #sqltutorial #sqlfunctions #datediff #extract #sqlinterview #datamanagement #datascience #coding #tech #indiancoders #programming","sql datediff extract, datediff function sql, extract function sql, sql date functions hindi, sql interview date functions, sql tutorial hindi, sql basics, sql for beginners, sql interview questions, date diff sql, sql date math, sql functions tutorial, sql date extract, sql query examples, sql order delivery days, sql date difference example, sql syntax mysql, sql syntax sqlserver, sql date functions oracle, sql cheat sheet, sql tips and tricks, sql backend jobs"
