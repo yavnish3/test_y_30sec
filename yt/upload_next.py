@@ -16,6 +16,13 @@ import requests
 HERE = os.path.dirname(os.path.abspath(__file__))
 POSTED = os.path.join(HERE, "yt_posted.csv")
 QUEUE_URL = "https://raw.githubusercontent.com/yavnish3/test_in_up/main/scheduler/sql_reel_posts.csv"
+# quick reels (10-30 s, no voice) from test_in_up, user 2026-12-20: uploaded as Shorts too, taking turns with
+# the full reels (6 uploads a day is the YouTube API limit). Their id here is "SQLxxx-quick".
+QUICK_URL = "https://raw.githubusercontent.com/yavnish3/test_in_up/main/scheduler/quick_posts.csv"
+IG_QUICK_POSTED_URL = "https://raw.githubusercontent.com/yavnish3/test_in_up/main/scheduler/posted_quick.csv"
+QTAGS = ("SQL,SQL interview questions,SQL in Hindi,SQL query,SQL tutorial,learn SQL,SQL for beginners,"
+         "SQL interview,database,MySQL,PostgreSQL,data analyst,data analyst interview,SQL practice,"
+         "SQL shorts,coding interview,SQL Hinglish,DBMS,placement preparation,tech interview")
 
 
 def load_posted():
@@ -58,7 +65,7 @@ def video_row(pid, item):
 
 
 def metadata(pid, item):
-    row = video_row(pid, item)
+    row = quick_meta(pid, item) if pid.endswith("-quick") else video_row(pid, item)
     clean = lambda t: t.replace("<", "‹").replace(">", "›")
     return {
         "snippet": {"title": clean(row["title"])[:100], "description": clean(row["description"])[:4900],
@@ -92,7 +99,51 @@ def access_token():
 
 
 def video_url(media, pid):
+    if pid.endswith("-quick"):
+        return f"{media}/video/upload/insta/quick/{pid[:-6]}.mp4"
     return f"{media}/video/upload/insta/reel/{pid}.mp4"
+
+
+def quick_queue():
+    try:
+        resp = requests.get(QUICK_URL, params={"t": int(time.time())}, timeout=30)
+        resp.raise_for_status()
+    except requests.RequestException as e:
+        print(f"Could not read the quick reel queue ({e})")
+        return []
+    rows = list(csv.DictReader(io.StringIO(resp.content.decode("utf-8-sig"))))
+    return sorted(({**r, "id": r["id"] + "-quick"} for r in rows), key=lambda r: r["id"])
+
+
+def quick_meta(pid, item):
+    """Title / description / tags for a quick reel (template: no AI quota needed)."""
+    import re
+    rows = {}
+    if os.path.exists(VIDEOS):
+        with open(VIDEOS, encoding="utf-8") as f:
+            rows = {r["id"]: r for r in csv.DictReader(f)}
+    if pid not in rows:
+        cap = re.sub(r"\[\[|\]\]|\*\*", "", item.get("caption", ""))
+        lines = [l.strip() for l in cap.splitlines() if l.strip()]
+        hook = lines[0] if lines else item.get("topic", "SQL")
+        tags = re.findall(r"#\w+", cap)[:5]
+        body = [l for l in lines[1:] if not l.startswith("#") and "profile pe" not in l]
+        title = f"{item.get('topic', 'SQL')} - SQL Interview Question in 30 sec #shorts"
+        if len(title) > 100:
+            title = f"{item.get('topic', 'SQL')} #sql #shorts"[:100]
+        desc = "\n".join([hook, "", f"SQL interview question: {item.get('topic', '')}",
+                          "Query line by line chalao aur dekho table kaise badalti hai 👀", *body, "",
+                          "Iska poora explanation wala Short bhi channel pe milega. Subscribe karo daily SQL ke liye!",
+                          "", " ".join(dict.fromkeys(tags + ["#shorts", "#sql"]))])
+        row = {"id": pid, "title": title, "description": desc, "tags": QTAGS}
+        new_file = not os.path.exists(VIDEOS)
+        with open(VIDEOS, "a", newline="", encoding="utf-8") as f:
+            w = csv.DictWriter(f, fieldnames=list(row))
+            if new_file:
+                w.writeheader()
+            w.writerow(row)
+        rows[pid] = row
+    return rows[pid]
 
 
 def reachable(url):
@@ -173,6 +224,29 @@ def posted_on_both():
     return sorted(load_posted() & ig)[-100:]
 
 
+def delete_quick_from_cloudinary(media):
+    """A quick reel video is shared with Instagram: delete it only once it is on both."""
+    key, secret = os.environ.get("CLOUDINARY_API_KEY"), os.environ.get("CLOUDINARY_API_SECRET")
+    try:
+        resp = requests.get(IG_QUICK_POSTED_URL, params={"t": int(time.time())}, timeout=30)
+        resp.raise_for_status()
+        ig = {r["id"] for r in csv.DictReader(io.StringIO(resp.text))}
+    except Exception as e:
+        print(f"Could not read Instagram's quick posted list ({e}): keeping the video")
+        return
+    ids = sorted(ig & {p[:-6] for p in load_posted() if p.endswith("-quick")})[-100:]
+    if not (key and secret and ids):
+        return print("No quick reel to delete yet (not posted on Instagram yet, or keys missing)")
+    cloud = media.rstrip("/").rsplit("/", 1)[-1]
+    try:
+        resp = requests.delete(f"https://api.cloudinary.com/v1_1/{cloud}/resources/video/upload",
+                               params=[("public_ids[]", f"insta/quick/{i}") for i in ids], auth=(key, secret), timeout=60)
+        gone = [i for i, v in resp.json().get("deleted", {}).items() if v == "deleted"]
+        print(f"Deleted quick reels from Cloudinary (posted on both): {gone}")
+    except Exception as e:
+        print(f"Warning: could not delete quick reels from Cloudinary: {e}")
+
+
 def delete_from_cloudinary(media):
     key, secret = os.environ.get("CLOUDINARY_API_KEY"), os.environ.get("CLOUDINARY_API_SECRET")
     ids = posted_on_both()
@@ -216,15 +290,22 @@ def main():
     dry = "--dry-run" in sys.argv
     media = os.environ["MEDIA_BASE_URL"].rstrip("/")
     posted = load_posted()
-    todo = [r for r in queue() if r["id"] not in posted]
+    with open(POSTED, encoding="utf-8") as f:
+        last = ([r["id"] for r in csv.DictReader(f)] or [""])[-1]
+    reels = [r for r in queue() if r["id"] not in posted]
+    quicks = [r for r in quick_queue() if r["id"] not in posted]
+    turns = [quicks, reels] if not last.endswith("-quick") else [reels, quicks]  # take turns
     item = None
-    for r in todo[:15]:
-        if reachable(video_url(media, r["id"])):
-            item = r
+    for todo in turns:
+        for r in todo[:15]:
+            if reachable(video_url(media, r["id"])):
+                item = r
+                break
+            print(f"{r['id']}: no video on Cloudinary yet, skipping for now")
+        if item:
             break
-        print(f"{r['id']}: no video in insta/reel yet, skipping for now")
     if not item:
-        print(f"Nothing ready to upload ({len(todo)} not uploaded yet)")
+        print(f"Nothing ready to upload ({len(reels)} reels, {len(quicks)} quick reels not uploaded yet)")
         sys.exit(3)
     pid = item["id"]
     meta = metadata(pid, item)
@@ -235,16 +316,21 @@ def main():
     with tempfile.TemporaryDirectory() as tmp:
         path = os.path.join(tmp, f"{pid}.mp4")
         download(video_url(media, pid), path)
-        add_cover(path, media, pid)
+        if not pid.endswith("-quick"):
+            add_cover(path, media, pid)
         print(f"Downloaded {os.path.getsize(path) / 1e6:.1f} MB, uploading to YouTube…", flush=True)
         video = upload(token, path, meta)
     vid = video["id"]
     mark_posted(pid, vid)
-    set_thumbnail(token, vid, media, pid)
+    if not pid.endswith("-quick"):
+        set_thumbnail(token, vid, media, pid)
     print(f"Uploaded {pid}: https://youtube.com/shorts/{vid}  "
           f"(privacy: {video.get('status', {}).get('privacyStatus')}, "
           f"upload: {video.get('status', {}).get('uploadStatus')})")
-    delete_from_cloudinary(media)
+    if pid.endswith("-quick"):
+        delete_quick_from_cloudinary(media)
+    else:
+        delete_from_cloudinary(media)
 
 
 if __name__ == "__main__":
