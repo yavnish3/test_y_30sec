@@ -5136,3 +5136,47 @@ SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization ta
 🔎 Composite Index in SQL in Hindi, Composite Index SQL interview question, SQL tutorial for beginners, composite index kaise banaye
 
 #shorts #sql #sqlinhindi #compositeindex #sqlindex #sqltutorial #sqlinterview #databases #coding #tech #programming #learnsql #indiacoders #dev #sqlforbeginners","composite index sql, sql composite index tutorial, sql interview composite index, sql index hindi, sql tutorial in hindi, sql interview questions, database design basics, sql left to right prefix, sql where clause index, order by index sql, sql performance tips, sql indexing guide, sql index multiple columns, sql composite index example, sql create index syntax, sql query optimization, sql interview preparation, sql for freshers, sql for data analyst, sql, mysql, dbms"
+SQL136,Busy Store Days SQL ka raaz? 📈 Kaise nikaloge store avg? 🤔 #shorts,"Dukaan ke busy din kaise nikaloge? 📊 Interview ka classic sawal!
+Busy Store Days in SQL ka solution aaj sikho.
+Short aur clear tutorial, turant practice karo.
+
+📌 SQL Series Part 136: Busy Store Days  (Interview Prep)
+
+Is Short mein seekho:
+✅ AVG() OVER ka use karke store wise average calculate karo
+✅ PARTITION BY se har store ka alag avg milta hai
+✅ CTE se query clean aur readable banti hai
+✅ Galat query: SELECT * FROM sales WHERE amt › AVG(amt) GROUP BY sid se bachho
+✅ WHERE clause me avg_amt ke against filter lagao
+✅ Result me sirf high sale days hi dikhenge
+
+💻 Example query:
+WITH cte AS (
+  SELECT sid, dt, amt,
+  AVG(amt) OVER(
+    PARTITION BY sid
+  ) as avg_amt
+  FROM sales
+)
+SELECT sid, dt, amt
+FROM cte
+WHERE amt › avg_amt;
+
+❌ Common mistake: SELECT * FROM sales WHERE amt › AVG(amt) GROUP BY sid
+✔️ Sahi tareeka: AVG() OVER(PARTITION BY sid) in a CTE then filter
+💡 Kyun: WHERE clause aggregate functions (AVG) ko directly use nahi kar sakta ❌
+
+➡️ Next video: Materialized View
+
+━━━━━━━━━━━━━━━━━━
+🚀 The 30 Sec Dev: roz SQL seekho, sirf 30 second mein, simple Hinglish mein.
+Data analyst, backend developer, data engineer aur SQL interview ki taiyari ke liye
+SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization tak, step by step.
+
+🔔 Subscribe karo aur bell dabao: @the30sec_dev
+📸 Instagram par carousel notes: @the30secdev
+💾 Video save kar lo, interview se pehle revise karna.
+
+🔎 Busy Store Days in SQL Hindi tutorial, SQL interview question solution, AVG OVER use kaise kare, interview prep ke liye best query
+
+#shorts #sql #sqlinhindi #busystoredays #sqltutorial #sqlinterview #databases #coding #tech #programming #datascience #sqlhindi #sqltips #interviewprep #learnsql","busy store days sql, sql avg over example, sql interview questions, sql tutorial hindi, sql interview prep, partition by sql, cte sql example, sql where clause, sql for beginners, sql tips hindi, sql interview india, sql data analysis, sql queries, sql avg function, sql window functions, sql interview classic, sql practice, sql coding challenge, sql interview prep hindi, sql interview busy days, sql store average, sql sales query, sql interview preparation, sql"

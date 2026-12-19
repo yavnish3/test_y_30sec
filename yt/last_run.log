@@ -1,36 +1,38 @@
-run at 2026-12-19 13:42 UTC
+run at 2026-12-19 17:43 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-SQL135: AI text
-SQL135: added to yt_videos.csv
-Next: SQL135
+SQL136: AI text
+SQL136: added to yt_videos.csv
+Next: SQL136
 {
  "snippet": {
-  "title": "Composite Index ka magic in SQL? Interview me aata hai? ⚡ #shorts",
+  "title": "Busy Store Days SQL ka raaz? 📈 Kaise nikaloge store avg? 🤔 #shorts",
   "tags": [
-   "composite index sql",
-   "sql composite index tutorial",
-   "sql interview composite index",
-   "sql index hindi",
-   "sql tutorial in hindi",
+   "busy store days sql",
+   "sql avg over example",
    "sql interview questions",
-   "database design basics",
-   "sql left to right prefix",
-   "sql where clause index",
-   "order by index sql",
-   "sql performance tips",
-   "sql indexing guide",
-   "sql index multiple columns",
-   "sql composite index example",
-   "sql create index syntax",
-   "sql query optimization",
+   "sql tutorial hindi",
+   "sql interview prep",
+   "partition by sql",
+   "cte sql example",
+   "sql where clause",
+   "sql for beginners",
+   "sql tips hindi",
+   "sql interview india",
+   "sql data analysis",
+   "sql queries",
+   "sql avg function",
+   "sql window functions",
+   "sql interview classic",
+   "sql practice",
+   "sql coding challenge",
+   "sql interview prep hindi",
+   "sql interview busy days",
+   "sql store average",
+   "sql sales query",
    "sql interview preparation",
-   "sql for freshers",
-   "sql for data analyst",
-   "sql",
-   "mysql",
-   "dbms"
+   "sql"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -43,8 +45,8 @@ Next: SQL135
  }
 }
 Cover intro added (1s)
-Downloaded 16.4 MB, uploading to YouTube…
+Downloaded 16.5 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL135: https://youtube.com/shorts/9_SP9Z8X4Vg  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL135']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL135']
+Uploaded SQL136: https://youtube.com/shorts/ydRIAE4Y0ys  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL136']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL136']
