@@ -5096,3 +5096,43 @@ SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization ta
 🔎 Clustered Index in SQL in Hindi, SQL interview question, SQL tutorial for beginners, kaise create kare clustered index, performance tip
 
 #shorts #sql #sqlinhindi #clusteredindex #sqltutorial #sqlinterview #databases #databasedesign #sqlperformance #coding #tech #indiancode #learnsql #dataanalysis #sqlforbeginners","sql tutorial hindi, sql interview questions, clustered index sql, what is clustered index, sql server clustered index, mysql primary key clustered, database design basics, sql performance tips, sql indexing guide, sql for beginners, sql interview preparation, sql hindi short, sql short tutorial, data analyst interview, backend developer sql, sql query optimization, clustered vs nonclustered, sql server basics, mysql indexing, oracle clustered index, sql, learn sql"
+SQL135,Composite Index ka magic in SQL? Interview me aata hai? ⚡ #shorts,"Composite Index in SQL ka secret kya hai?
+SQL interview prep ke liye must know tip!
+
+📌 SQL Series Part 135: Composite Index  (Database Design)
+
+Is Short mein seekho:
+✅ Composite index = multiple columns ka single index
+✅ Column order bahut important, left-to-right prefix rule follow hota hai
+✅ WHERE clause me city, age jaise columns fast filter
+✅ ORDER BY me bhi same order se performance boost
+✅ Galti: Index (A,B) ho toh B alone fast nahi hota
+✅ Use case: CREATE INDEX idx_user_city_age ON users (city, age)
+
+💻 Example query:
+CREATE INDEX idx_user_city_age
+ON users (city, age);
+
+-- Query use case:
+SELECT * FROM users
+WHERE city = 'Delhi'
+AND age = 25;
+
+❌ Common mistake: Index (A, B) hai toh column B ke filters hamesha fast honge
+✔️ Sahi tareeka: Nahi bhai, A (leading column) filter mein hona zaroori hai
+💡 Kyun: B-Tree mein data pehle A se sort hota hai, phir B se 🧱
+
+➡️ Next video: Busy Store Days
+
+━━━━━━━━━━━━━━━━━━
+🚀 The 30 Sec Dev: roz SQL seekho, sirf 30 second mein, simple Hinglish mein.
+Data analyst, backend developer, data engineer aur SQL interview ki taiyari ke liye
+SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization tak, step by step.
+
+🔔 Subscribe karo aur bell dabao: @the30sec_dev
+📸 Instagram par carousel notes: @the30secdev
+💾 Video save kar lo, interview se pehle revise karna.
+
+🔎 Composite Index in SQL in Hindi, Composite Index SQL interview question, SQL tutorial for beginners, composite index kaise banaye
+
+#shorts #sql #sqlinhindi #compositeindex #sqlindex #sqltutorial #sqlinterview #databases #coding #tech #programming #learnsql #indiacoders #dev #sqlforbeginners","composite index sql, sql composite index tutorial, sql interview composite index, sql index hindi, sql tutorial in hindi, sql interview questions, database design basics, sql left to right prefix, sql where clause index, order by index sql, sql performance tips, sql indexing guide, sql index multiple columns, sql composite index example, sql create index syntax, sql query optimization, sql interview preparation, sql for freshers, sql for data analyst, sql, mysql, dbms"

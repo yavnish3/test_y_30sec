@@ -1,36 +1,36 @@
-run at 2026-12-19 09:42 UTC
+run at 2026-12-19 13:42 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-SQL134: AI text
-SQL134: added to yt_videos.csv
-Next: SQL134
+SQL135: AI text
+SQL135: added to yt_videos.csv
+Next: SQL135
 {
  "snippet": {
-  "title": "SQL me Clustered Index kya hota hai? Interview secret 🤔🚀 #shorts",
+  "title": "Composite Index ka magic in SQL? Interview me aata hai? ⚡ #shorts",
   "tags": [
-   "sql tutorial hindi",
+   "composite index sql",
+   "sql composite index tutorial",
+   "sql interview composite index",
+   "sql index hindi",
+   "sql tutorial in hindi",
    "sql interview questions",
-   "clustered index sql",
-   "what is clustered index",
-   "sql server clustered index",
-   "mysql primary key clustered",
    "database design basics",
+   "sql left to right prefix",
+   "sql where clause index",
+   "order by index sql",
    "sql performance tips",
    "sql indexing guide",
-   "sql for beginners",
-   "sql interview preparation",
-   "sql hindi short",
-   "sql short tutorial",
-   "data analyst interview",
-   "backend developer sql",
+   "sql index multiple columns",
+   "sql composite index example",
+   "sql create index syntax",
    "sql query optimization",
-   "clustered vs nonclustered",
-   "sql server basics",
-   "mysql indexing",
-   "oracle clustered index",
+   "sql interview preparation",
+   "sql for freshers",
+   "sql for data analyst",
    "sql",
-   "learn sql"
+   "mysql",
+   "dbms"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -43,8 +43,8 @@ Next: SQL134
  }
 }
 Cover intro added (1s)
-Downloaded 15.7 MB, uploading to YouTube…
+Downloaded 16.4 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL134: https://youtube.com/shorts/dTz4Mp53Xfg  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL134']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL134']
+Uploaded SQL135: https://youtube.com/shorts/9_SP9Z8X4Vg  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL135']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL135']
