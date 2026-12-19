@@ -1,37 +1,39 @@
-run at 2026-12-19 01:41 UTC
+run at 2026-12-19 05:42 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-  AI answer missing or invalid (attempt 1)
-SQL132: AI text
-SQL132: added to yt_videos.csv
-Next: SQL132
+SQL133: AI text
+SQL133: added to yt_videos.csv
+Next: SQL133
 {
  "snippet": {
-  "title": "SQL DATEDIFF & EXTRACT ka secret? Interview me aayega? ⏳🤔 #shorts",
+  "title": "Cancelation Rate ka formula SQL se? 🚗📊 #shorts",
   "tags": [
-   "sql datediff extract",
-   "datediff function sql",
-   "extract function sql",
-   "sql date functions hindi",
-   "sql interview date functions",
+   "cancelation rate sql",
+   "sql interview question",
    "sql tutorial hindi",
-   "sql basics",
+   "sql shortcuts",
+   "sql case when",
+   "sql round function",
+   "sql join tutorial",
+   "data analyst interview",
+   "backend job sql",
    "sql for beginners",
-   "sql interview questions",
-   "date diff sql",
-   "sql date math",
-   "sql functions tutorial",
-   "sql date extract",
-   "sql query examples",
-   "sql order delivery days",
-   "sql date difference example",
-   "sql syntax mysql",
-   "sql syntax sqlserver",
-   "sql date functions oracle",
-   "sql cheat sheet",
-   "sql tips and tricks",
-   "sql backend jobs"
+   "sql query example",
+   "cancelled trips sql",
+   "banned users filter",
+   "sql sum case",
+   "sql count trick",
+   "sql interview prep",
+   "sql hindi",
+   "sql interview tips",
+   "sql short tutorial",
+   "sql interview cancelation",
+   "sql interview query",
+   "sql interview cancel rate",
+   "sql interview hacks",
+   "sql",
+   "mysql"
   ],
   "categoryId": "27",
   "defaultLanguage": "hi",
@@ -44,8 +46,8 @@ Next: SQL132
  }
 }
 Cover intro added (1s)
-Downloaded 15.5 MB, uploading to YouTube…
+Downloaded 14.2 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL132: https://youtube.com/shorts/P2C2CTJ3GCg  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL132']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL132']
+Uploaded SQL133: https://youtube.com/shorts/9I8yIhkuFug  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL133']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL133']

@@ -5015,3 +5015,45 @@ SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization ta
 🔎 DATEDIFF & EXTRACT in SQL in Hindi, SQL interview question, date functions tutorial, SQL date math explained
 
 #shorts #sql #sqlinhindi #datediffextract #sqltutorial #sqlfunctions #datediff #extract #sqlinterview #datamanagement #datascience #coding #tech #indiancoders #programming","sql datediff extract, datediff function sql, extract function sql, sql date functions hindi, sql interview date functions, sql tutorial hindi, sql basics, sql for beginners, sql interview questions, date diff sql, sql date math, sql functions tutorial, sql date extract, sql query examples, sql order delivery days, sql date difference example, sql syntax mysql, sql syntax sqlserver, sql date functions oracle, sql cheat sheet, sql tips and tricks, sql backend jobs"
+SQL133,Cancelation Rate ka formula SQL se? 🚗📊 #shorts,"Cancelation Rate in SQL kaise nikaaloge?
+SQL interview ke liye ye query zaroori hai!
+Desi style mein sikho, bas 30 sec mein.
+
+📌 SQL Series Part 133: Cancelation Rate  (Interview Prep)
+
+Is Short mein seekho:
+✅ Cancelled trips ko total trips se divide karke rate milta hai
+✅ Banned users ko JOIN aur WHERE se filter karo
+✅ SUM(CASE) se conditional count ka shortcut use karo
+✅ ROUND(...,2) se decimal do places tak fix karo
+✅ Galat COUNT(status!='completed') se bachne ka tarika
+
+💻 Example query:
+SELECT day, ROUND(SUM(CASE
+WHEN status != 'completed'
+THEN 1 ELSE 0 END)/COUNT(*), 2)
+AS rate FROM Trips t
+JOIN Users c ON t.c_id = c.u_id
+JOIN Users d ON t.d_id = d.u_id
+WHERE c.banned = 'No'
+AND d.banned = 'No'
+GROUP BY day;
+
+❌ Common mistake: COUNT(status != 'completed') / COUNT(*)
+✔️ Sahi tareeka: SUM(CASE WHEN status != 'completed' THEN 1 ELSE 0 END)
+💡 Kyun: COUNT() non-null values ginta hai, condition check ke liye SUM(CASE) ya status based filtering chahiye! ❌
+
+➡️ Next video: Clustered Index
+
+━━━━━━━━━━━━━━━━━━
+🚀 The 30 Sec Dev: roz SQL seekho, sirf 30 second mein, simple Hinglish mein.
+Data analyst, backend developer, data engineer aur SQL interview ki taiyari ke liye
+SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization tak, step by step.
+
+🔔 Subscribe karo aur bell dabao: @the30sec_dev
+📸 Instagram par carousel notes: @the30secdev
+💾 Video save kar lo, interview se pehle revise karna.
+
+🔎 Cancelation Rate in SQL interview, SQL tutorial in Hindi, cancelation rate calculation, SQL interview questions, data analyst prep
+
+#shorts #sql #sqlinhindi #cancelationrate #cancellationrate #sqlinterview #sqlshorts #datascience #datamanagement #coding #tech #indiancode #learnsql #sqltips #sqlqueries","cancelation rate sql, sql interview question, sql tutorial hindi, sql shortcuts, sql case when, sql round function, sql join tutorial, data analyst interview, backend job sql, sql for beginners, sql query example, cancelled trips sql, banned users filter, sql sum case, sql count trick, sql interview prep, sql hindi, sql interview tips, sql short tutorial, sql interview cancelation, sql interview query, sql interview cancel rate, sql interview hacks, sql, mysql"
