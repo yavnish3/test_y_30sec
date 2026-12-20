@@ -1,36 +1,39 @@
-run at 2026-12-20 05:44 UTC
+run at 2026-12-20 09:44 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-Next: QUK002-quick
+  AI answer missing or invalid (attempt 1)
+SQL138: AI text
+SQL138: added to yt_videos.csv
+Next: SQL138
 {
  "snippet": {
-  "title": "Duplicate Emails - SQL Interview Question in 30 sec #shorts",
+  "title": "Department Budget SQL ka secret: Kaunse dept ka budget tod raha? 📊💥 #shorts",
   "tags": [
-   "SQL",
-   "SQL interview questions",
-   "SQL query",
-   "SQL tutorial",
-   "learn SQL",
-   "SQL for beginners",
-   "SQL interview",
-   "LeetCode SQL",
-   "database",
-   "MySQL",
-   "PostgreSQL",
-   "data analyst",
-   "data analyst interview",
-   "SQL practice",
-   "SQL shorts",
-   "coding interview",
-   "data engineer interview",
-   "DBMS",
-   "tech interview",
-   "SQL in 30 seconds"
+   "department budget sql",
+   "sql interview department",
+   "sql join group by example",
+   "sql having clause tutorial",
+   "sql budget over limit",
+   "sql interview questions hindi",
+   "sql tutorial in hindi",
+   "sql for beginners",
+   "sql interview tips",
+   "sql group by salary",
+   "sql sum salary department",
+   "department budget query",
+   "sql where sum mistake",
+   "sql common mistakes",
+   "sql interview preparation",
+   "sql short tutorial",
+   "sql hindi tutorial",
+   "department budget sql query",
+   "sql join employees departments",
+   "sql"
   ],
   "categoryId": "27",
-  "defaultLanguage": "en",
-  "defaultAudioLanguage": "en"
+  "defaultLanguage": "hi",
+  "defaultAudioLanguage": "hi"
  },
  "status": {
   "privacyStatus": "public",
@@ -39,8 +42,8 @@ Next: QUK002-quick
  }
 }
 Cover intro added (1s)
-Downloaded 1.3 MB, uploading to YouTube…
+Downloaded 14.0 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded QUK002-quick: https://youtube.com/shorts/frDi_GfFIQA  (privacy: public, upload: uploaded)
-Deleted quick reel files from Cloudinary (insta/quick, posted on both): ['insta/quick/QUK002']
-Deleted quick reel files from Cloudinary (insta/thumbnails, posted on both): ['insta/thumbnails/QUK002']
+Uploaded SQL138: https://youtube.com/shorts/x7j5-DlvZ1g  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL138']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL138']

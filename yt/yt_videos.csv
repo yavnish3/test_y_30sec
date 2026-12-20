@@ -5244,3 +5244,44 @@ Follow @the30secdev for daily SQL!
 One famous SQL interview question every day. Subscribe for daily SQL!
 
 #2 #sql #database #interview #coding #shorts","SQL,SQL interview questions,SQL query,SQL tutorial,learn SQL,SQL for beginners,SQL interview,LeetCode SQL,database,MySQL,PostgreSQL,data analyst,data analyst interview,SQL practice,SQL shorts,coding interview,data engineer interview,DBMS,tech interview,SQL in 30 seconds"
+SQL138,Department Budget SQL ka secret: Kaunse dept ka budget tod raha? 📊💥 #shorts,"Company ka budget khatam? SQL se dhoondo! 🚀
+Department Budget in SQL ka quick interview solution.
+SQL in Hindi aur real job scenario ke saath.
+
+📌 SQL Series Part 138: Department Budget  (Interview Prep)
+
+Is Short mein seekho:
+✅ JOIN se departments aur employees ko jodo
+✅ GROUP BY se har dept ka total salary calculate karo
+✅ SUM(salary) se kharcha nikal lo
+✅ HAVING clause se sirf over budget depts filter karo
+✅ Common mistake: WHERE ke saath SUM use na karo
+
+💻 Example query:
+SELECT d.name, 
+  SUM(e.salary) AS spent,
+  d.budget
+FROM departments d
+JOIN employees e 
+  ON d.id = e.dept_id
+GROUP BY d.id, d.name, d.budget
+HAVING SUM(e.salary) › d.budget;
+
+❌ Common mistake: SELECT ... FROM ... WHERE SUM(salary) › budget GROUP BY ...
+✔️ Sahi tareeka: SELECT ... FROM ... GROUP BY ... HAVING SUM(salary) › budget
+💡 Kyun: WHERE clause aggregate functions (SUM, AVG) ko handle nahi kar sakta. ❌
+
+➡️ Next video: Function vs Proc
+
+━━━━━━━━━━━━━━━━━━
+🚀 The 30 Sec Dev: roz SQL seekho, sirf 30 second mein, simple Hinglish mein.
+Data analyst, backend developer, data engineer aur SQL interview ki taiyari ke liye
+SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization tak, step by step.
+
+🔔 Subscribe karo aur bell dabao: @the30sec_dev
+📸 Instagram par carousel notes: @the30secdev
+💾 Video save kar lo, interview se pehle revise karna.
+
+🔎 Department Budget in SQL interview question Hindi tutorial, SQL kaise use kare department budget check karne ke liye, SQL interview tips for freshers
+
+#shorts #sql #sqlinhindi #departmentbudget #sqlinterview #sqltips #datascience #coding #tech #learnsql #sqlshorts #indiancode #programming #dataanalysis #sqltutorial","department budget sql, sql interview department, sql join group by example, sql having clause tutorial, sql budget over limit, sql interview questions hindi, sql tutorial in hindi, sql for beginners, sql interview tips, sql group by salary, sql sum salary department, department budget query, sql where sum mistake, sql common mistakes, sql interview preparation, sql short tutorial, sql hindi tutorial, department budget sql query, sql join employees departments, sql"
