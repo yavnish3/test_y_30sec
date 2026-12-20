@@ -1,36 +1,41 @@
-run at 2026-12-20 13:44 UTC
+run at 2026-12-20 17:44 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-Next: QUK003-quick
+SQL139: AI text
+SQL139: added to yt_videos.csv
+Next: SQL139
 {
  "snippet": {
-  "title": "Customers Who Never Order - SQL Interview Question in 30 sec #shorts",
+  "title": "Function vs Proc SQL ka asli farq? 🎯 Interview ready! #shorts",
   "tags": [
-   "SQL",
-   "SQL interview questions",
-   "SQL query",
-   "SQL tutorial",
-   "learn SQL",
-   "SQL for beginners",
-   "SQL interview",
-   "LeetCode SQL",
-   "database",
-   "MySQL",
-   "PostgreSQL",
-   "data analyst",
-   "data analyst interview",
-   "SQL practice",
-   "SQL shorts",
-   "coding interview",
-   "data engineer interview",
-   "DBMS",
-   "tech interview",
-   "SQL in 30 seconds"
+   "sql tutorial hindi",
+   "sql interview questions",
+   "function vs procedure sql",
+   "function vs proc",
+   "sql function example",
+   "sql procedure example",
+   "sql select function",
+   "sql call procedure",
+   "sql dml procedure",
+   "sql interview tip",
+   "sql basics hindi",
+   "sql for beginners",
+   "sql interview hindi",
+   "sql function return",
+   "sql procedure call",
+   "sql difference function proc",
+   "sql tutorial short",
+   "sql coding interview",
+   "sql backend jobs",
+   "data analyst sql",
+   "sql cheat sheet hindi",
+   "sql learning hindi",
+   "sql"
   ],
   "categoryId": "27",
-  "defaultLanguage": "en",
-  "defaultAudioLanguage": "en"
+  "defaultLanguage": "hi",
+  "defaultAudioLanguage": "hi"
  },
  "status": {
   "privacyStatus": "public",
@@ -39,8 +44,8 @@ Next: QUK003-quick
  }
 }
 Cover intro added (1s)
-Downloaded 1.2 MB, uploading to YouTube…
+Downloaded 15.5 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded QUK003-quick: https://youtube.com/shorts/kXmnDL-83QY  (privacy: public, upload: uploaded)
-Deleted quick reel files from Cloudinary (insta/quick, posted on both): ['insta/quick/QUK003']
-Deleted quick reel files from Cloudinary (insta/thumbnails, posted on both): ['insta/thumbnails/QUK003']
+Uploaded SQL139: https://youtube.com/shorts/qHOj-RYDRQc  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL139']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL139']

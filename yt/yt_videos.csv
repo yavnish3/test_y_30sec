@@ -5297,3 +5297,43 @@ Follow @the30secdev for daily SQL!
 One famous SQL interview question every day. Subscribe for daily SQL!
 
 #3 #sql #interview #coding #database #shorts","SQL,SQL interview questions,SQL query,SQL tutorial,learn SQL,SQL for beginners,SQL interview,LeetCode SQL,database,MySQL,PostgreSQL,data analyst,data analyst interview,SQL practice,SQL shorts,coding interview,data engineer interview,DBMS,tech interview,SQL in 30 seconds"
+SQL139,Function vs Proc SQL ka asli farq? 🎯 Interview ready! #shorts,"Function vs Proc in SQL ka asli farq jaan lo!
+SQL interview ke liye essential tip.
+Hindi me simple example ke sath samjha rahe hain.
+
+📌 SQL Series Part 139: Function vs Proc  (Database Programming)
+
+Is Short mein seekho:
+✅ Function sirf ek value return karta hai
+✅ Procedure multiple actions ya DML kar sakta hai
+✅ Function SELECT ke andar use hota hai
+✅ Procedure CALL ke through execute hota hai
+✅ Function ek hi row/column ka result deta hai
+✅ Procedure multiple rows ya messages return kar sakta hai
+
+💻 Example query:
+-- Function: SELECT ke sath
+SELECT get_tax(salary)
+FROM employees;
+
+-- Proc: CALL ke sath
+CALL update_salary(101);
+
+❌ Common mistake: SELECT update_user_status(5) FROM users;
+✔️ Sahi tareeka: CALL update_user_status(5);
+💡 Kyun: Procedure ko SELECT statement mein nahi daal sakte. CALL use karo! 🚫
+
+➡️ Next video: GRANT & REVOKE
+
+━━━━━━━━━━━━━━━━━━
+🚀 The 30 Sec Dev: roz SQL seekho, sirf 30 second mein, simple Hinglish mein.
+Data analyst, backend developer, data engineer aur SQL interview ki taiyari ke liye
+SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization tak, step by step.
+
+🔔 Subscribe karo aur bell dabao: @the30sec_dev
+📸 Instagram par carousel notes: @the30secdev
+💾 Video save kar lo, interview se pehle revise karna.
+
+🔎 Function vs Proc SQL interview question Hindi me samjha, SQL tutorial for beginners, function vs procedure in Hindi
+
+#shorts #sql #sqlinhindi #functionvsproc #sqltutorial #sqlinterview #sqlindian #databases #coding #techshorts #programming #datascience #backend #interviewtips #learnsql","sql tutorial hindi, sql interview questions, function vs procedure sql, function vs proc, sql function example, sql procedure example, sql select function, sql call procedure, sql dml procedure, sql interview tip, sql basics hindi, sql for beginners, sql interview hindi, sql function return, sql procedure call, sql difference function proc, sql tutorial short, sql coding interview, sql backend jobs, data analyst sql, sql cheat sheet hindi, sql learning hindi, sql"
