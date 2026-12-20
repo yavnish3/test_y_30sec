@@ -1,39 +1,36 @@
-run at 2026-12-20 01:43 UTC
+run at 2026-12-20 05:44 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-SQL137: AI text
-SQL137: added to yt_videos.csv
-Next: SQL137
+Next: QUK002-quick
 {
  "snippet": {
-  "title": "Materialized View in SQL se query turbo? Interview tip! 🚀 #shorts",
+  "title": "Duplicate Emails - SQL Interview Question in 30 sec #shorts",
   "tags": [
-   "materialized view sql",
-   "sql materialized view tutorial",
-   "sql interview tips hindi",
-   "sql fast query",
-   "postgres materialized view",
-   "oracle materialized view",
-   "sql in hindi",
-   "sql tutorial hindi",
-   "advanced sql basics",
-   "sql dashboard optimization",
-   "sql refresh materialized view",
-   "sql performance tuning",
-   "sql query speed",
-   "sql for beginners",
-   "data analyst sql",
-   "backend job sql",
-   "sql interview question",
-   "sql hindi short",
-   "sql short tutorial",
-   "materialized view example",
-   "sql tips and tricks"
+   "SQL",
+   "SQL interview questions",
+   "SQL query",
+   "SQL tutorial",
+   "learn SQL",
+   "SQL for beginners",
+   "SQL interview",
+   "LeetCode SQL",
+   "database",
+   "MySQL",
+   "PostgreSQL",
+   "data analyst",
+   "data analyst interview",
+   "SQL practice",
+   "SQL shorts",
+   "coding interview",
+   "data engineer interview",
+   "DBMS",
+   "tech interview",
+   "SQL in 30 seconds"
   ],
   "categoryId": "27",
-  "defaultLanguage": "hi",
-  "defaultAudioLanguage": "hi"
+  "defaultLanguage": "en",
+  "defaultAudioLanguage": "en"
  },
  "status": {
   "privacyStatus": "public",
@@ -42,8 +39,8 @@ Next: SQL137
  }
 }
 Cover intro added (1s)
-Downloaded 11.4 MB, uploading to YouTube…
+Downloaded 1.3 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded SQL137: https://youtube.com/shorts/29fXNywkok0  (privacy: public, upload: uploaded)
-Deleted from Cloudinary (posted on both): ['insta/reel/SQL137']
-Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL137']
+Uploaded QUK002-quick: https://youtube.com/shorts/frDi_GfFIQA  (privacy: public, upload: uploaded)
+Deleted quick reel files from Cloudinary (insta/quick, posted on both): ['insta/quick/QUK002']
+Deleted quick reel files from Cloudinary (insta/thumbnails, posted on both): ['insta/thumbnails/QUK002']
