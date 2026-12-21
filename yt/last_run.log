@@ -1,36 +1,45 @@
-run at 2026-12-21 05:46 UTC
+run at 2026-12-21 09:46 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-Next: QUK005-quick
+SQL141: AI text
+SQL141: added to yt_videos.csv
+Next: SQL141
 {
  "snippet": {
-  "title": "Department Highest Salary - SQL Interview Question in 30 sec #shorts",
+  "title": "Emp without Bonus ka SQL trick? Interview me aao! 🔍💰 #shorts",
   "tags": [
-   "SQL",
-   "SQL interview questions",
-   "SQL query",
-   "SQL tutorial",
-   "learn SQL",
-   "SQL for beginners",
-   "SQL interview",
-   "LeetCode SQL",
-   "database",
-   "MySQL",
-   "PostgreSQL",
-   "data analyst",
-   "data analyst interview",
-   "SQL practice",
-   "SQL shorts",
-   "coding interview",
-   "data engineer interview",
-   "DBMS",
-   "tech interview",
-   "SQL in 30 seconds"
+   "emp without bonus sql",
+   "sql left join tutorial",
+   "sql interview questions",
+   "sql join hindi",
+   "sql null check",
+   "sql interview prep",
+   "sql basics hindi",
+   "sql for beginners",
+   "sql query example",
+   "left join null",
+   "bonus not given sql",
+   "emp bonus sql",
+   "sql interview india",
+   "sql short tutorial",
+   "sql in hindi",
+   "sql tips",
+   "sql tricks",
+   "sql interview classic",
+   "sql join examples",
+   "sql where null",
+   "sql query hindi",
+   "sql practice",
+   "sql coding interview",
+   "sql data analyst",
+   "sql backend job",
+   "sql",
+   "mysql"
   ],
   "categoryId": "27",
-  "defaultLanguage": "en",
-  "defaultAudioLanguage": "en"
+  "defaultLanguage": "hi",
+  "defaultAudioLanguage": "hi"
  },
  "status": {
   "privacyStatus": "public",
@@ -39,8 +48,8 @@ Next: QUK005-quick
  }
 }
 Cover intro added (1s)
-Downloaded 2.4 MB, uploading to YouTube…
+Downloaded 16.1 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded QUK005-quick: https://youtube.com/shorts/HHPiCkFv3gE  (privacy: public, upload: uploaded)
-Deleted quick reel files from Cloudinary (insta/quick, posted on both): []
-Deleted quick reel files from Cloudinary (insta/thumbnails, posted on both): []
+Uploaded SQL141: https://youtube.com/shorts/QDGuo2yoUtc  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL141']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL141']

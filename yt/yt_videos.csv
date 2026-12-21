@@ -5398,3 +5398,42 @@ Follow @the30secdev for daily SQL!
 One famous SQL interview question every day. Subscribe for daily SQL!
 
 #5 #sql #coding #data #interview #shorts","SQL,SQL interview questions,SQL query,SQL tutorial,learn SQL,SQL for beginners,SQL interview,LeetCode SQL,database,MySQL,PostgreSQL,data analyst,data analyst interview,SQL practice,SQL shorts,coding interview,data engineer interview,DBMS,tech interview,SQL in 30 seconds"
+SQL141,Emp without Bonus ka SQL trick? Interview me aao! 🔍💰 #shorts,"Emp without Bonus in SQL ka classic pattern!
+Bonus nahi mila? LEFT JOIN se pata lagao.
+SQL interview ready ho jao, short mein.
+
+📌 SQL Series Part 141: Emp without Bonus  (Interview Prep)
+
+Is Short mein seekho:
+✅ LEFT JOIN unmatched rows deta hai
+✅ Match na hone pe column me NULL aata hai
+✅ NULL check karne ke liye IS NULL use karo
+✅ Galat tarike se WHERE b.amt = NULL likhne se result zero milega
+✅ Is query se sirf wo employees aayenge jinke bonus missing hain
+✅ Interview me ye pattern baar baar poocha jata hai
+
+💻 Example query:
+SELECT e.name
+FROM emp e
+LEFT JOIN bonus b
+  ON e.id = b.emp_id
+WHERE b.amt IS NULL;
+
+❌ Common mistake: WHERE b.amt = NULL
+✔️ Sahi tareeka: WHERE b.amt IS NULL
+💡 Kyun: SQL mein NULL ke saath '=' kaam nahi karta, hamesha 'IS' use karo. ❌
+
+➡️ Next video: SAVEPOINT
+
+━━━━━━━━━━━━━━━━━━
+🚀 The 30 Sec Dev: roz SQL seekho, sirf 30 second mein, simple Hinglish mein.
+Data analyst, backend developer, data engineer aur SQL interview ki taiyari ke liye
+SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization tak, step by step.
+
+🔔 Subscribe karo aur bell dabao: @the30sec_dev
+📸 Instagram par carousel notes: @the30secdev
+💾 Video save kar lo, interview se pehle revise karna.
+
+🔎 Emp without Bonus in SQL in Hindi, SQL interview question, LEFT JOIN ka use, NULL check kaise kare, short SQL tutorial for beginners
+
+#shorts #sql #sqlinhindi #empwithoutbonus #sqlinterview #sqltutorial #databases #coding #techshorts #indiancoders #sqljoin #leftjoin #nullcheck #interviewprep #the30secdev","emp without bonus sql, sql left join tutorial, sql interview questions, sql join hindi, sql null check, sql interview prep, sql basics hindi, sql for beginners, sql query example, left join null, bonus not given sql, emp bonus sql, sql interview india, sql short tutorial, sql in hindi, sql tips, sql tricks, sql interview classic, sql join examples, sql where null, sql query hindi, sql practice, sql coding interview, sql data analyst, sql backend job, sql, mysql"
