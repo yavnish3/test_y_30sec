@@ -5349,3 +5349,40 @@ Follow @the30secdev for daily SQL!
 One famous SQL interview question every day. Subscribe for daily SQL!
 
 #4 #sql #coding #dataanalytics #database #shorts","SQL,SQL interview questions,SQL query,SQL tutorial,learn SQL,SQL for beginners,SQL interview,LeetCode SQL,database,MySQL,PostgreSQL,data analyst,data analyst interview,SQL practice,SQL shorts,coding interview,data engineer interview,DBMS,tech interview,SQL in 30 seconds"
+SQL140,SQL GRANT & REVOKE se DB Security ka secret! 🚀 #shorts,"Meri query 'Access Denied' de rahi thi, phir maine GRANT & REVOKE seekha! 🛡️
+SQL in Hindi: permission dene aur wapas lene ka simple tareeka.
+Interview ready? Ye DCL commands aapko aage badhayenge.
+
+📌 SQL Series Part 140: GRANT & REVOKE  (Database Security)
+
+Is Short mein seekho:
+✅ GRANT se user ko SELECT, INSERT jaise privileges milte hain
+✅ REVOKE se diya hua permission wapas le sakte ho
+✅ DCL commands (GRANT, REVOKE) data control language ka part hain
+✅ Correct syntax: GRANT SELECT, INSERT ON table TO 'user'@'host';
+✅ Common mistake: REVOKE SELECT TO 'user' – TO ki jagah FROM use karo
+✅ Security best practice: least privilege principle follow karo
+
+💻 Example query:
+GRANT SELECT, INSERT
+ON employees
+TO 'rahul'@'localhost';
+
+❌ Common mistake: REVOKE SELECT TO 'rahul';
+✔️ Sahi tareeka: REVOKE SELECT FROM 'rahul';
+💡 Kyun: GRANT ke saath 'TO' aur REVOKE ke saath 'FROM' use hota hai! 💡
+
+➡️ Next video: Emp without Bonus
+
+━━━━━━━━━━━━━━━━━━
+🚀 The 30 Sec Dev: roz SQL seekho, sirf 30 second mein, simple Hinglish mein.
+Data analyst, backend developer, data engineer aur SQL interview ki taiyari ke liye
+SELECT se le kar JOINs, window functions, CTE, indexes aur query optimization tak, step by step.
+
+🔔 Subscribe karo aur bell dabao: @the30sec_dev
+📸 Instagram par carousel notes: @the30secdev
+💾 Video save kar lo, interview se pehle revise karna.
+
+🔎 GRANT & REVOKE in SQL in Hindi, SQL interview tips, database security commands, DCL tutorial, how to grant permissions in MySQL
+
+#shorts #sql #sqlinhindi #grantrevoke #sqltutorial #sqlinterview #database #datasecurity #mysql #dcl #grant #revoke #coding #tech #indiancode","sql grant revoke, grant permission sql, revoke permission sql, sql dcl commands, mysql grant, mysql revoke, sql interview questions, sql tutorial hindi, sql in hindi, database security, data control language, least privilege sql, sql access denied, sql user privileges, grant select insert, revoke select, sql for beginners, sql short tutorial, sql short hindi, sql interview prep, sql cheat sheet, sql commands hindi, sql basics, sql tips, sql training, sql, mysql"

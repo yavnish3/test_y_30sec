@@ -1,36 +1,46 @@
-run at 2026-12-20 21:45 UTC
+run at 2026-12-21 01:45 UTC
 missing secrets: none | AI keys set: ['GROQ_API_KEY', 'GEMINI_API_KEY', 'GEMINI_API_KEY_2']
 exit code: 0
 
-Next: QUK004-quick
+  AI answer missing or invalid (attempt 1)
+SQL140: AI text
+SQL140: added to yt_videos.csv
+Next: SQL140
 {
  "snippet": {
-  "title": "Employee Earning More Than Manager - SQL Interview Question in 30 sec #shorts",
+  "title": "SQL GRANT & REVOKE se DB Security ka secret! 🚀 #shorts",
   "tags": [
-   "SQL",
-   "SQL interview questions",
-   "SQL query",
-   "SQL tutorial",
-   "learn SQL",
-   "SQL for beginners",
-   "SQL interview",
-   "LeetCode SQL",
-   "database",
-   "MySQL",
-   "PostgreSQL",
-   "data analyst",
-   "data analyst interview",
-   "SQL practice",
-   "SQL shorts",
-   "coding interview",
-   "data engineer interview",
-   "DBMS",
-   "tech interview",
-   "SQL in 30 seconds"
+   "sql grant revoke",
+   "grant permission sql",
+   "revoke permission sql",
+   "sql dcl commands",
+   "mysql grant",
+   "mysql revoke",
+   "sql interview questions",
+   "sql tutorial hindi",
+   "sql in hindi",
+   "database security",
+   "data control language",
+   "least privilege sql",
+   "sql access denied",
+   "sql user privileges",
+   "grant select insert",
+   "revoke select",
+   "sql for beginners",
+   "sql short tutorial",
+   "sql short hindi",
+   "sql interview prep",
+   "sql cheat sheet",
+   "sql commands hindi",
+   "sql basics",
+   "sql tips",
+   "sql training",
+   "sql",
+   "mysql"
   ],
   "categoryId": "27",
-  "defaultLanguage": "en",
-  "defaultAudioLanguage": "en"
+  "defaultLanguage": "hi",
+  "defaultAudioLanguage": "hi"
  },
  "status": {
   "privacyStatus": "public",
@@ -39,8 +49,8 @@ Next: QUK004-quick
  }
 }
 Cover intro added (1s)
-Downloaded 2.2 MB, uploading to YouTube…
+Downloaded 16.8 MB, uploading to YouTube…
 Thumbnail: set
-Uploaded QUK004-quick: https://youtube.com/shorts/gG1DTjiwEb4  (privacy: public, upload: uploaded)
-Deleted quick reel files from Cloudinary (insta/quick, posted on both): []
-Deleted quick reel files from Cloudinary (insta/thumbnails, posted on both): []
+Uploaded SQL140: https://youtube.com/shorts/nd28K2ONAoA  (privacy: public, upload: uploaded)
+Deleted from Cloudinary (posted on both): ['insta/reel/SQL140']
+Deleted from Cloudinary (posted on both): ['insta/thumbnails/SQL140']
